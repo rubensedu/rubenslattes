@@ -54,9 +54,11 @@
   /* ---------- filter bar ---------- */
   .filters{display:flex;flex-wrap:wrap;gap:8px;margin:34px 0 8px;align-items:center}
   .f-label{font-family:'IBM Plex Mono',monospace;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--fog);margin-right:6px}
-  .fbtn{font-family:'IBM Plex Mono',monospace;font-size:.75rem;color:var(--mist);background:var(--panel-2);border:1px solid var(--line);border-radius:999px;padding:7px 15px;cursor:pointer;transition:.18s}
+  .fbtn{display:inline-flex;align-items:center;gap:7px;font-family:'IBM Plex Mono',monospace;font-size:.75rem;color:var(--mist);background:var(--panel-2);border:1px solid var(--line);border-radius:999px;padding:7px 15px;cursor:pointer;transition:.18s}
   .fbtn:hover{border-color:var(--lime-dim);color:var(--paper)}
   .fbtn.on{background:var(--lime);border-color:var(--lime);color:var(--ink);font-weight:600}
+  .fbtn[data-color]:hover{filter:brightness(1.25)}
+  .fbtn[data-color].on{font-weight:600}
 
   .empty{font-family:'IBM Plex Mono',monospace;font-size:.85rem;color:var(--fog);padding:38px 0 10px;text-align:center}
   .lnk{font:inherit;color:var(--lime);background:none;border:none;padding:0;cursor:pointer;text-decoration:underline}
@@ -310,13 +312,6 @@
   <div class="filters reveal" role="group" aria-label="Filtrar cases">
     <span class="f-label">Filtrar</span>
     <button class="fbtn on" data-filter="all">Todos</button>
-    <button class="fbtn" data-filter="plataforma">Plataformas</button>
-    <button class="fbtn" data-filter="ia">IA embarcada</button>
-    <button class="fbtn" data-filter="mobile">Apps mobile</button>
-    <button class="fbtn" data-filter="ecommerce">E-commerce</button>
-    <button class="fbtn" data-filter="dashboards">Dashboards</button>
-    <button class="fbtn" data-filter="publico">Setor público</button>
-    <button class="fbtn" data-filter="financeiro">Financeiro</button>
   </div>
   <div class="card-grid" id="cardGrid"></div>
   <p class="empty" id="empty" hidden>Nenhum case com esse recorte ainda. Volte para <button class="lnk" data-filter="all">todos os cases</button>.</p>
@@ -3532,7 +3527,7 @@
     var b=document.createElement('button');
     b.className='ccard reveal';
     b.setAttribute('data-idx',idx);
-    b.setAttribute('data-tags',c.tags.join(' '));
+    b.setAttribute('data-niche',c.niche);
     b.setAttribute('aria-label','Abrir case '+c.title);
     b.innerHTML=
       '<div class="cc-top">'+
@@ -3555,16 +3550,40 @@
     grid.appendChild(b);
   });
 
-  /* ---------------- filters ---------------- */
+  /* ---------------- filters (por nicho) ---------------- */
+  var filtersBar=document.querySelector('.filters');
+  var usedNiches=[];
+  CASES.forEach(function(c){ if(usedNiches.indexOf(c.niche)===-1) usedNiches.push(c.niche); });
+  Object.keys(NICHE_COLORS).forEach(function(n){
+    if(usedNiches.indexOf(n)===-1) return;
+    var col=NICHE_COLORS[n];
+    var btn=document.createElement('button');
+    btn.className='fbtn';
+    btn.setAttribute('data-filter',n);
+    btn.setAttribute('data-color',col);
+    btn.style.background=col+'1f';
+    btn.style.borderColor=col+'55';
+    btn.innerHTML='<span class="loc-dot" style="background:'+col+'"></span>'+esc(n);
+    filtersBar.appendChild(btn);
+  });
+
   var fbtns=Array.prototype.slice.call(document.querySelectorAll('.fbtn'));
   var emptyMsg=document.getElementById('empty');
 
   function applyFilter(f){
-    fbtns.forEach(function(x){x.classList.toggle('on', x.getAttribute('data-filter')===f);});
+    fbtns.forEach(function(x){
+      var isOn=x.getAttribute('data-filter')===f;
+      x.classList.toggle('on', isOn);
+      var col=x.getAttribute('data-color');
+      if(col){
+        x.style.background = isOn ? col : col+'1f';
+        x.style.borderColor = isOn ? col : col+'55';
+        x.style.color = isOn ? 'var(--ink)' : 'var(--mist)';
+      }
+    });
     var visible=[];
     Array.prototype.forEach.call(grid.children,function(card){
-      var tags=card.getAttribute('data-tags')||'';
-      var hide = f!=='all' && tags.split(' ').indexOf(f)===-1;
+      var hide = f!=='all' && card.getAttribute('data-niche')!==f;
       card.classList.toggle('hide',hide);
       card.classList.remove('span-2','span-3');
       if(!hide)visible.push(card);
