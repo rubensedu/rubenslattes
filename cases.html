@@ -4,6 +4,13 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Rubens Eduardo · Cases</title>
+<meta name="description" content="Cases de plataformas web, produtos com IA e projetos de BI & Data construídos de ponta a ponta para clientes no Brasil e no exterior.">
+<meta property="og:title" content="Rubens Eduardo · Cases">
+<meta property="og:description" content="Cases de plataformas web, produtos com IA e projetos de BI & Data construídos de ponta a ponta para clientes no Brasil e no exterior.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta name="theme-color" content="#0a0e14">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230a0e14'/%3E%3Ctext x='50' y='70' font-family='Arial, sans-serif' font-weight='700' font-size='60' fill='%23c8ff3d' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
@@ -17,7 +24,6 @@
   html{scroll-behavior:smooth}
   section{scroll-margin-top:78px}
   body{background:var(--ink);color:var(--mist);font-family:'Inter',sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-  body.locked{overflow:hidden}
   .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
   .grid-bg{position:fixed;inset:0;z-index:0;pointer-events:none;
     background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
@@ -37,7 +43,7 @@
   .nav-cta:hover{background:var(--lime)!important;color:var(--ink)!important}
   .nav-toggle{display:none;background:none;border:1px solid var(--line);color:var(--mist);font-size:1.2rem;padding:6px 12px;border-radius:8px;cursor:pointer}
 
-  header{padding:74px 0 34px}
+  header.wrap{padding:50px 28px 34px}
   .eyebrow{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--lime);display:flex;align-items:center;gap:10px;margin-bottom:24px}
   .eyebrow::before{content:"";width:8px;height:8px;background:var(--lime);border-radius:50%;box-shadow:0 0 14px var(--lime);animation:pulse 2s infinite}
   @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
@@ -56,7 +62,8 @@
   .lnk{font:inherit;color:var(--lime);background:none;border:none;padding:0;cursor:pointer;text-decoration:underline}
 
   /* ---------- card grid ---------- */
-  .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px;margin:26px 0 10px;align-items:stretch}
+  .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(400px,1fr));gap:20px;margin:26px 0 10px;align-items:stretch}
+  @media(max-width:860px){.card-grid{grid-template-columns:1fr}}
   @media(min-width:980px){
     .card-grid{grid-template-columns:repeat(3,1fr)}
     /* o último card ocupa o espaço restante quando a fileira não fecha (definido via JS) */
@@ -70,51 +77,51 @@
   .ccard:hover{transform:translateY(-5px);border-color:var(--lime-dim);box-shadow:0 22px 46px -26px rgba(0,0,0,.9)}
   .ccard:hover::before{opacity:1}
   .ccard.hide{display:none}
-  .cc-top{padding:24px 24px 0;position:relative;z-index:1}
+  .cc-top{padding:26px 26px 0;position:relative;z-index:1}
   .cc-kind{font-family:'IBM Plex Mono',monospace;font-size:.64rem;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);margin-bottom:12px;display:block;
     line-height:1.5;min-height:calc(.64rem * 1.5 * 2)}
   .cc-title{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.5rem;color:var(--paper);letter-spacing:-.02em;line-height:1.1;
     min-height:calc(1.5rem * 1.1 * 2);display:flex;align-items:flex-start}
   .cc-desc{font-size:.9rem;color:var(--fog);margin-top:10px;line-height:1.6;min-height:calc(.9rem * 1.6 * 3)}
-  .cc-mid{padding:18px 24px 0;position:relative;z-index:1}
+  .cc-mid{padding:18px 26px 0;position:relative;z-index:1}
   .cc-nums{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
   .cc-num{background:var(--panel-2);border:1px solid var(--line);border-radius:10px;padding:11px 10px;text-align:center}
   .cc-num b{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.15rem;color:var(--paper);display:block;line-height:1}
   .cc-num b i{color:var(--lime);font-style:normal}
   .cc-num span{font-family:'IBM Plex Mono',monospace;font-size:.56rem;letter-spacing:.06em;text-transform:uppercase;color:var(--fog);margin-top:6px;display:block;line-height:1.3}
-  .cc-tags{padding:16px 24px 0;display:flex;flex-wrap:wrap;gap:6px;position:relative;z-index:1;align-content:flex-start}
+  .cc-tags{padding:16px 26px 0;display:flex;flex-wrap:wrap;gap:6px;position:relative;z-index:1;align-content:flex-start}
   .cc-tags span{font-family:'IBM Plex Mono',monospace;font-size:.68rem;line-height:1.5;color:var(--mist);background:var(--panel-2);border:1px solid var(--line);border-radius:6px;padding:4px 9px;white-space:nowrap}
   .cc-tags .more{color:var(--fog);border-style:dashed}
-  .cc-foot{margin-top:auto;padding:20px 24px 22px;display:flex;align-items:center;justify-content:space-between;gap:12px;position:relative;z-index:1}
-  .cc-open{font-family:'IBM Plex Mono',monospace;font-size:.75rem;color:var(--lime);letter-spacing:.04em;display:flex;align-items:center;gap:8px}
+  .cc-badges{padding:16px 26px 0;display:flex;flex-wrap:wrap;align-items:center;gap:8px;position:relative;z-index:1}
+  .cc-foot{margin-top:auto;padding:20px 26px 24px;display:flex;align-items:center;justify-content:space-between;gap:8px 10px;position:relative;z-index:1}
+  .cc-open{font-family:'IBM Plex Mono',monospace;font-size:.72rem;color:var(--lime);letter-spacing:.02em;display:flex;align-items:center;gap:6px;white-space:nowrap;flex-shrink:0}
   .cc-open .arw{transition:transform .22s}
   .ccard:hover .cc-open .arw{transform:translateX(5px)}
-  .cc-year{font-family:'IBM Plex Mono',monospace;font-size:.68rem;color:var(--fog)}
+  .cc-year{font-family:'IBM Plex Mono',monospace;font-size:.68rem;color:var(--fog);white-space:nowrap}
 
-  /* ---------- modal ---------- */
-  .ovl{position:fixed;inset:0;z-index:100;background:rgba(5,8,12,.78);backdrop-filter:blur(8px);
-    display:flex;align-items:flex-start;justify-content:center;padding:36px 20px;overflow-y:auto;
-    opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s}
-  .ovl.show{opacity:1;visibility:visible}
-  .sheet{width:100%;max-width:1000px;background:var(--panel);border:1px solid var(--line);border-radius:22px;overflow:hidden;
-    transform:translateY(22px) scale(.985);transition:transform .3s cubic-bezier(.2,.8,.3,1);box-shadow:0 40px 90px -30px rgba(0,0,0,.95)}
-  .ovl.show .sheet{transform:none}
-  .sheet-head{padding:34px 36px 26px;border-bottom:1px solid var(--line);position:relative;overflow:hidden;
-    background:linear-gradient(150deg,var(--panel),var(--panel-2))}
-  .sheet-head::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(circle at 88% 4%,rgba(124,92,255,.14),transparent 55%)}
-  .sh-kind{font-family:'IBM Plex Mono',monospace;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);margin-bottom:12px;position:relative;z-index:1}
-  .sh-title{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(1.7rem,4.4vw,2.5rem);color:var(--paper);letter-spacing:-.025em;line-height:1.04;position:relative;z-index:1;padding-right:56px}
-  .sh-sub{color:var(--fog);margin-top:12px;font-size:1rem;max-width:760px;position:relative;z-index:1}
-  .x{position:absolute;top:24px;right:26px;z-index:3;width:40px;height:40px;border-radius:11px;border:1px solid var(--line);background:var(--panel-2);
-    color:var(--mist);font-size:1.15rem;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:.18s}
-  .x:hover{border-color:var(--lime);color:var(--lime);transform:rotate(90deg)}
-  .sheet-scroll{max-height:calc(100vh - 200px);overflow-y:auto;overscroll-behavior:contain}
-  .sheet-scroll::-webkit-scrollbar{width:9px}
-  .sheet-scroll::-webkit-scrollbar-track{background:var(--panel-2)}
-  .sheet-scroll::-webkit-scrollbar-thumb{background:var(--line);border-radius:9px}
-  .sheet-scroll::-webkit-scrollbar-thumb:hover{background:var(--lime-dim)}
+  /* ---------- location badges (one color per state/country) ---------- */
+  .loc-badge{display:inline-flex;align-items:center;gap:7px;font-family:'IBM Plex Mono',monospace;font-size:.68rem;color:var(--mist);
+    border:1px solid;border-radius:999px;padding:5px 12px 5px 10px;white-space:nowrap;transition:filter .18s}
+  .loc-badge:hover{filter:brightness(1.25)}
+  .cc-badges .loc-badge{padding:4px 10px 4px 8px;gap:6px}
+  .loc-dot{width:7px;height:7px;border-radius:50%;flex-shrink:0}
 
-  .case-body{padding:30px 36px 30px;display:grid;grid-template-columns:1.4fr 1fr;gap:34px}
+  /* ---------- case detail (full page view) ---------- */
+  .case-view[hidden]{display:none}
+  .case-back{font-family:'IBM Plex Mono',monospace;font-size:.8rem;color:var(--fog);background:none;border:none;
+    cursor:pointer;padding:0;margin:6px 0 28px;display:inline-flex;align-items:center;gap:8px;transition:.15s}
+  .case-back:hover{color:var(--lime)}
+  .case-hero>*{animation:heroIn .5s cubic-bezier(.2,.7,.2,1) both}
+  .case-hero .sh-meta{animation-delay:.03s}
+  .case-hero .sh-title{animation-delay:.08s}
+  .case-hero .sh-sub{animation-delay:.14s}
+  .sh-meta{display:flex;align-items:center;flex-wrap:wrap;gap:12px;margin-bottom:14px}
+  .sh-kind{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--lime)}
+  .sh-title{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(2.1rem,5.4vw,3.4rem);color:var(--paper);letter-spacing:-.03em;line-height:1.04}
+  .sh-title:focus-visible{outline:none}
+  .sh-sub{color:var(--mist);margin-top:16px;font-size:1.08rem;max-width:760px;line-height:1.6}
+
+  .case-body{padding:34px 0 0;display:grid;grid-template-columns:1.4fr 1fr;gap:34px}
   .cb-block h4{font-family:'IBM Plex Mono',monospace;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);margin-bottom:12px}
   .cb-block p{color:var(--mist);font-size:.96rem;line-height:1.7;margin-bottom:16px}
   .cb-block ul{list-style:none;margin-bottom:6px}
@@ -128,21 +135,44 @@
   .stack-row{margin-top:20px;padding-top:20px;border-top:1px dashed var(--line)}
   .stack-row h4{font-family:'IBM Plex Mono',monospace;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);margin-bottom:12px}
 
-  .case-visual{padding:0 36px 36px}
+  .case-visual{padding:24px 0 10px}
   .cv-title{font-family:'IBM Plex Mono',monospace;font-size:.7rem;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);margin:22px 0 18px;display:flex;align-items:center;gap:12px}
-  .cv-title::after{content:"";flex:1;height:1px;background:var(--line)}
+  .cv-title::after{content:"";flex:1;height:1px;
+    background:linear-gradient(90deg,var(--line) 0%,var(--line) 42%,var(--lime) 50%,var(--line) 58%,var(--line) 100%);
+    background-size:280% 100%;animation:ruleSpark 4.5s linear infinite}
+  @keyframes ruleSpark{0%{background-position:100% 0}100%{background-position:-180% 0}}
+
+  /* ---------- case timeline strip ---------- */
+  .case-tl{margin-top:22px;max-width:520px}
+  .case-tl-track{position:relative;height:6px;border-radius:3px;background:var(--line)}
+  .case-tl-seg{position:absolute;top:0;height:100%;border-radius:3px;background:linear-gradient(90deg,var(--lime),var(--cyan));
+    box-shadow:0 0 10px rgba(200,255,61,.45);cursor:default}
+  .case-tl-labels{display:flex;justify-content:space-between;margin-top:7px;font-family:'IBM Plex Mono',monospace;font-size:.62rem;letter-spacing:.08em;text-transform:uppercase;color:var(--fog)}
 
   .flow{display:flex;align-items:stretch;gap:0;flex-wrap:wrap}
-  .flow-step{flex:1;min-width:120px;background:var(--panel-2);border:1px solid var(--line);border-radius:12px;padding:16px 14px;text-align:center}
+  .flow-step{flex:1;min-width:120px;background:var(--panel-2);border:1px solid var(--line);border-radius:12px;padding:18px 14px 16px;text-align:center;
+    position:relative;cursor:pointer;transition:transform .25s,border-color .25s,box-shadow .25s}
+  .flow-step:hover{transform:translateY(-4px);border-color:var(--lime-dim)}
+  .flow-step:focus-visible{outline:none;border-color:var(--lime-dim)}
+  .flow-step.active{border-color:var(--lime);box-shadow:0 0 24px rgba(200,255,61,.22);background:var(--panel)}
+  .flow-step .fs-n{position:absolute;top:-9px;left:50%;transform:translateX(-50%);font-family:'IBM Plex Mono',monospace;font-size:.6rem;
+    color:var(--ink);background:var(--lime);width:18px;height:18px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700}
   .flow-step .fs-i{font-size:1.4rem;display:block;margin-bottom:8px}
   .flow-step .fs-t{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:.86rem;color:var(--paper);line-height:1.2;display:block}
   .flow-step .fs-d{font-size:.72rem;color:var(--fog);margin-top:5px;line-height:1.4;display:block}
-  .flow-arrow{display:flex;align-items:center;justify-content:center;color:var(--lime);font-size:1.1rem;padding:0 6px;flex:0 0 auto}
-  @media(max-width:640px){.flow-arrow{transform:rotate(90deg);width:100%;padding:6px 0}.flow-step{min-width:100%}}
+  .flow-arrow{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;color:var(--lime);font-size:1.1rem;padding:0 6px;flex:0 0 auto;min-width:28px}
+  .flow-arrow::before{content:"→";position:relative;z-index:1}
+  .flow-arrow .fa-spark{position:absolute;top:50%;left:-60%;width:60%;height:2px;transform:translateY(-50%);
+    background:linear-gradient(90deg,transparent,var(--lime),transparent);animation:flowSpark 2.4s ease-in-out infinite}
+  @keyframes flowSpark{0%{left:-60%}100%{left:100%}}
+  @media(max-width:640px){
+    .flow-arrow{transform:rotate(90deg);width:100%;padding:6px 0}
+    .flow-step{min-width:100%}
+  }
 
   .mods{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
   .mod{background:var(--panel-2);border:1px solid var(--line);border-radius:12px;padding:16px;transition:.2s}
-  .mod:hover{border-color:var(--cyan);transform:translateY(-3px)}
+  .mod:hover{border-color:var(--cyan);transform:translateY(-3px);box-shadow:0 14px 30px -20px rgba(0,0,0,.75)}
   .mod .mi{width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:1.05rem;background:rgba(200,255,61,.1);border:1px solid var(--lime-dim);margin-bottom:12px}
   .mod .mt{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:.9rem;color:var(--paper);line-height:1.2}
   .mod .md{font-size:.76rem;color:var(--fog);margin-top:6px;line-height:1.45}
@@ -150,22 +180,33 @@
   @media(max-width:420px){.mods{grid-template-columns:1fr}}
 
   .arch{display:flex;flex-direction:column;gap:10px}
-  .arch-layer{display:grid;grid-template-columns:130px 1fr;gap:14px;align-items:center;background:var(--panel-2);border:1px solid var(--line);border-radius:12px;padding:14px 16px}
+  .arch-layer{display:grid;grid-template-columns:130px 1fr;gap:14px;align-items:center;background:var(--panel-2);border:1px solid var(--line);border-radius:12px;padding:14px 16px;
+    cursor:pointer;transition:transform .25s,border-color .25s,box-shadow .25s}
+  .arch-layer:hover{transform:translateX(4px);border-color:var(--cyan)}
+  .arch-layer:focus-visible{outline:none;border-color:var(--cyan)}
+  .arch-layer.active{border-color:var(--cyan);box-shadow:0 0 22px rgba(61,215,255,.2);background:var(--panel)}
   .arch-layer .al-name{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--lime)}
   .arch-layer .al-items{display:flex;flex-wrap:wrap;gap:6px}
   .arch-layer .al-items span{font-family:'IBM Plex Mono',monospace;font-size:.74rem;color:var(--mist);background:var(--ink);border:1px solid var(--line);border-radius:6px;padding:4px 9px}
-  .arch-flow{text-align:center;color:var(--fog);font-size:.9rem;letter-spacing:.3em}
+  .arch-flow{text-align:center;color:var(--fog);font-size:.9rem}
+  .arch-flow .af-arrow{display:inline-block;color:var(--cyan);animation:archPulse 1.8s ease-in-out infinite}
+  @keyframes archPulse{0%,100%{opacity:.4;transform:scale(1)}50%{opacity:1;transform:scale(1.2)}}
   @media(max-width:560px){.arch-layer{grid-template-columns:1fr;gap:8px}}
 
   .istats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
-  .istat{background:var(--panel-2);border:1px solid var(--line);border-radius:12px;padding:18px 16px;text-align:center}
-  .istat .in{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.9rem;color:var(--paper);line-height:1}
+  .istat{background:var(--panel-2);border:1px solid var(--line);border-radius:12px;padding:18px 16px;text-align:center;transition:transform .25s,border-color .25s}
+  .istat:hover{transform:translateY(-3px);border-color:var(--lime-dim)}
+  .istat .in{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.9rem;color:var(--paper);line-height:1;animation:numGlow 4.5s ease-in-out infinite}
+  .istat:nth-child(2) .in{animation-delay:.5s}
+  .istat:nth-child(3) .in{animation-delay:1s}
+  .istat:nth-child(4) .in{animation-delay:1.5s}
+  @keyframes numGlow{0%,100%{text-shadow:0 0 0 rgba(200,255,61,0)}50%{text-shadow:0 0 20px rgba(200,255,61,.3)}}
   .istat .in i{color:var(--lime);font-style:normal}
   .istat .il{font-family:'IBM Plex Mono',monospace;font-size:.64rem;letter-spacing:.08em;text-transform:uppercase;color:var(--fog);margin-top:8px;line-height:1.4}
   @media(max-width:640px){.istats{grid-template-columns:repeat(2,1fr)}}
   .tag{display:inline-block;font-size:.78rem;color:var(--mist);padding:5px 11px;margin:0 6px 7px 0;border:1px solid var(--line);border-radius:8px;background:var(--panel-2);font-family:'IBM Plex Mono',monospace}
 
-  .sheet-foot{border-top:1px solid var(--line);padding:22px 36px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;background:var(--panel-2)}
+  .case-foot{border-top:1px solid var(--line);margin-top:30px;padding:26px 0 10px;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
   .sf-nav{display:flex;gap:10px}
   .sfb{font-family:'IBM Plex Mono',monospace;font-size:.76rem;color:var(--mist);background:var(--panel);border:1px solid var(--line);border-radius:9px;padding:10px 16px;cursor:pointer;transition:.18s}
   .sfb:hover:not(:disabled){border-color:var(--lime);color:var(--paper)}
@@ -183,33 +224,67 @@
   .btn-s{border:1px solid var(--line);color:var(--mist);background:var(--panel)}
   .btn-s:hover{border-color:var(--lime);color:var(--paper)}
 
-  footer{border-top:1px solid var(--line);margin-top:20px;padding:44px 0 66px}
+  footer.wrap{border-top:1px solid var(--line);margin-top:20px;padding:44px 28px 66px}
   .links{display:flex;flex-wrap:wrap;gap:14px}
   .lk{font-family:'IBM Plex Mono',monospace;font-size:.85rem;color:var(--mist);text-decoration:none;padding:12px 20px;border:1px solid var(--line);border-radius:10px;background:var(--panel);transition:.2s}
   .lk:hover{border-color:var(--lime);color:var(--paper);background:var(--panel-2)}
   .lk span{color:var(--fog)}
 
+  /* ---------- futuristic accents & motion ---------- */
+  h1 .accent{background-size:220% auto;animation:gradientShift 7s ease-in-out infinite}
+  @keyframes gradientShift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
+  .nav-brand span{animation:cursorBlink 1.2s step-end infinite}
+  @keyframes cursorBlink{0%,49%{opacity:1}50%,100%{opacity:.15}}
+  .nav-links a{position:relative}
+  .nav-links a::after{content:"";position:absolute;left:12px;right:12px;bottom:2px;height:1px;background:var(--lime);transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
+  .nav-links a:hover::after{transform:scaleX(1)}
+  .nav-cta{animation:ctaGlow 3.2s ease-in-out infinite}
+  @keyframes ctaGlow{0%,100%{box-shadow:0 0 0 rgba(200,255,61,0)}50%{box-shadow:0 0 16px rgba(200,255,61,.35)}}
+  .scan-line{position:fixed;left:0;right:0;top:-160px;height:160px;z-index:0;pointer-events:none;
+    background:linear-gradient(rgba(200,255,61,0),rgba(200,255,61,.06) 45%,rgba(61,215,255,.08) 55%,rgba(200,255,61,0));
+    animation:scanMove 11s linear infinite}
+  @keyframes scanMove{0%{transform:translateY(0)}100%{transform:translateY(calc(100vh + 320px))}}
+  .mouse-glow{position:fixed;top:0;left:0;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:2;
+    background:radial-gradient(circle,rgba(200,255,61,.07),rgba(61,215,255,.03) 45%,transparent 70%);
+    transform:translate(-50%,-50%);opacity:0;transition:opacity .4s}
+  .mouse-glow.show{opacity:1}
+  @media(hover:none),(pointer:coarse){.mouse-glow{display:none}}
+  .btn-p{animation:ctaGlow 3.2s ease-in-out infinite}
+  header.wrap>*{animation:heroIn .7s cubic-bezier(.2,.7,.2,1) both}
+  header.wrap .eyebrow{animation-delay:.05s}
+  header.wrap h1{animation-delay:.12s}
+  header.wrap .lead{animation-delay:.22s}
+  @keyframes heroIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+  .reveal-ready .reveal{opacity:0;transform:translateY(16px);transition:opacity .45s cubic-bezier(.2,.7,.2,1),transform .45s cubic-bezier(.2,.7,.2,1)}
+  .reveal-ready .reveal.in{opacity:1;transform:none}
+  .reveal:nth-child(1){transition-delay:0s}
+  .reveal:nth-child(2){transition-delay:.04s}
+  .reveal:nth-child(3){transition-delay:.08s}
+  .reveal:nth-child(4){transition-delay:.12s}
+  .reveal:nth-child(5){transition-delay:.16s}
+  .reveal:nth-child(6){transition-delay:.2s}
+  .reveal:nth-child(7){transition-delay:.24s}
+  .reveal:nth-child(8){transition-delay:.28s}
+  .reveal:nth-child(9){transition-delay:.32s}
+  .reveal:nth-child(10){transition-delay:.36s}
+
   @media(max-width:760px){
-    .case-body{grid-template-columns:1fr;gap:24px;padding:26px 22px}
-    .case-visual{padding:0 22px 28px}
-    .sheet-head{padding:28px 22px 22px}
-    .sh-title{padding-right:48px}
-    .x{top:18px;right:18px}
-    .sheet-foot{padding:18px 22px}
-    .ovl{padding:14px 12px}
-    .sheet-scroll{max-height:calc(100vh - 170px)}
+    .case-body{grid-template-columns:1fr;gap:24px;padding:26px 0 0}
+    .case-visual{padding:20px 0 8px}
+    .case-foot{padding:20px 0 10px}
     .nav-toggle{display:block}
     .nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;background:rgba(10,14,20,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:12px 20px}
     .nav-links.open{display:flex}
     .nav-links a{padding:12px 10px;font-size:.9rem}
     .nav-cta{margin-left:0;text-align:center}
-    header{padding:50px 0 26px}
+    header.wrap{padding:64px 28px 26px}
   }
   @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
 <div class="grid-bg"></div>
+<div class="scan-line"></div>
 <div class="content">
 
 <nav class="nav">
@@ -219,19 +294,20 @@
     <div class="nav-links" id="navLinks">
       <a href="index.html">Currículo</a>
       <a href="#cases">Cases</a>
+      <a href="dashboard.html">Dashboard</a>
       <a href="#contato" class="nav-cta">Contato</a>
     </div>
   </div>
 </nav>
 
-<header class="wrap">
-  <div class="eyebrow">Portfólio · Plataformas SaaS</div>
+<header class="wrap" id="pageHeader">
+  <div class="eyebrow">Portfólio</div>
   <h1>Cases de <span class="accent">Plataformas</span> e Dados</h1>
-  <p class="lead">Sistemas SaaS que construí de ponta a ponta e trabalhos de dados que sustentaram decisão de negócio, unindo arquitetura, análise e automação. Clique em um case para ver o detalhamento completo.</p>
+  <p class="lead">De plataformas web e produtos com IA construídos de ponta a ponta a projetos de BI e dados que sustentaram decisão de negócio, unindo arquitetura, análise e automação. Clique em um case para ver o detalhamento completo.</p>
 </header>
 
 <section class="wrap" id="cases">
-  <div class="filters" role="group" aria-label="Filtrar cases">
+  <div class="filters reveal" role="group" aria-label="Filtrar cases">
     <span class="f-label">Filtrar</span>
     <button class="fbtn on" data-filter="all">Todos</button>
     <button class="fbtn" data-filter="plataforma">Plataformas</button>
@@ -246,8 +322,26 @@
   <p class="empty" id="empty" hidden>Nenhum case com esse recorte ainda. Volte para <button class="lnk" data-filter="all">todos os cases</button>.</p>
 </section>
 
+<section class="wrap case-view" id="caseView" hidden>
+  <button class="case-back" id="btnBack">← Todos os cases</button>
+  <div class="case-hero">
+    <div class="sh-meta"><div class="sh-kind" id="shKind"></div><span id="shNiche"></span><span id="shLoc"></span></div>
+    <h2 class="sh-title" id="shTitle" tabindex="-1"></h2>
+    <p class="sh-sub" id="shSub"></p>
+    <div id="shTimeline"></div>
+  </div>
+  <div id="shScroll"></div>
+  <div class="case-foot">
+    <div class="sf-nav">
+      <button class="sfb" id="btnPrev">← Case anterior</button>
+      <button class="sfb" id="btnNext">Próximo case →</button>
+    </div>
+    <a class="sf-cta" href="https://wa.me/5591981230068">Falar sobre esse projeto</a>
+  </div>
+</section>
+
 <section class="wrap" id="contato">
-  <div class="cta-band">
+  <div class="cta-band reveal">
     <h2>Tem uma plataforma para tirar do papel?</h2>
     <p>Se você precisa migrar, escalar ou reconstruir um sistema, ou transformar dados espalhados em decisão de negócio, vamos conversar.</p>
     <div class="btns">
@@ -268,24 +362,6 @@
 
 </div>
 
-<div class="ovl" id="ovl" role="dialog" aria-modal="true" aria-labelledby="shTitle">
-  <div class="sheet" id="sheet">
-    <div class="sheet-head">
-      <button class="x" id="btnClose" aria-label="Fechar case">✕</button>
-      <div class="sh-kind" id="shKind"></div>
-      <h2 class="sh-title" id="shTitle"></h2>
-      <p class="sh-sub" id="shSub"></p>
-    </div>
-    <div class="sheet-scroll" id="shScroll"></div>
-    <div class="sheet-foot">
-      <div class="sf-nav">
-        <button class="sfb" id="btnPrev">← Case anterior</button>
-        <button class="sfb" id="btnNext">Próximo case →</button>
-      </div>
-      <a class="sf-cta" href="https://wa.me/5591981230068">Falar sobre esse projeto</a>
-    </div>
-  </div>
-</div>
 
 <script>
 (function(){
@@ -294,6 +370,8 @@
     {
       id:'anser',
       kind:'SaaS · Gestão Estratégica & BPO · IA',
+      loc:'Belém (PA)',
+      niche:'Finanças',
       title:'Anser Insights',
       year:'2025',
       tags:['plataforma','ia','multiportal'],
@@ -365,6 +443,8 @@
     {
       id:'praefectus',
       kind:'SaaS B2B · Licitações Públicas · IA',
+      loc:'Belém (PA)',
+      niche:'Licitação',
       title:'Praefectus',
       year:'2025',
       tags:['plataforma','ia','b2b'],
@@ -438,6 +518,8 @@
     {
       id:'facilgestor',
       kind:'SaaS Multi-tenant · Gestão Financeira · ERP',
+      loc:'Belém (PA)',
+      niche:'Finanças',
       title:'Fácil Gestor',
       year:'2026',
       tags:['plataforma','financeiro','b2b'],
@@ -516,6 +598,8 @@
     {
       id:'greenfish',
       kind:'SaaS · Gestão de Estoque · Pescados',
+      loc:'Belém (PA)',
+      niche:'Pesca',
       title:'GreenFish',
       year:'2026',
       tags:['plataforma','financeiro','realtime'],
@@ -593,6 +677,8 @@
     {
       id:'bira',
       kind:'SaaS · Automotivo · BI & Integração',
+      loc:'Belém (PA)',
+      niche:'Concessionária',
       title:'Bira Veículos',
       year:'2026',
       tags:['plataforma','b2b'],
@@ -670,6 +756,8 @@
     {
       id:'unidas',
       kind:'BI & Data · Atribuição de Canal',
+      loc:'Belo Horizonte (MG)',
+      niche:'Concessionária',
       title:'Unidas',
       year:'2021-2024',
       tags:['dashboards','bi'],
@@ -742,6 +830,8 @@
     {
       id:'rubenslopes',
       kind:'SaaS · Advocacia · IA Jurídica',
+      loc:'Belém (PA)',
+      niche:'Advocacia',
       title:'Rubens Lopes Advocacia',
       year:'2026',
       tags:['plataforma','ia','b2b'],
@@ -820,6 +910,8 @@
     {
       id:'fella',
       kind:'SaaS · Varejo de Moda · IA',
+      loc:'Belém (PA)',
+      niche:'Moda',
       title:'Fella Company',
       year:'2026',
       tags:['plataforma','ia','realtime'],
@@ -898,6 +990,8 @@
     {
       id:'allianz',
       kind:'BI & Data · Tracking · Seguros',
+      loc:'São Paulo (SP)',
+      niche:'Seguros',
       title:'Allianz Brasil',
       year:'2019-2020',
       tags:['tracking','bi'],
@@ -969,6 +1063,8 @@
     {
       id:'stone',
       kind:'BI & Data · Meios de Pagamento',
+      loc:'São Paulo (SP)',
+      niche:'Finanças',
       title:'Stone Pagamentos',
       year:'2019-2020',
       tags:['mobile','dashboards','bi'],
@@ -1045,6 +1141,8 @@
     {
       id:'latam',
       kind:'BI & Data · Rotas & Receita',
+      loc:'Espanha',
+      niche:'Streaming',
       title:'Latam',
       year:'2022-2024',
       tags:['dashboards','bi'],
@@ -1123,6 +1221,8 @@
     {
       id:'pepsi',
       kind:'BI & Data · Marketing & ROI',
+      loc:'São Paulo (SP)',
+      niche:'Indústria de Bebidas',
       title:'Pepsi',
       year:'2019-2020',
       tags:['dashboards','bi'],
@@ -1201,6 +1301,8 @@
     {
       id:'condolink',
       kind:'SaaS · Gestão Condominial',
+      loc:'Belém (PA)',
+      niche:'Imobiliária',
       title:'CondoLink',
       year:'2026',
       tags:['plataforma','financeiro','b2b'],
@@ -1279,6 +1381,8 @@
     {
       id:'refuturiza',
       kind:'SaaS · Empregabilidade · IA',
+      loc:'São Paulo (SP)',
+      niche:'RH',
       title:'Refuturiza',
       year:'2026',
       tags:['plataforma','ia','realtime'],
@@ -1351,6 +1455,8 @@
     {
       id:'sky',
       kind:'BI & Data · Aquisição & Consumo',
+      loc:'Espanha',
+      niche:'Streaming',
       title:'Sky',
       year:'2022-2024',
       tags:['tracking','bi'],
@@ -1423,6 +1529,8 @@
     {
       id:'directgo',
       kind:'BI & Data · Streaming · Tracking',
+      loc:'Buenos Aires (AR)',
+      niche:'Streaming',
       title:'Direct GO',
       year:'2021',
       tags:['mobile','tracking','bi'],
@@ -1495,6 +1603,8 @@
     {
       id:'epa',
       kind:'BI & Data · Varejo Alimentar',
+      loc:'Belo Horizonte (MG)',
+      niche:'Supermercado',
       title:'EPA Supermercados',
       year:'2021-2024',
       tags:['ecommerce','tracking','bi'],
@@ -1566,6 +1676,8 @@
     {
       id:'mineirao',
       kind:'BI & Data · Atacarejo',
+      loc:'Belo Horizonte (MG)',
+      niche:'Supermercado',
       title:'Mineirão Atacarejo',
       year:'2021-2024',
       tags:['ecommerce','tracking','bi'],
@@ -1637,6 +1749,8 @@
     {
       id:'localiza',
       kind:'BI & Data · Mobilidade',
+      loc:'Belo Horizonte (MG)',
+      niche:'Concessionária',
       title:'Localiza',
       year:'2021-2024',
       tags:['tracking','bi'],
@@ -1708,6 +1822,8 @@
     {
       id:'ouroverde',
       kind:'BI & Data · Maquinário Pesado',
+      loc:'Belo Horizonte (MG)',
+      niche:'Concessionária',
       title:'Ouro Verde',
       year:'2021-2024',
       tags:['tracking','bi'],
@@ -1779,6 +1895,8 @@
     {
       id:'mills',
       kind:'BI & Data · Locação B2B',
+      loc:'Belo Horizonte (MG)',
+      niche:'Concessionária',
       title:'Mills',
       year:'2021-2024',
       tags:['tracking','bi'],
@@ -1850,6 +1968,8 @@
     {
       id:'metropole',
       kind:'BI & Data · Shopping Center',
+      loc:'Belém (PA)',
+      niche:'Shopping',
       title:'Shopping Metrópole',
       year:'2021-2024',
       tags:['tracking','bi'],
@@ -1921,6 +2041,8 @@
     {
       id:'tudoeletro',
       kind:'BI & Data · E-commerce Eletrônico',
+      loc:'Belém (PA)',
+      niche:'E-commerce',
       title:'Tudo Eletro',
       year:'2021-2024',
       tags:['ecommerce','tracking','bi'],
@@ -1992,6 +2114,8 @@
     {
       id:'yetgo',
       kind:'BI & Data · Mobilidade Urbana',
+      loc:'Belém (PA)',
+      niche:'Mobilidade Urbana',
       title:'Yet GO',
       year:'2021-2024',
       tags:['mobile','tracking','bi','realtime'],
@@ -2063,6 +2187,8 @@
     {
       id:'queiroz',
       kind:'BI & Data · Saúde',
+      loc:'Belém (PA)',
+      niche:'Saúde',
       title:'Clínica Queiroz',
       year:'2021-2024',
       tags:['tracking','bi'],
@@ -2134,6 +2260,8 @@
     {
       id:'saofrancisco',
       kind:'BI & Data · Saúde',
+      loc:'Belém (PA)',
+      niche:'Saúde',
       title:'Clínica São Francisco',
       year:'2021-2024',
       tags:['tracking','bi'],
@@ -2205,6 +2333,8 @@
     {
       id:'thedog',
       kind:'BI & Data · Food Service',
+      loc:'Belém (PA)',
+      niche:'Fast Food',
       title:'The Dog',
       year:'2021-2024',
       tags:['tracking','bi'],
@@ -2276,6 +2406,8 @@
     {
       id:'maraba',
       kind:'BI & Data · Setor Público',
+      loc:'Marabá (PA)',
+      niche:'Órgão Público',
       title:'Prefeitura de Marabá',
       year:'2021-2024',
       tags:['publico','bi'],
@@ -2349,6 +2481,8 @@
     {
       id:'canaa',
       kind:'BI & Data · Setor Público',
+      loc:'Canaã dos Carajás (PA)',
+      niche:'Órgão Público',
       title:'Prefeitura de Canaã dos Carajás',
       year:'2021-2024',
       tags:['publico','bi'],
@@ -2420,6 +2554,8 @@
     {
       id:'parauapebas',
       kind:'BI & Data · Setor Público',
+      loc:'Parauapebas (PA)',
+      niche:'Órgão Público',
       title:'Prefeitura de Parauapebas',
       year:'2021-2024',
       tags:['publico','bi'],
@@ -2487,6 +2623,8 @@
     {
       id:'prevent',
       kind:'BI & Data · Saúde Suplementar',
+      loc:'São Paulo (SP)',
+      niche:'Saúde',
       title:'Prevent Senior',
       year:'2019-2020',
       tags:['bi','tracking'],
@@ -2558,6 +2696,8 @@
     {
       id:'tismoo',
       kind:'BI & Data · Healthtech',
+      loc:'São Paulo (SP)',
+      niche:'Saúde',
       title:'Tismoo',
       year:'2019-2020',
       tags:['mobile','bi','tracking'],
@@ -2629,6 +2769,8 @@
     {
       id:'hubfintech',
       kind:'BI & Data · Fintech',
+      loc:'São Paulo (SP)',
+      niche:'Finanças',
       title:'Hub Fintech',
       year:'2019-2020',
       tags:['mobile','bi','tracking'],
@@ -2700,6 +2842,8 @@
     {
       id:'heineken',
       kind:'BI & Data · Martech',
+      loc:'São Paulo (SP)',
+      niche:'Indústria de Bebidas',
       title:'Heineken',
       year:'2019-2020',
       tags:['bi','dashboards'],
@@ -2773,6 +2917,8 @@
     {
       id:'everest',
       kind:'BI & Data · E-commerce',
+      loc:'São Paulo (SP)',
+      niche:'E-commerce',
       title:'Everest',
       year:'2019-2020',
       tags:['ecommerce','bi','tracking'],
@@ -2844,6 +2990,8 @@
     {
       id:'amazoniamarket',
       kind:'SaaS · Marketplace · Sebrae',
+      loc:'Belém (PA)',
+      niche:'E-commerce',
       title:'Amazônia Market',
       year:'2017-2018',
       tags:['plataforma','ecommerce'],
@@ -2919,11 +3067,63 @@
   /* numbers may carry a tiny <i> accent, so they are rendered raw by design */
   function raw(s){return s;}
 
+  /* one color per region/country, shared with the dashboard's location chart */
+  var LOC_COLORS={
+    PA:'#c8ff3d', SP:'#3dd7ff', MG:'#7c5cff', ES:'#ffb84d', AR:'#ff5ca8'
+  };
+  function locKey(loc){
+    if(loc.indexOf('(PA)')>-1)return 'PA';
+    if(loc.indexOf('(SP)')>-1)return 'SP';
+    if(loc.indexOf('(MG)')>-1)return 'MG';
+    if(loc.indexOf('Espanha')>-1)return 'ES';
+    if(loc.indexOf('(AR)')>-1)return 'AR';
+    return 'PA';
+  }
+  function locBadge(loc){
+    var c=LOC_COLORS[locKey(loc)];
+    return '<span class="loc-badge" style="background:'+c+'1f;border-color:'+c+'55">'+
+      '<span class="loc-dot" style="background:'+c+';box-shadow:0 0 7px '+c+'"></span>'+esc(loc)+'</span>';
+  }
+
+  /* one color per niche, shared with the dashboard's niche chart */
+  var NICHE_COLORS={
+    'Concessionária':'#ee4f4f','Finanças':'#4fee7d','Saúde':'#ab4fee','Streaming':'#eeda4f',
+    'E-commerce':'#4fd3ee','Órgão Público':'#ee4fa5','Supermercado':'#76ee4f','Indústria de Bebidas':'#554fee',
+    'Licitação':'#ee844f','Pesca':'#4feeb2','Advocacia':'#e14fee','Moda':'#ccee4f',
+    'Seguros':'#4f9eee','Imobiliária':'#ee4f6f','RH':'#4fee5c','Shopping':'#8b4fee',
+    'Mobilidade Urbana':'#eeb94f','Fast Food':'#4feee7'
+  };
+  function nicheBadge(niche){
+    var c=NICHE_COLORS[niche]||'#8592a6';
+    return '<span class="loc-badge" style="background:'+c+'1f;border-color:'+c+'55">'+
+      '<span class="loc-dot" style="background:'+c+';box-shadow:0 0 7px '+c+'"></span>'+esc(niche)+'</span>';
+  }
+
+  /* ---------------- scroll reveal (also used for dynamically-rendered case content) ---------------- */
+  var revealReduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var revealIO = null;
+  if(!revealReduced && 'IntersectionObserver' in window){
+    document.documentElement.classList.add('reveal-ready');
+    revealIO = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          en.target.classList.add('in');
+          revealIO.unobserve(en.target);
+        }
+      });
+    },{threshold:.01,rootMargin:'0px 0px 150px 0px'});
+  }
+  function observeReveals(root){
+    var els=(root||document).querySelectorAll('.reveal');
+    if(revealIO){ els.forEach(function(el){revealIO.observe(el);}); }
+    else{ els.forEach(function(el){el.classList.add('in');}); }
+  }
+
   /* ---------------- build cards ---------------- */
   var grid=document.getElementById('cardGrid');
   CASES.forEach(function(c,idx){
     var b=document.createElement('button');
-    b.className='ccard';
+    b.className='ccard reveal';
     b.setAttribute('data-idx',idx);
     b.setAttribute('data-tags',c.tags.join(' '));
     b.setAttribute('aria-label','Abrir case '+c.title);
@@ -2939,6 +3139,7 @@
       '<div class="cc-tags">'+
         c.chips.map(function(t,i){return '<span'+(i===c.chips.length-1?' class="more"':'')+'>'+esc(t)+'</span>';}).join('')+
       '</div>'+
+      '<div class="cc-badges">'+nicheBadge(c.niche)+locBadge(c.loc)+'</div>'+
       '<div class="cc-foot">'+
         '<span class="cc-open">Ver case completo <span class="arw">→</span></span>'+
         '<span class="cc-year">'+esc(c.year)+'</span>'+
@@ -2974,45 +3175,67 @@
   emptyMsg.querySelector('.lnk').addEventListener('click',function(){applyFilter('all');});
   applyFilter('all');
 
-  /* ---------------- modal render ---------------- */
-  var ovl=document.getElementById('ovl'),
+  /* ---------------- case detail (full page view) ---------------- */
+  var caseView=document.getElementById('caseView'),
+      casesSection=document.getElementById('cases'),
+      contatoSection=document.getElementById('contato'),
+      pageHeader=document.getElementById('pageHeader'),
       shScroll=document.getElementById('shScroll'),
       shKind=document.getElementById('shKind'),
+      shLoc=document.getElementById('shLoc'),
+      shNiche=document.getElementById('shNiche'),
       shTitle=document.getElementById('shTitle'),
       shSub=document.getElementById('shSub'),
-      btnClose=document.getElementById('btnClose'),
+      shTimeline=document.getElementById('shTimeline'),
+      btnBack=document.getElementById('btnBack'),
       btnPrev=document.getElementById('btnPrev'),
       btnNext=document.getElementById('btnNext'),
-      current=-1, lastFocus=null;
+      current=-1;
 
   function flowHTML(items){
     return '<div class="flow">'+items.map(function(s,i){
-      return (i?'<div class="flow-arrow">→</div>':'')+
-        '<div class="flow-step"><span class="fs-i">'+s.i+'</span><span class="fs-t">'+esc(s.t)+'</span><span class="fs-d">'+esc(s.d)+'</span></div>';
+      return (i?'<div class="flow-arrow"><span class="fa-spark"></span></div>':'')+
+        '<div class="flow-step reveal" tabindex="0"><span class="fs-n">'+(i+1)+'</span><span class="fs-i">'+s.i+'</span><span class="fs-t">'+esc(s.t)+'</span><span class="fs-d">'+esc(s.d)+'</span></div>';
     }).join('')+'</div>';
   }
   function modsHTML(items){
     return '<div class="mods">'+items.map(function(m){
-      return '<div class="mod"><div class="mi">'+m.i+'</div><div class="mt">'+esc(m.t)+'</div><div class="md">'+esc(m.d)+'</div></div>';
+      return '<div class="mod reveal"><div class="mi">'+m.i+'</div><div class="mt">'+esc(m.t)+'</div><div class="md">'+esc(m.d)+'</div></div>';
     }).join('')+'</div>';
   }
   function istatsHTML(items){
     return '<div class="istats">'+items.map(function(s){
-      return '<div class="istat"><div class="in">'+raw(s.n)+'</div><div class="il">'+esc(s.l)+'</div></div>';
+      return '<div class="istat reveal"><div class="in">'+raw(s.n)+'</div><div class="il">'+esc(s.l)+'</div></div>';
     }).join('')+'</div>';
   }
   function archHTML(layers){
     return '<div class="arch">'+layers.map(function(l,i){
-      return (i?'<div class="arch-flow">↕</div>':'')+
-        '<div class="arch-layer"><span class="al-name">'+esc(l.name)+'</span><div class="al-items">'+
+      return (i?'<div class="arch-flow"><span class="af-arrow">↕</span></div>':'')+
+        '<div class="arch-layer reveal" tabindex="0"><span class="al-name">'+esc(l.name)+'</span><div class="al-items">'+
         l.items.map(function(x){return '<span>'+esc(x)+'</span>';}).join('')+'</div></div>';
     }).join('')+'</div>';
+  }
+  var CAREER_START=2017, CAREER_END=2026.6;
+  function caseTimelineHTML(yearStr){
+    var span=CAREER_END-CAREER_START;
+    var parts=String(yearStr).split('-').map(function(s){return parseFloat(s);});
+    var start=parts[0];
+    var end=(parts.length>1?parts[1]:parts[0])+0.9;
+    var leftPct=Math.max(0,Math.min(100,(start-CAREER_START)/span*100));
+    var widthPct=Math.max(2,Math.min(100-leftPct,(end-start)/span*100));
+    return '<div class="case-tl">'+
+      '<div class="case-tl-track"><span class="case-tl-seg" style="left:'+leftPct.toFixed(1)+'%;width:'+widthPct.toFixed(1)+'%" title="'+esc(yearStr)+' na minha trajetória"></span></div>'+
+      '<div class="case-tl-labels"><span>2017</span><span>hoje</span></div>'+
+      '</div>';
   }
 
   function render(c){
     shKind.textContent=c.kind;
     shTitle.textContent=c.title;
     shSub.textContent=c.sub;
+    shNiche.innerHTML=nicheBadge(c.niche);
+    shLoc.innerHTML=locBadge(c.loc);
+    shTimeline.innerHTML=caseTimelineHTML(c.year);
 
     var body=
       '<div class="case-body">'+
@@ -3044,22 +3267,38 @@
     shScroll.scrollTop=0;
     btnPrev.disabled = current<=0;
     btnNext.disabled = current>=CASES.length-1;
+
+    /* interactive: click to pin/highlight a flow step or architecture layer */
+    shScroll.querySelectorAll('.flow-step,.arch-layer').forEach(function(el){
+      el.addEventListener('click',function(){el.classList.toggle('active');});
+      el.addEventListener('keydown',function(e){
+        if(e.key==='Enter'||e.key===' '){e.preventDefault();el.classList.toggle('active');}
+      });
+    });
   }
 
+  function jumpTop(){
+    window.scrollTo({top:0,left:0,behavior:'instant'});
+  }
   function open(i){
     current=i;
-    lastFocus=document.activeElement;
     render(CASES[i]);
-    ovl.classList.add('show');
-    document.body.classList.add('locked');
+    casesSection.hidden=true;
+    contatoSection.hidden=true;
+    pageHeader.hidden=true;
+    caseView.hidden=false;
     history.replaceState(null,'','#'+CASES[i].id);
-    btnClose.focus();
+    observeReveals(shScroll);
+    jumpTop();
+    shTitle.focus({preventScroll:true});
   }
   function close(){
-    ovl.classList.remove('show');
-    document.body.classList.remove('locked');
+    caseView.hidden=true;
+    casesSection.hidden=false;
+    contatoSection.hidden=false;
+    pageHeader.hidden=false;
     history.replaceState(null,'','#cases');
-    if(lastFocus&&lastFocus.focus)lastFocus.focus();
+    jumpTop();
     current=-1;
   }
   function step(d){
@@ -3067,26 +3306,20 @@
     if(n<0||n>=CASES.length)return;
     current=n;
     render(CASES[n]);
+    observeReveals(shScroll);
     history.replaceState(null,'','#'+CASES[n].id);
-    ovl.scrollTop=0;
+    jumpTop();
+    shTitle.focus({preventScroll:true});
   }
 
-  btnClose.addEventListener('click',close);
+  btnBack.addEventListener('click',close);
   btnPrev.addEventListener('click',function(){step(-1);});
   btnNext.addEventListener('click',function(){step(1);});
-  ovl.addEventListener('click',function(e){if(e.target===ovl)close();});
   document.addEventListener('keydown',function(e){
-    if(!ovl.classList.contains('show'))return;
+    if(caseView.hidden)return;
     if(e.key==='Escape')close();
     else if(e.key==='ArrowRight')step(1);
     else if(e.key==='ArrowLeft')step(-1);
-    else if(e.key==='Tab'){
-      var f=ovl.querySelectorAll('button:not(:disabled), a[href]');
-      if(!f.length)return;
-      var first=f[0],last=f[f.length-1];
-      if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}
-      else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}
-    }
   });
 
   /* deep link: /cases.html#praefectus opens that case */
@@ -3110,6 +3343,28 @@
       links.classList.remove('open');
     });
   });
+
+  observeReveals(document);
+})();
+(function(){
+  /* mouse spotlight glow */
+  if(window.matchMedia && matchMedia('(hover:none),(pointer:coarse)').matches) return;
+  var glow=document.createElement('div');
+  glow.className='mouse-glow';
+  document.body.appendChild(glow);
+  var mx=0,my=0,ticking=false;
+  document.addEventListener('mousemove',function(e){
+    mx=e.clientX;my=e.clientY;
+    glow.classList.add('show');
+    if(!ticking){
+      ticking=true;
+      requestAnimationFrame(function(){
+        glow.style.transform='translate('+mx+'px,'+my+'px) translate(-50%,-50%)';
+        ticking=false;
+      });
+    }
+  });
+  document.addEventListener('mouseleave',function(){glow.classList.remove('show');});
 })();
 </script>
 </body>
