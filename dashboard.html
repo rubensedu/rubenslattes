@@ -9,16 +9,16 @@
 <meta property="og:description" content="Números e gráficos sobre minha trajetória profissional: cases, tecnologias, localização e nichos de mercado atendidos.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta name="theme-color" content="#0a0e14">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230a0e14'/%3E%3Ctext x='50' y='70' font-family='Arial, sans-serif' font-weight='700' font-size='60' fill='%23c8ff3d' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%232563eb'/%3E%3Ctext x='50' y='70' font-family='Arial, sans-serif' font-weight='700' font-size='60' fill='%23ffffff' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#0a0e14;--panel:#111721;--panel-2:#0d131c;--line:#1e2836;
-    --fog:#8592a6;--mist:#c4cddb;--paper:#eef2f8;
-    --lime:#c8ff3d;--lime-dim:#9fd020;--violet:#7c5cff;--cyan:#3dd7ff;
+    --ink:#ffffff;--panel:#ffffff;--panel-2:#f6f7f9;--line:#e5e7eb;
+    --fog:#6b7280;--mist:#374151;--paper:#111827;
+    --lime:#1e3a5f;--lime-dim:#9ca3af;--violet:#1e3a5f;--cyan:#1e3a5f;
   }
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
@@ -33,53 +33,41 @@
   :focus-visible{outline:2px solid var(--lime);outline-offset:3px}
 
   /* nav */
-  .nav{position:sticky;top:0;z-index:50;background:rgba(10,14,20,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+  .nav{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.85);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
   .nav-inner{max-width:1080px;margin:0 auto;padding:12px 28px;display:flex;align-items:center;justify-content:space-between;gap:20px;position:relative}
-  .nav-brand{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.1rem;color:var(--paper);text-decoration:none;letter-spacing:-.02em;white-space:nowrap}
+  .nav-brand{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:1.1rem;color:var(--paper);text-decoration:none;letter-spacing:-.02em;white-space:nowrap}
   .nav-brand span{color:var(--lime)}
   .nav-links{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
-  .nav-links a{font-family:'IBM Plex Mono',monospace;font-size:.78rem;color:var(--fog);text-decoration:none;padding:8px 12px;border-radius:8px;letter-spacing:.02em;transition:.15s;white-space:nowrap;position:relative}
+  .nav-links a{font-family:'Inter',sans-serif;font-size:.78rem;color:var(--fog);text-decoration:none;padding:8px 12px;border-radius:8px;letter-spacing:.02em;transition:.15s;white-space:nowrap;position:relative}
   .nav-links a:hover{color:var(--paper);background:var(--panel)}
   .nav-links a.active{color:var(--lime)}
   .nav-links a::after{content:"";position:absolute;left:12px;right:12px;bottom:2px;height:1px;background:var(--lime);transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
   .nav-links a:hover::after,.nav-links a.active::after{transform:scaleX(1)}
-  .nav-cta{border:1px solid var(--lime-dim);color:var(--lime)!important;margin-left:6px;animation:ctaGlow 3.2s ease-in-out infinite}
+  .nav-cta{border:1px solid var(--lime-dim);color:var(--lime)!important;margin-left:6px}
   .nav-cta:hover{background:var(--lime)!important;color:var(--ink)!important}
   .nav-toggle{display:none;background:none;border:1px solid var(--line);color:var(--mist);font-size:1.2rem;padding:6px 12px;border-radius:8px;cursor:pointer}
-  @keyframes ctaGlow{0%,100%{box-shadow:0 0 0 rgba(200,255,61,0)}50%{box-shadow:0 0 16px rgba(200,255,61,.35)}}
-  .nav-brand span{animation:cursorBlink 1.2s step-end infinite}
-  @keyframes cursorBlink{0%,49%{opacity:1}50%,100%{opacity:.15}}
 
   header.wrap{padding:56px 28px 40px}
-  .eyebrow{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--lime);display:flex;align-items:center;gap:10px;margin-bottom:24px}
-  .eyebrow::before{content:"";width:8px;height:8px;background:var(--lime);border-radius:50%;box-shadow:0 0 14px var(--lime);animation:pulse 2s infinite}
+  .eyebrow{font-family:'Inter',sans-serif;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--lime);display:flex;align-items:center;gap:10px;margin-bottom:24px}
+  .eyebrow::before{content:"";width:8px;height:8px;background:var(--lime);border-radius:50%;animation:pulse 2s infinite}
   @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
-  h1{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(2.6rem,7vw,4.6rem);line-height:1;letter-spacing:-.03em;color:var(--paper)}
+  h1{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:clamp(2.6rem,7vw,4.6rem);line-height:1;letter-spacing:-.03em;color:var(--paper)}
   h1 .accent{background:linear-gradient(100deg,var(--lime),var(--cyan) 55%,var(--violet));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;
     background-size:220% auto;animation:gradientShift 7s ease-in-out infinite}
   @keyframes gradientShift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
-  .lead{font-family:'Space Grotesk',sans-serif;font-size:clamp(1.02rem,2.3vw,1.3rem);color:var(--mist);margin-top:20px;max-width:720px;line-height:1.5}
+  .lead{font-family:'Plus Jakarta Sans',sans-serif;font-size:clamp(1.02rem,2.3vw,1.3rem);color:var(--mist);margin-top:20px;max-width:720px;line-height:1.5}
   header.wrap>*{animation:heroIn .7s cubic-bezier(.2,.7,.2,1) both}
   header.wrap .eyebrow{animation-delay:.05s}
   header.wrap h1{animation-delay:.12s}
   header.wrap .lead{animation-delay:.22s}
   @keyframes heroIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 
-  .scan-line{position:fixed;left:0;right:0;top:-160px;height:160px;z-index:0;pointer-events:none;
-    background:linear-gradient(rgba(200,255,61,0),rgba(200,255,61,.06) 45%,rgba(61,215,255,.08) 55%,rgba(200,255,61,0));
-    animation:scanMove 11s linear infinite}
-  @keyframes scanMove{0%{transform:translateY(0)}100%{transform:translateY(calc(100vh + 320px))}}
-  .mouse-glow{position:fixed;top:0;left:0;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:2;
-    background:radial-gradient(circle,rgba(200,255,61,.07),rgba(61,215,255,.03) 45%,transparent 70%);
-    transform:translate(-50%,-50%);opacity:0;transition:opacity .4s}
-  .mouse-glow.show{opacity:1}
-  @media(hover:none),(pointer:coarse){.mouse-glow{display:none}}
 
   section.wrap{padding:14px 28px 58px}
   .s-head{display:flex;align-items:baseline;gap:16px;margin-bottom:28px}
-  .s-idx{font-family:'IBM Plex Mono',monospace;font-size:.8rem;color:var(--lime);letter-spacing:.1em}
-  .s-title{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:1.5rem;color:var(--paper);letter-spacing:-.01em}
-  .s-note{font-family:'IBM Plex Mono',monospace;font-size:.72rem;color:var(--fog);letter-spacing:.02em}
+  .s-idx{font-family:'Inter',sans-serif;font-size:.8rem;color:var(--lime);letter-spacing:.1em}
+  .s-title{font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:1.5rem;color:var(--paper);letter-spacing:-.01em}
+  .s-note{font-family:'Inter',sans-serif;font-size:.72rem;color:var(--fog);letter-spacing:.02em}
   .s-rule{flex:1;height:1px;background:linear-gradient(90deg,var(--line) 0%,var(--line) 42%,var(--lime) 50%,var(--line) 58%,var(--line) 100%);
     background-size:280% 100%;animation:ruleSpark 4.5s linear infinite}
   @keyframes ruleSpark{0%{background-position:100% 0}100%{background-position:-180% 0}}
@@ -88,63 +76,80 @@
   .dash-stats{display:grid;grid-template-columns:repeat(6,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden}
   .dstat{background:var(--panel);padding:24px 16px;transition:background .2s}
   .dstat:hover{background:var(--panel-2)}
-  .dstat .num{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(1.6rem,3.4vw,2.3rem);color:var(--paper);line-height:1;letter-spacing:-.02em;
-    animation:numGlow 4.5s ease-in-out infinite}
+  .dstat .num{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:clamp(1.6rem,3.4vw,2.3rem);color:var(--paper);line-height:1;letter-spacing:-.02em}
   .dstat:nth-child(2) .num{animation-delay:.4s}
   .dstat:nth-child(3) .num{animation-delay:.8s}
   .dstat:nth-child(4) .num{animation-delay:1.2s}
   .dstat:nth-child(5) .num{animation-delay:1.6s}
   .dstat:nth-child(6) .num{animation-delay:2s}
-  @keyframes numGlow{0%,100%{text-shadow:0 0 0 rgba(200,255,61,0)}50%{text-shadow:0 0 20px rgba(200,255,61,.3)}}
   .dstat .num i{color:var(--lime);font-style:normal;font-size:.6em}
-  .dstat .lbl{font-family:'IBM Plex Mono',monospace;font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;color:var(--fog);margin-top:10px;line-height:1.4}
+  .dico{width:38px;height:38px;border-radius:11px;background:#f3f4f6;color:#1e3a5f;display:grid;place-items:center;margin-bottom:16px}
+  .dico svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .dstat .lbl{font-family:'Inter',sans-serif;font-size:.62rem;letter-spacing:.06em;text-transform:uppercase;color:var(--fog);margin-top:10px;line-height:1.4}
 
   /* ---------- chart cards ---------- */
   .chart-grid{display:grid;grid-template-columns:1fr;gap:20px}
   .chart-card{border:1px solid var(--line);border-radius:16px;background:var(--panel);padding:26px 26px 22px}
   .chart-top{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:22px;flex-wrap:wrap}
-  .chart-title{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:1.05rem;color:var(--paper)}
-  .chart-sub{font-family:'IBM Plex Mono',monospace;font-size:.7rem;color:var(--fog);margin-top:5px;letter-spacing:.02em}
-  .tbl-toggle{font-family:'IBM Plex Mono',monospace;font-size:.68rem;color:var(--mist);background:var(--panel-2);border:1px solid var(--line);border-radius:999px;padding:6px 13px;cursor:pointer;transition:.18s;white-space:nowrap}
+  .chart-title{font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:1.05rem;color:var(--paper)}
+  .chart-sub{font-family:'Inter',sans-serif;font-size:.7rem;color:var(--fog);margin-top:5px;letter-spacing:.02em}
+  .tbl-toggle{font-family:'Inter',sans-serif;font-size:.68rem;color:var(--mist);background:var(--panel-2);border:1px solid var(--line);border-radius:999px;padding:6px 13px;cursor:pointer;transition:.18s;white-space:nowrap}
+  .chart-title{display:flex;align-items:center;gap:10px}
+  .cico{width:32px;height:32px;border-radius:9px;background:#f3f4f6;color:#1e3a5f;display:grid;place-items:center;flex:none}
+  .cico svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .tbl-toggle{display:inline-flex;align-items:center;gap:6px}
+  .tbl-toggle svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+  .chart-sub{margin-left:42px}
+  .s-lead{max-width:760px;margin:-14px 0 28px;font-size:1.02rem;color:var(--mist);line-height:1.6}
+  .lead b{color:var(--paper);font-weight:600}
+  .dstat .ctx{font-size:.74rem;color:var(--mist);margin-top:4px}
+  .insight{display:flex;align-items:flex-start;gap:18px;margin-top:22px;padding:18px 20px;background:#f6f7f9;border:1px solid var(--line);border-radius:14px}
+  .ins-k{font-family:'Plus Jakarta Sans',sans-serif;font-weight:800;font-size:2rem;line-height:1;color:#1e3a5f;letter-spacing:-.02em;min-width:72px}
+  .insight p{font-size:.9rem;color:var(--mist);line-height:1.55;margin:0}
+  .insight p b{color:var(--paper);font-weight:600}
+  @media(max-width:600px){.insight{flex-direction:column;gap:8px}}
   .tbl-toggle:hover{border-color:var(--lime-dim);color:var(--paper)}
-  .bar-row{display:grid;grid-template-columns:132px 1fr 42px;align-items:center;gap:12px;padding:7px 0;border-radius:8px;cursor:default}
-  .bar-label{font-family:'IBM Plex Mono',monospace;font-size:.74rem;color:var(--mist);line-height:1.3}
+  .bar-row{display:grid;grid-template-columns:190px 1fr 42px;align-items:center;gap:12px;padding:7px 0;border-radius:8px;cursor:default}
+  .bar-label,.chart-tbl td.l{display:flex;align-items:center;gap:9px}
+  .bl-ico{width:24px;height:24px;border-radius:7px;background:#f3f4f6;color:#1e3a5f;display:grid;place-items:center;flex:none}
+  .bl-ico svg{width:14px;height:14px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+  .bar-label{font-family:'Inter',sans-serif;font-size:.74rem;color:var(--mist);line-height:1.3}
   .bar-track{height:14px;border-radius:7px;background:var(--panel-2);border:1px solid var(--line);overflow:hidden;position:relative}
   .bar-fill{display:block;height:100%;border-radius:6px 3px 3px 6px;transition:width .9s cubic-bezier(.2,.8,.2,1),filter .15s;width:0%}
   .bar-row:hover .bar-fill,.bar-row:focus-visible .bar-fill{filter:brightness(1.25)}
   .bar-row:hover .bar-track,.bar-row:focus-visible .bar-track{border-color:var(--lime-dim)}
-  .bar-val{font-family:'IBM Plex Mono',monospace;font-size:.78rem;color:var(--paper);text-align:right;font-weight:600}
+  .bar-val{font-family:'Inter',sans-serif;font-size:.78rem;color:var(--paper);text-align:right;font-weight:600}
   .chart-tbl{display:none;width:100%;border-collapse:collapse;margin-top:4px}
   .chart-tbl.show{display:table}
-  .chart-tbl th,.chart-tbl td{text-align:left;font-family:'IBM Plex Mono',monospace;font-size:.78rem;padding:9px 10px;border-bottom:1px solid var(--line);color:var(--mist)}
+  .chart-tbl th,.chart-tbl td{text-align:left;font-family:'Inter',sans-serif;font-size:.78rem;padding:9px 10px;border-bottom:1px solid var(--line);color:var(--mist)}
   .chart-tbl th{color:var(--lime);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase}
   .chart-tbl td.v{text-align:right;color:var(--paper);font-weight:600}
   .chart-bars.hide{display:none}
   .chart-tip{position:fixed;z-index:200;pointer-events:none;background:var(--panel-2);border:1px solid var(--lime-dim);border-radius:8px;
-    padding:7px 11px;font-family:'IBM Plex Mono',monospace;font-size:.72rem;color:var(--paper);opacity:0;transition:opacity .12s;white-space:nowrap;box-shadow:0 12px 28px -12px rgba(0,0,0,.8)}
+    padding:7px 11px;font-family:'Inter',sans-serif;font-size:.72rem;color:var(--paper);opacity:0;transition:opacity .12s;white-space:nowrap;box-shadow:0 12px 28px -12px rgba(15,23,42,.10)}
   .chart-tip b{color:var(--lime)}
   .chart-tip.show{opacity:1}
   @media(min-width:860px){.chart-grid{grid-template-columns:1.3fr 1fr}.chart-grid .full{grid-column:1/-1}}
 
   /* ---------- stacked bar (part-to-whole) ---------- */
   .stack-bar{display:flex;height:38px;border-radius:9px;overflow:hidden;border:1px solid var(--line)}
-  .stack-seg{display:flex;align-items:center;justify-content:center;font-family:'IBM Plex Mono',monospace;font-size:.78rem;font-weight:600;color:var(--ink);transition:filter .15s;white-space:nowrap}
+  .stack-seg{display:flex;align-items:center;justify-content:center;font-family:'Inter',sans-serif;font-size:.78rem;font-weight:600;color:var(--ink);transition:filter .15s;white-space:nowrap}
   .stack-seg:hover{filter:brightness(1.15)}
-  .gl-item{display:inline-flex;align-items:center;gap:8px;font-family:'IBM Plex Mono',monospace;font-size:.72rem;color:var(--fog)}
+  .gl-item{display:inline-flex;align-items:center;gap:8px;font-family:'Inter',sans-serif;font-size:.72rem;color:var(--fog)}
   .gl-swatch{width:14px;height:8px;border-radius:3px;display:inline-block}
   .gantt-legend{display:flex;gap:20px;margin-top:14px;flex-wrap:wrap}
 
   /* ---------- gantt / career timeline ---------- */
   .gantt-axis{display:grid;grid-template-columns:170px 1fr;gap:14px;margin-bottom:6px}
   .gantt-axis-track{position:relative;height:18px}
-  .gantt-tick{position:absolute;top:0;font-family:'IBM Plex Mono',monospace;font-size:.64rem;color:var(--fog);transform:translateX(-4px)}
+  .gantt-tick{position:absolute;top:0;font-family:'Inter',sans-serif;font-size:.64rem;color:var(--fog);transform:translateX(-4px)}
   .gantt-row{display:grid;grid-template-columns:170px 1fr;align-items:center;gap:14px;margin-bottom:12px}
-  .gantt-label{font-family:'IBM Plex Mono',monospace;font-size:.72rem;color:var(--fog);line-height:1.5}
-  .gantt-label b{display:block;color:var(--paper);font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:.86rem}
+  .gantt-label{font-family:'Inter',sans-serif;font-size:.72rem;color:var(--fog);line-height:1.5}
+  .gantt-label b{display:block;color:var(--paper);font-family:'Plus Jakarta Sans',sans-serif;font-weight:600;font-size:.86rem}
   .gantt-track{position:relative;height:24px;background:var(--panel-2);border:1px solid var(--line);border-radius:7px}
   .gantt-bar{position:absolute;top:3px;bottom:3px;border-radius:5px;background:var(--fog);opacity:.55;transition:filter .15s;cursor:default}
   .gantt-bar:hover{filter:brightness(1.4)}
-  .gantt-bar.now{background:var(--lime);opacity:1;box-shadow:0 0 14px rgba(200,255,61,.5);animation:pulse 2.4s infinite}
+  .gantt-bar.now{background:var(--lime);opacity:1;animation:pulse 2.4s infinite}
   @media(max-width:760px){
     .gantt-axis,.gantt-row{grid-template-columns:100px 1fr;gap:8px}
     .gantt-label{font-size:.66rem}
@@ -154,33 +159,33 @@
   /* ---------- achievement highlights ---------- */
   .ach-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
   .ach-card{border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:22px;position:relative;overflow:hidden;transition:border-color .25s,transform .25s,box-shadow .25s}
-  .ach-card::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .25s;background:radial-gradient(circle at 90% 6%,rgba(124,92,255,.16),transparent 58%)}
-  .ach-card:hover{transform:translateY(-4px);border-color:var(--lime-dim);box-shadow:0 20px 44px -26px rgba(0,0,0,.85)}
+  .ach-card::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:0;transition:opacity .25s;background:radial-gradient(circle at 90% 6%,transparent,transparent 58%)}
+  .ach-card:hover{transform:translateY(-4px);border-color:var(--lime-dim);box-shadow:0 20px 44px -26px rgba(15,23,42,.10)}
   .ach-card:hover::before{opacity:1}
-  .ach-num{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:2.1rem;color:var(--paper);letter-spacing:-.02em;position:relative;z-index:1}
+  .ach-num{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:2.1rem;color:var(--paper);letter-spacing:-.02em;position:relative;z-index:1}
   .ach-lbl{font-size:.88rem;color:var(--mist);margin-top:6px;position:relative;z-index:1}
-  .ach-src{font-family:'IBM Plex Mono',monospace;font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;color:var(--lime);margin-top:12px;position:relative;z-index:1}
+  .ach-src{font-family:'Inter',sans-serif;font-size:.66rem;letter-spacing:.06em;text-transform:uppercase;color:var(--lime);margin-top:12px;position:relative;z-index:1}
 
   /* ---------- brand cloud ---------- */
   .brand-cloud{display:flex;flex-wrap:wrap;gap:8px}
-  .brand-tag{font-family:'IBM Plex Mono',monospace;font-size:.82rem;color:var(--mist);padding:8px 15px;border:1px solid var(--line);border-radius:999px;background:var(--panel-2);transition:.18s}
+  .brand-tag{font-family:'Inter',sans-serif;font-size:.82rem;color:var(--mist);padding:8px 15px;border:1px solid var(--line);border-radius:999px;background:var(--panel-2);transition:.18s}
   .brand-tag:hover{border-color:var(--cyan);color:var(--paper)}
   .brand-tag.more{color:var(--fog);border-style:dashed}
 
   /* ---------- cta ---------- */
   .cta-band{border:1px solid var(--lime-dim);border-radius:18px;background:linear-gradient(160deg,var(--panel),var(--panel-2));padding:42px 34px;text-align:center;margin:8px 0 30px}
-  .cta-band h2{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(1.6rem,4.6vw,2.4rem);color:var(--paper);letter-spacing:-.02em;margin-bottom:14px}
+  .cta-band h2{font-family:'Plus Jakarta Sans',sans-serif;font-weight:700;font-size:clamp(1.6rem,4.6vw,2.4rem);color:var(--paper);letter-spacing:-.02em;margin-bottom:14px}
   .cta-band p{color:var(--mist);max-width:560px;margin:0 auto 26px;font-size:1.03rem}
   .btns{display:flex;gap:14px;justify-content:center;flex-wrap:wrap}
-  .btn{font-family:'IBM Plex Mono',monospace;font-size:.85rem;text-decoration:none;padding:13px 24px;border-radius:10px;transition:.2s}
-  .btn-p{background:var(--lime);color:var(--ink);font-weight:600;animation:ctaGlow 3.2s ease-in-out infinite}
+  .btn{font-family:'Inter',sans-serif;font-size:.85rem;text-decoration:none;padding:13px 24px;border-radius:10px;transition:.2s}
+  .btn-p{background:var(--lime);color:var(--ink);font-weight:600}
   .btn-p:hover{background:var(--lime-dim)}
   .btn-s{border:1px solid var(--line);color:var(--mist);background:var(--panel)}
   .btn-s:hover{border-color:var(--lime);color:var(--paper)}
 
   footer.wrap{border-top:1px solid var(--line);margin-top:10px;padding:44px 28px 66px}
   .links{display:flex;flex-wrap:wrap;gap:14px}
-  .lk{font-family:'IBM Plex Mono',monospace;font-size:.85rem;color:var(--mist);text-decoration:none;padding:12px 20px;border:1px solid var(--line);border-radius:10px;background:var(--panel);transition:.2s}
+  .lk{font-family:'Inter',sans-serif;font-size:.85rem;color:var(--mist);text-decoration:none;padding:12px 20px;border:1px solid var(--line);border-radius:10px;background:var(--panel);transition:.2s}
   .lk:hover{border-color:var(--lime);color:var(--paper);background:var(--panel-2)}
   .lk span{color:var(--fog)}
 
@@ -198,158 +203,183 @@
 
   @media(max-width:760px){
     .dash-stats{grid-template-columns:repeat(2,1fr)}
-    .bar-row{grid-template-columns:96px 1fr 38px;gap:8px}
+    .bar-row{grid-template-columns:150px 1fr 34px;gap:8px}
     .bar-label{font-size:.68rem}
     header.wrap{padding:64px 28px 30px}
     .nav-toggle{display:block}
-    .nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;background:rgba(10,14,20,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:12px 20px}
+    .nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;background:rgba(255,255,255,.98);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:12px 20px}
     .nav-links.open{display:flex}
     .nav-links a{padding:12px 10px;font-size:.9rem}
     .nav-cta{margin-left:0;text-align:center}
   }
   @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+  /* ---------- tema claro ---------- */
+  .grid-bg{opacity:.55}
+  .nav-brand{white-space:nowrap}
+
+  /* ---------- botão voltar ---------- */
+  .page-back,.case-back{display:inline-flex;align-items:center;gap:6px;font-family:'Inter',sans-serif;font-size:.84rem;font-weight:500;color:var(--paper);
+    background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px 14px;margin-bottom:22px;text-decoration:none;cursor:pointer;transition:border-color .2s,color .2s}
+  .page-back:hover,.case-back:hover{border-color:var(--lime);color:var(--lime)}
 </style>
+<link rel="stylesheet" href="/css/experience.css">
+<script>if('scrollRestoration' in history)history.scrollRestoration='manual';</script>
 </head>
 <body>
-<div class="grid-bg"></div>
-<div class="scan-line"></div>
 <div class="content">
 
 <nav class="nav">
   <div class="nav-inner">
-    <a href="index.html" class="nav-brand">RE<span>_//</span></a>
-    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">☰</button>
+    <a href="index.html" class="nav-brand">Rubens Eduardo</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">Menu</button>
     <div class="nav-links" id="navLinks">
-      <a href="index.html">Currículo</a>
-      <a href="cases.html">Cases</a>
-      <a href="dashboard.html" class="active">Dashboard</a>
-      <a href="#contato" class="nav-cta">Contato</a>
+      <a href="index.html#sobre">Perfil</a>
+      <a href="index.html#expertise">Atuação</a>
+      <a href="index.html#servicos">Como trabalho</a>
+      <a href="index.html#historia">Trajetória</a>
+      <a href="index.html#stack">Stack</a>
+      <span class="nav-sep" aria-hidden="true"></span>
+      <a href="cases.html" class="nav-feat"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Cases</a>
+      <a href="dashboard.html" class="nav-feat active" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Dashboard</a>
+      <a href="#contato" class="nav-cta">Fale comigo</a>
     </div>
   </div>
 </nav>
 
+<div class="page-hero">
 <header class="wrap">
+  <a class="page-back" href="index.html" data-back>← Voltar</a>
   <div class="eyebrow">Dashboard · Dados & Trajetória</div>
   <h1>Minha trajetória <span class="accent">em números</span></h1>
-  <p class="lead">Uma leitura objetiva do que está por trás de quase uma década de carreira: projetos entregues, tecnologias dominadas e o alcance real do meu trabalho — sem enfeite, só dado.</p>
+  <p class="lead">Quase uma década transformando dados em decisão e, hoje, em produto. <b><span data-s="total">44</span> cases documentados, <span data-s="clients">30</span>+ empresas e <span data-s="nNiche">24</span> mercados diferentes</b>: cada número abaixo tem cliente, problema e resultado reais por trás.</p>
 </header>
+</div>
 
 <section class="wrap" id="panorama">
   <div class="s-head reveal"><span class="s-idx">01</span><span class="s-title">Panorama geral</span><span class="s-rule"></span></div>
+  <p class="s-lead reveal">De analista de BI a arquiteto de produtos com IA. Uma trajetória construída projeto a projeto, sem pular etapas.</p>
   <div class="dash-stats">
-    <div class="dstat reveal"><div class="num"><span class="cnum" data-target="9">9</span><i>+</i></div><div class="lbl">Anos de carreira</div></div>
-    <div class="dstat reveal"><div class="num"><span class="cnum" data-target="30">30</span><i>+</i></div><div class="lbl">Empresas atendidas</div></div>
-    <div class="dstat reveal"><div class="num"><span class="cnum" data-target="42">42</span></div><div class="lbl">Cases documentados</div></div>
-    <div class="dstat reveal"><div class="num"><span class="cnum" data-target="101">101</span></div><div class="lbl">Tecnologias aplicadas</div></div>
-    <div class="dstat reveal"><div class="num"><span class="cnum" data-target="7">7</span></div><div class="lbl">Certificações</div></div>
-    <div class="dstat reveal"><div class="num"><span class="cnum" data-target="3">3</span></div><div class="lbl">Palestras ministradas</div></div>
+    <div class="dstat reveal"><span class="dico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 7V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v2M2 13h20"/></svg></span><div class="num"><span class="cnum" data-target="9">9</span><i>+</i></div><div class="lbl">Anos de carreira</div><div class="ctx">desde 2017, sem pausa</div></div>
+    <div class="dstat reveal"><span class="dico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 21h18M5 21V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v16M15 21V10h4a2 2 0 0 1 2 2v9M9 7h2M9 11h2M9 15h2"/></svg></span><div class="num"><span class="cnum" data-target="30" data-s-target="clients">30</span><i>+</i></div><div class="lbl">Empresas atendidas</div><div class="ctx">de startups a multinacionais</div></div>
+    <div class="dstat reveal"><span class="dico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></svg></span><div class="num"><span class="cnum" data-target="44" data-s-target="total">44</span></div><div class="lbl">Cases documentados</div><div class="ctx">em <span data-s="nNiche">24</span> mercados diferentes</div></div>
+    <div class="dstat reveal"><span class="dico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M8 6l-6 6 6 6M16 6l6 6-6 6"/></svg></span><div class="num"><span class="cnum" data-target="101" data-s-target="nTech">101</span></div><div class="lbl">Tecnologias aplicadas</div><div class="ctx">do BI à IA generativa</div></div>
+    <div class="dstat reveal"><span class="dico" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="12" cy="9" r="6"/><path d="M8.5 14.5 7 22l5-3 5 3-1.5-7.5"/></svg></span><div class="num"><span class="cnum" data-target="7">7</span></div><div class="lbl">Certificações</div><div class="ctx">formação contínua</div></div>
+    <div class="dstat reveal"><span class="dico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v4"/></svg></span><div class="num"><span class="cnum" data-target="3">3</span></div><div class="lbl">Palestras ministradas</div><div class="ctx">conhecimento compartilhado</div></div>
   </div>
 </section>
 
 <section class="wrap" id="areas">
   <div class="s-head reveal"><span class="s-idx">02</span><span class="s-title">Onde entrego valor</span><span class="s-rule"></span></div>
+  <p class="s-lead reveal">Dados, plataformas e IA não são frentes isoladas: na maior parte dos projetos elas se combinam. É isso que transforma um relatório em operação.</p>
   <div class="chart-grid">
     <div class="chart-card reveal full">
       <div class="chart-top">
         <div>
-          <div class="chart-title">Cases por área de atuação</div>
-          <div class="chart-sub">42 projetos classificados por frente de trabalho</div>
+          <div class="chart-title"><span class="cico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg></span>Cases por área de atuação</div>
+          <div class="chart-sub">Plataformas e BI lideram lado a lado, e a IA já roda dentro dos produtos</div>
         </div>
-        <button class="tbl-toggle" data-target="chart-areas">Ver tabela</button>
+        <button class="tbl-toggle" data-target="chart-areas"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M10 4v16"/></svg><span>Ver tabela</span></button>
       </div>
       <div class="chart-bars" id="chart-areas-bars"></div>
       <table class="chart-tbl" id="chart-areas-tbl">
         <thead><tr><th>Área</th><th style="text-align:right">Cases</th></tr></thead>
         <tbody></tbody>
       </table>
+      <div class="insight" id="ins-areas"><span class="ins-k">7</span><p><b>produtos com IA embarcada.</b> A inteligência artificial deixou de ser experimento: já opera dentro de plataformas em produção, ao lado de 12 plataformas web e 11 projetos de BI.</p></div>
     </div>
 
     <div class="chart-card reveal">
       <div class="chart-top">
         <div>
-          <div class="chart-title">Stack mais aplicado</div>
-          <div class="chart-sub">Top 8 de 101 tecnologias, por nº de cases</div>
+          <div class="chart-title"><span class="cico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 2 2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg></span>Stack mais aplicado</div>
+          <div class="chart-sub">As ferramentas que sustentam decisões em dezenas de empresas</div>
         </div>
-        <button class="tbl-toggle" data-target="chart-stack">Ver tabela</button>
+        <button class="tbl-toggle" data-target="chart-stack"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M10 4v16"/></svg><span>Ver tabela</span></button>
       </div>
       <div class="chart-bars" id="chart-stack-bars"></div>
       <table class="chart-tbl" id="chart-stack-tbl">
         <thead><tr><th>Tecnologia</th><th style="text-align:right">Cases</th></tr></thead>
         <tbody></tbody>
       </table>
+      <div class="insight" id="ins-stack"><span class="ins-k">64%</span><p><b>dos cases usam Power BI.</b> São 28 de 44 projetos. Somado ao Looker Studio (25), o ecossistema de BI é a base sobre a qual automação e IA são construídas.</p></div>
     </div>
 
     <div class="chart-card reveal">
       <div class="chart-top">
         <div>
-          <div class="chart-title">Cases por período de entrega</div>
-          <div class="chart-sub">2017 — 2026, como documentado em cada case</div>
+          <div class="chart-title"><span class="cico" aria-hidden="true"><svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></span>Cases por período de entrega</div>
+          <div class="chart-sub">Uma carreira contínua, e em plena aceleração</div>
         </div>
-        <button class="tbl-toggle" data-target="chart-periodo">Ver tabela</button>
+        <button class="tbl-toggle" data-target="chart-periodo"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M10 4v16"/></svg><span>Ver tabela</span></button>
       </div>
       <div class="chart-bars" id="chart-periodo-bars"></div>
       <table class="chart-tbl" id="chart-periodo-tbl">
         <thead><tr><th>Período</th><th style="text-align:right">Cases</th></tr></thead>
         <tbody></tbody>
       </table>
+      <div class="insight" id="ins-periodo"><span class="ins-k">9</span><p><b>cases só em 2026.</b> Mais do que todo o biênio 2019–2020 e mais de 4x o de 2025. O ritmo atual é o mais intenso da trajetória por ano.</p></div>
     </div>
 
     <div class="chart-card reveal full">
       <div class="chart-top">
         <div>
-          <div class="chart-title">Cases por localização</div>
-          <div class="chart-sub">Onde estão os clientes por trás dos projetos</div>
+          <div class="chart-title"><span class="cico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></span>Cases por localização</div>
+          <div class="chart-sub">Base em Belém, alcance nacional e internacional</div>
         </div>
-        <button class="tbl-toggle" data-target="chart-loc">Ver tabela</button>
+        <button class="tbl-toggle" data-target="chart-loc"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M10 4v16"/></svg><span>Ver tabela</span></button>
       </div>
       <div class="chart-bars" id="chart-loc-bars"></div>
       <table class="chart-tbl" id="chart-loc-tbl">
         <thead><tr><th>Local</th><th style="text-align:right">Cases</th></tr></thead>
         <tbody></tbody>
       </table>
+      <div class="insight" id="ins-loc"><span class="ins-k">55%</span><p><b>dos cases vêm de fora do Pará.</b> São Paulo, Belo Horizonte, Espanha e Argentina: entrega remota com padrão de grande centro, para clientes de três países.</p></div>
     </div>
 
     <div class="chart-card reveal full">
       <div class="chart-top">
         <div>
-          <div class="chart-title">Cases por nicho de mercado</div>
-          <div class="chart-sub">23 setores diferentes atendidos, de saúde a licitação pública</div>
+          <div class="chart-title"><span class="cico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z"/><circle cx="7.5" cy="7.5" r="1.2"/></svg></span>Cases por nicho de mercado</div>
+          <div class="chart-sub">Da concessionária à barbearia, sem depender de um único mercado</div>
         </div>
-        <button class="tbl-toggle" data-target="chart-niche">Ver tabela</button>
+        <button class="tbl-toggle" data-target="chart-niche"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M10 4v16"/></svg><span>Ver tabela</span></button>
       </div>
       <div class="chart-bars" id="chart-niche-bars"></div>
       <table class="chart-tbl" id="chart-niche-tbl">
         <thead><tr><th>Nicho</th><th style="text-align:right">Cases</th></tr></thead>
         <tbody></tbody>
       </table>
+      <div class="insight" id="ins-niche"><span class="ins-k">24</span><p><b>mercados diferentes atendidos.</b> E nenhum deles passa de 12% do portfólio. Versatilidade para dominar rápido regras de negócio novas, da licitação pública à clínica veterinária.</p></div>
     </div>
 
     <div class="chart-card reveal full">
       <div class="chart-top">
         <div>
-          <div class="chart-title">Natureza dos projetos</div>
-          <div class="chart-sub">42 cases, entre produto próprio e consultoria de dados</div>
+          <div class="chart-title"><span class="cico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M21 12A9 9 0 1 1 12 3v9z"/><path d="M15 3.3A9 9 0 0 1 20.7 9H15z"/></svg></span>Natureza dos projetos</div>
+          <div class="chart-sub">Consultoria de dados que evoluiu para produto próprio</div>
         </div>
       </div>
       <div class="stack-bar">
-        <div class="stack-seg" style="width:24%;background:var(--lime)" data-tip="Plataformas Web · 10 cases">10 · Plataformas Web</div>
-        <div class="stack-seg" style="width:76%;background:var(--cyan)" data-tip="Consultoria em Dados · 32 cases">32 · Consultoria em Dados</div>
+        <div class="stack-seg" id="seg-plat" style="width:27%;background:var(--lime)" data-tip="Plataformas Web · 12 cases">12 · Plataformas Web</div>
+        <div class="stack-seg" id="seg-cons" style="width:73%;background:#9ca3af" data-tip="Consultoria em Dados · 32 cases">32 · Consultoria em Dados</div>
       </div>
       <div class="gantt-legend">
         <span class="gl-item"><span class="gl-swatch" style="background:var(--lime)"></span> Plataformas Web</span>
-        <span class="gl-item"><span class="gl-swatch" style="background:var(--cyan)"></span> Consultoria em Dados (BI e Data Science)</span>
+        <span class="gl-item"><span class="gl-swatch" style="background:#9ca3af"></span> Consultoria em Dados (BI e Data Science)</span>
       </div>
-      <p style="margin-top:16px;font-size:.85rem;color:var(--fog)">E, no caminho, atuação em <strong style="color:var(--paper)">23 nichos de mercado diferentes</strong> — de licitação pública a moda, de saúde a atacarejo.</p>
+      <div class="insight" id="ins-natureza"><span class="ins-k">12</span><p><b>plataformas construídas de ponta a ponta,</b> sustentadas por 32 projetos de consultoria em dados. Primeiro entender o negócio pelos números; depois, construir o sistema que o opera.</p></div>
     </div>
   </div>
 </section>
 
 <section class="wrap" id="linha-tempo">
   <div class="s-head reveal"><span class="s-idx">03</span><span class="s-title">Linha do tempo profissional</span><span class="s-rule"></span></div>
+  <p class="s-lead reveal">Cada fase somou uma camada: primeiro os dados, depois a escala em grandes contas e, hoje, o produto completo com IA.</p>
   <div class="chart-card reveal">
     <div class="chart-top">
       <div>
-        <div class="chart-title">Cargos e atuação, 2017 — hoje</div>
+        <div class="chart-title"><span class="cico" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6h10M3 12h16M3 18h7"/><circle cx="16" cy="6" r="2"/><circle cx="13" cy="18" r="2"/></svg></span>Cargos e atuação, 2017 — hoje</div>
         <div class="chart-sub">Sobreposições mostram atuação simultânea em mais de uma frente</div>
       </div>
     </div>
@@ -459,6 +489,7 @@
 
 <div class="chart-tip" id="chartTip"></div>
 
+<script src="/js/cases-data.js"></script>
 <script>
 (function(){
   var toggle=document.getElementById('navToggle'), links=document.getElementById('navLinks');
@@ -477,69 +508,53 @@
   });
 
   /* ---------------- chart data ---------------- */
+  var CASES = window.CASES || [];  /* dados em js/cases-data.js */
+  function countBy(fn){var m={};CASES.forEach(function(c){[].concat(fn(c)).forEach(function(k){if(k)m[k]=(m[k]||0)+1;});});return m;}
+  function toRows(m,keys){return (keys||Object.keys(m)).filter(function(k){return m[k];}).map(function(k){return {l:k,v:m[k]};});}
+  var AREA_TAGS={plataforma:'Plataformas Web',dashboards:'Business Intelligence',ia:'IA embarcada',ecommerce:'E-commerce',mobile:'Apps mobile',publico:'Setor público',financeiro:'Financeiro'};
+  function locGroup(l){if(/\(PA\)/.test(l))return 'Pará (PA)';if(/\(SP\)/.test(l))return 'São Paulo (SP)';if(/\(MG\)/.test(l))return 'Belo Horizonte (MG)';if(/\(AR\)|Argentina/.test(l))return 'Argentina';return l;}
+  var areas=countBy(function(c){return (c.tags||[]).map(function(t){return AREA_TAGS[t];});});
+  var loc=countBy(function(c){return locGroup(c.loc||'');});
+  var niche=countBy(function(c){return c.niche;});
+  var periodo=countBy(function(c){return (c.year||'').replace('-',' – ');});
+  var perKeys=Object.keys(periodo).sort(function(a,b){var d=(+b.slice(-4))-(+a.slice(-4));return d||((+b.slice(0,4))-(+a.slice(0,4)));});
+  var tech=countBy(function(c){var u={};(c.stack||[]).forEach(function(t){u[t]=1;});return Object.keys(u);});
+  var techNorm={};CASES.forEach(function(c){(c.stack||[]).forEach(function(t){techNorm[t.replace(/\s*\(.*?\)/g,'').trim().toLowerCase()]=1;});});
   var DATA = {
-    areas: [
-      {l:'Plataformas Web',v:10},
-      {l:'IA embarcada',v:5},
-      {l:'Apps mobile',v:5},
-      {l:'E-commerce',v:6},
-      {l:'Dashboards & BI',v:10},
-      {l:'Setor público',v:3},
-      {l:'Financeiro',v:3}
-    ],
-    stack: [
-      {l:'Power BI',v:28},
-      {l:'Looker Studio',v:25},
-      {l:'Google Analytics',v:22},
-      {l:'SimilarWeb',v:17},
-      {l:'Google Tag Manager',v:17},
-      {l:'Search Console',v:16},
-      {l:'Microsoft Clarity',v:15},
-      {l:'SEMrush',v:15}
-    ],
-    periodo: [
-      {l:'2017 – 2018',v:1},
-      {l:'2019 – 2020',v:8},
-      {l:'2021',v:1},
-      {l:'2021 – 2024',v:21},
-      {l:'2022 – 2024',v:2},
-      {l:'2025',v:2},
-      {l:'2026',v:7}
-    ],
-    loc: [
-      {l:'Pará (PA)',v:18,c:'#c8ff3d'},
-      {l:'São Paulo (SP)',v:9,c:'#3dd7ff'},
-      {l:'Belo Horizonte (MG)',v:12,c:'#7c5cff'},
-      {l:'Espanha',v:2,c:'#ffb84d'},
-      {l:'Argentina',v:1,c:'#ff5ca8'}
-    ],
-    niche: [
-      {l:'Concessionária',v:5,c:'#ee4f4f'},
-      {l:'Finanças',v:4,c:'#4fee7d'},
-      {l:'Saúde',v:4,c:'#ab4fee'},
-      {l:'Streaming',v:3,c:'#eeda4f'},
-      {l:'E-commerce',v:3,c:'#4fd3ee'},
-      {l:'Órgão Público',v:3,c:'#ee4fa5'},
-      {l:'Supermercado',v:3,c:'#76ee4f'},
-      {l:'Indústria de Bebidas',v:2,c:'#554fee'},
-      {l:'Licitação',v:1,c:'#ee844f'},
-      {l:'Pesca',v:1,c:'#4feeb2'},
-      {l:'Advocacia',v:1,c:'#e14fee'},
-      {l:'Moda',v:1,c:'#ccee4f'},
-      {l:'Seguros',v:1,c:'#4f9eee'},
-      {l:'Imobiliária',v:1,c:'#ee4f6f'},
-      {l:'RH',v:1,c:'#4fee5c'},
-      {l:'Shopping',v:1,c:'#8b4fee'},
-      {l:'Mobilidade Urbana',v:1,c:'#eeb94f'},
-      {l:'Fast Food',v:1,c:'#4feee7'},
-      {l:'Veterinária',v:1,c:'#ee4fc5'},
-      {l:'Educação',v:1,c:'#97ee4f'},
-      {l:'Odontologia',v:1,c:'#4f69ee'},
-      {l:'Telecomunicações',v:1,c:'#ee634f'},
-      {l:'Contabilidade',v:1,c:'#4fee91'}
-    ]
+    areas: toRows(areas),
+    stack: toRows(tech).sort(function(a,b){return b.v-a.v;}).slice(0,8),
+    periodo: toRows(periodo,perKeys),
+    loc: toRows(loc),
+    niche: toRows(niche)
   };
-  var COLORS = {areas:'var(--lime)',stack:'var(--cyan)',periodo:'var(--violet)',loc:'var(--lime)',niche:'var(--violet)'};
+
+  /* números e narrativas calculados */
+  var total=CASES.length, plat=areas['Plataformas Web']||0, pa=loc['Pará (PA)']||0;
+  var nicheMax=Math.max.apply(null,DATA.niche.map(function(r){return r.v;}).concat([0]));
+  var foreign=Object.keys(loc).filter(function(k){return k!=='Pará (PA)'&&!/\((SP|MG)\)/.test(k);}).length;
+  var S={total:total,nNiche:Object.keys(niche).length,nTech:Object.keys(techNorm).length,plat:plat,cons:total-plat,
+    ia:areas['IA embarcada']||0,dash:areas['Business Intelligence']||0,pbi:tech['Power BI']||0,looker:tech['Looker Studio']||0,
+    y26:periodo['2026']||0,y25:periodo['2025']||0,y1920:periodo['2019 – 2020']||0,
+    outPct:Math.round((total-pa)/total*100),countries:foreign+1,nicheMaxPct:Math.ceil(nicheMax/total*100),
+    platPct:Math.round(plat/total*100)};
+  S.clients=(function(C){var u={};C.forEach(function(c){if(c.niche!=='Órgão Público')u[c.client||c.title]=1;});(window.EXTRA_CLIENTS||[]).forEach(function(n){u[n]=1;});return Object.keys(u).length;})(CASES);
+  S.pbiPct=Math.round(S.pbi/total*100); S.consPct=100-S.platPct;
+  document.querySelectorAll('[data-s]').forEach(function(el){el.textContent=S[el.getAttribute('data-s')];});
+  document.querySelectorAll('[data-s-target]').forEach(function(el){var v=S[el.getAttribute('data-s-target')];el.setAttribute('data-target',v);el.textContent=v;});
+  function ins(id,k,html){var el=document.getElementById(id);if(!el)return;el.querySelector('.ins-k').textContent=k;el.querySelector('p').innerHTML=html;}
+  var NUM=['zero','um','dois','três','quatro','cinco','seis','sete','oito','nove','dez'];
+  ins('ins-areas',S.ia,'<b>produtos com IA embarcada.</b> A inteligência artificial deixou de ser experimento: já opera dentro de plataformas em produção, ao lado de '+S.plat+' plataformas web e '+S.dash+' projetos de Business Intelligence.');
+  ins('ins-stack',S.pbiPct+'%','<b>dos cases usam Power BI.</b> São '+S.pbi+' de '+total+' projetos. Somado ao Looker Studio ('+S.looker+'), o ecossistema de BI é a base sobre a qual automação e IA são construídas.');
+  var cmp=S.y26>S.y1920?'Mais do que todo o biênio 2019–2020':(S.y26===S.y1920?'O mesmo volume de todo o biênio 2019–2020':'');
+  var mult=S.y25?Math.floor(S.y26/S.y25):0;
+  ins('ins-periodo',S.y26,'<b>cases só em 2026.</b> '+(cmp?cmp+(mult>=2?' e mais de '+mult+'x o de 2025':'')+'. ':'')+'O ritmo atual é o mais intenso da trajetória por ano.');
+  ins('ins-loc',S.outPct+'%','<b>dos cases vêm de fora do Pará.</b> São Paulo, Belo Horizonte, Espanha e Argentina: entrega remota com padrão de grande centro, para clientes de '+(NUM[S.countries]||S.countries)+' países.');
+  ins('ins-niche',S.nNiche,'<b>mercados diferentes atendidos.</b> E nenhum deles passa de '+S.nicheMaxPct+'% do portfólio. Versatilidade para dominar rápido regras de negócio novas, da licitação pública à clínica veterinária.');
+  ins('ins-natureza',S.plat,'<b>plataformas construídas de ponta a ponta,</b> sustentadas por '+S.cons+' projetos de consultoria em dados. Primeiro entender o negócio pelos números; depois, construir o sistema que o opera.');
+  var segP=document.getElementById('seg-plat'), segC=document.getElementById('seg-cons');
+  if(segP){segP.style.width=S.platPct+'%';segP.setAttribute('data-tip','Plataformas Web · '+S.plat+' cases');segP.textContent=S.plat+' · Plataformas Web';}
+  if(segC){segC.style.width=S.consPct+'%';segC.setAttribute('data-tip','Consultoria em Dados · '+S.cons+' cases');segC.textContent=S.cons+' · Consultoria em Dados';}
+  var COLORS = {areas:'#1e3a5f',stack:'#1e3a5f',periodo:'#1e3a5f',loc:'#1e3a5f',niche:'#1e3a5f'};
 
   var tip=document.getElementById('chartTip');
   function showTip(e,label,value){
@@ -555,8 +570,13 @@
   }
   function hideTip(){tip.classList.remove('show');}
 
+  /* ícones por item dos gráficos (e tabelas) */
+  var ROW_ICO={"monitor": "<rect x=\"2\" y=\"3\" width=\"20\" height=\"14\" rx=\"2\"/><path d=\"M8 21h8M12 17v4\"/>", "bars": "<path d=\"M4 20V10M10 20V4M16 20v-7M22 20H2\"/>", "spark": "<path d=\"M12 3l1.8 5.2L19 10l-5.2 1.8L12 17l-1.8-5.2L5 10l5.2-1.8z\"/><path d=\"M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z\"/>", "cart": "<circle cx=\"9\" cy=\"20\" r=\"1.5\"/><circle cx=\"18\" cy=\"20\" r=\"1.5\"/><path d=\"M2 3h3l2.7 12.4a2 2 0 0 0 2 1.6h7.6a2 2 0 0 0 2-1.6L21 8H6\"/>", "phone": "<rect x=\"6\" y=\"2\" width=\"12\" height=\"20\" rx=\"2.5\"/><path d=\"M11 18h2\"/>", "landmark": "<path d=\"M3 21h18M5 21V11M19 21V11M9.5 21V11M14.5 21V11M2 11l10-7 10 7z\"/>", "dollar": "<path d=\"M12 2v20M17 6.5C17 4.6 14.8 3.5 12 3.5S7 4.6 7 6.6s2 2.9 5 3.4 5 1.6 5 3.6-2.2 3.4-5 3.4-5-1.2-5-3\"/>", "pie": "<path d=\"M21 12A9 9 0 1 1 12 3v9z\"/><path d=\"M15 3.3A9 9 0 0 1 20.7 9H15z\"/>", "trend": "<path d=\"M3 17l6-6 4 4 8-8M15 7h6v6\"/>", "globe": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><path d=\"M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18\"/>", "tag": "<path d=\"M20.6 13.4 13.4 20.6a2 2 0 0 1-2.8 0L3 13V3h10l7.6 7.6a2 2 0 0 1 0 2.8z\"/><circle cx=\"7.5\" cy=\"7.5\" r=\"1.2\"/>", "search": "<circle cx=\"11\" cy=\"11\" r=\"7\"/><path d=\"m20 20-3.5-3.5\"/>", "eye": "<path d=\"M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z\"/><circle cx=\"12\" cy=\"12\" r=\"3\"/>", "target": "<circle cx=\"12\" cy=\"12\" r=\"9\"/><circle cx=\"12\" cy=\"12\" r=\"5\"/><circle cx=\"12\" cy=\"12\" r=\"1\"/>", "calendar": "<rect x=\"3\" y=\"4\" width=\"18\" height=\"18\" rx=\"2\"/><path d=\"M16 2v4M8 2v4M3 10h18\"/>", "pin": "<path d=\"M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z\"/><circle cx=\"12\" cy=\"10\" r=\"2.5\"/>", "car": "<path d=\"M5 17h14M3 17v-4l2-5a2 2 0 0 1 1.9-1.3h10.2A2 2 0 0 1 19 8l2 5v4\"/><circle cx=\"7\" cy=\"17\" r=\"2\"/><circle cx=\"17\" cy=\"17\" r=\"2\"/>", "heart": "<path d=\"M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.8-8.6a5.5 5.5 0 0 0 0-7.8z\"/>", "play": "<rect x=\"2\" y=\"4\" width=\"20\" height=\"14\" rx=\"2\"/><path d=\"M10 8.5v5l4.5-2.5zM8 21h8\"/>", "basket": "<path d=\"M3 9h18l-2 11H5zM8 9l4-6 4 6M9 13v4M15 13v4\"/>", "cup": "<path d=\"M7 3h10l-1 18H8zM7.5 9h9\"/>", "file": "<path d=\"M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z\"/><path d=\"M14 3v6h6M8 13h8M8 17h5\"/>", "fish": "<path d=\"M3 12c3-4 7-6 11-6 3 0 5.5 2.5 7 6-1.5 3.5-4 6-7 6-4 0-8-2-11-6zM3 12 1 9M3 12l-2 3\"/><circle cx=\"16\" cy=\"11\" r=\".8\"/>", "scale": "<path d=\"M12 3v18M7 21h10M5 7h14M5 7l-3 7a3 3 0 0 0 6 0zM19 7l-3 7a3 3 0 0 0 6 0z\"/>", "shirt": "<path d=\"M8 3 3 6l2 4 2-1v12h10V9l2 1 2-4-5-3a4 4 0 0 1-8 0z\"/>", "shield": "<path d=\"M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z\"/>", "home": "<path d=\"M3 11l9-8 9 8M5 9.5V21h14V9.5M10 21v-6h4v6\"/>", "users": "<circle cx=\"9\" cy=\"8\" r=\"3.5\"/><path d=\"M2 21c0-3.9 3.1-7 7-7s7 3.1 7 7M16 4.5a3.5 3.5 0 0 1 0 7M22 21c0-3.2-2-6-5-6.8\"/>", "bag": "<path d=\"M5 7h14l-1 14H6zM9 10V6a3 3 0 0 1 6 0v4\"/>", "bus": "<rect x=\"4\" y=\"3\" width=\"16\" height=\"15\" rx=\"2\"/><path d=\"M4 11h16M8 21v-3M16 21v-3\"/>", "utensils": "<path d=\"M5 2v8a2 2 0 0 0 4 0V2M7 10v12M17 22V2c-2.5 1.5-4 4-4 8h4\"/>", "paw": "<circle cx=\"5.5\" cy=\"10\" r=\"2\"/><circle cx=\"9.5\" cy=\"5.5\" r=\"2\"/><circle cx=\"14.5\" cy=\"5.5\" r=\"2\"/><circle cx=\"18.5\" cy=\"10\" r=\"2\"/><path d=\"M8 17c0-2.8 1.8-5 4-5s4 2.2 4 5a2.5 2.5 0 0 1-4 2 2.5 2.5 0 0 1-4-2z\"/>", "cap": "<path d=\"M2 9l10-5 10 5-10 5zM6 11v5c3 2.5 9 2.5 12 0v-5M22 9v6\"/>", "tooth": "<path d=\"M7 3c-2.5 0-4 2-4 4.5 0 3 1.5 4.5 2 8 .4 3 1 5.5 2.5 5.5S9.5 17 12 17s2.6 4 4.5 4 2.1-2.5 2.5-5.5c.5-3.5 2-5 2-8C21 5 19.5 3 17 3c-2 0-3 1-5 1S9 3 7 3z\"/>", "antenna": "<path d=\"M12 12v10M8 22h8\"/><circle cx=\"12\" cy=\"10\" r=\"2\"/><path d=\"M7.8 5.8a6 6 0 0 0 0 8.4M16.2 5.8a6 6 0 0 1 0 8.4\"/>", "calc": "<rect x=\"4\" y=\"2\" width=\"16\" height=\"20\" rx=\"2\"/><path d=\"M8 6h8M8 11h.01M12 11h.01M16 11h.01M8 15h.01M12 15h.01M16 15h.01M8 19h8\"/>", "scissors": "<circle cx=\"6\" cy=\"6\" r=\"3\"/><circle cx=\"6\" cy=\"18\" r=\"3\"/><path d=\"M20 4 8.1 15.9M14.5 14.5 20 20M8.1 8.1 12 12\"/>"};
+  var ROW_LBL={"Plataformas Web": "monitor", "Business Intelligence": "bars", "IA embarcada": "spark", "E-commerce": "cart", "Apps mobile": "phone", "Setor público": "landmark", "Financeiro": "dollar", "Power BI": "bars", "Looker Studio": "pie", "Google Analytics": "trend", "SimilarWeb": "globe", "Google Tag Manager": "tag", "Search Console": "search", "Microsoft Clarity": "eye", "SEMrush": "target", "Pará (PA)": "pin", "São Paulo (SP)": "pin", "Belo Horizonte (MG)": "pin", "Espanha": "globe", "Argentina": "globe", "Concessionária": "car", "Finanças": "dollar", "Saúde": "heart", "Streaming": "play", "Órgão Público": "landmark", "Supermercado": "basket", "Indústria de Bebidas": "cup", "Licitação": "file", "Pesca": "fish", "Advocacia": "scale", "Moda": "shirt", "Seguros": "shield", "Imobiliária": "home", "RH": "users", "Shopping": "bag", "Mobilidade Urbana": "bus", "Fast Food": "utensils", "Veterinária": "paw", "Educação": "cap", "Odontologia": "tooth", "Telecomunicações": "antenna", "Contabilidade": "calc", "Barbearia": "scissors"};
+  function rowIco(key,l){var n=ROW_LBL[l]||(key==='periodo'?'calendar':'tag');return '<i class="bl-ico" aria-hidden="true"><svg viewBox="0 0 24 24">'+ROW_ICO[n]+'</svg></i>';}
+  var HL={areas:['Plataformas Web','Business Intelligence','IA embarcada'],stack:['Power BI','Looker Studio'],periodo:['2026','2025'],loc:['São Paulo (SP)','Belo Horizonte (MG)','Espanha','Argentina'],niche:null};
   function renderChart(key){
-    var rows=DATA[key].slice().sort(function(a,b){return b.v-a.v;});
+    var rows=key==='periodo'?DATA[key].slice():DATA[key].slice().sort(function(a,b){return b.v-a.v;}); /* período: ordem cronológica, mais recente primeiro */
     var max=rows[0].v;
     var barsEl=document.getElementById('chart-'+key+'-bars');
     var tblBody=document.querySelector('#chart-'+key+'-tbl tbody');
@@ -564,8 +584,8 @@
       var row=document.createElement('div');
       row.className='bar-row';
       row.tabIndex=0;
-      row.innerHTML='<span class="bar-label">'+r.l+'</span>'+
-        '<span class="bar-track"><span class="bar-fill" style="background:'+(r.c||COLORS[key])+'"></span></span>'+
+      row.innerHTML='<span class="bar-label">'+rowIco(key,r.l)+'<span>'+r.l+'</span></span>'+
+        '<span class="bar-track"><span class="bar-fill" style="background:'+((!HL[key]||HL[key].indexOf(r.l)>-1)?COLORS[key]:'#c4c9d2')+'"></span></span>'+
         '<span class="bar-val">'+r.v+'</span>';
       var fill=row.querySelector('.bar-fill');
       requestAnimationFrame(function(){ fill.style.width=(r.v/max*100)+'%'; });
@@ -580,7 +600,7 @@
       barsEl.appendChild(row);
 
       var tr=document.createElement('tr');
-      var tdL=document.createElement('td'); tdL.textContent=r.l;
+      var tdL=document.createElement('td'); tdL.className='l'; tdL.innerHTML=rowIco(key,r.l)+'<span>'+r.l+'</span>';
       var tdV=document.createElement('td'); tdV.className='v'; tdV.textContent=r.v;
       tr.appendChild(tdL); tr.appendChild(tdV);
       tblBody.appendChild(tr);
@@ -598,6 +618,7 @@
   }
   document.querySelectorAll('.stack-seg[data-tip],.gantt-bar[data-tip]').forEach(bindTip);
 
+  var TBL_ICO='<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M3 15h18M10 4v16"/></svg>', BARS_ICO='<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>';
   document.querySelectorAll('.tbl-toggle').forEach(function(btn){
     btn.addEventListener('click',function(){
       var key=btn.getAttribute('data-target');
@@ -605,7 +626,7 @@
       var tbl=document.getElementById(key+'-tbl');
       var showingTable=tbl.classList.toggle('show');
       bars.classList.toggle('hide',showingTable);
-      btn.textContent = showingTable ? 'Ver gráfico' : 'Ver tabela';
+      btn.innerHTML = showingTable ? BARS_ICO+'<span>Ver gráfico</span>' : TBL_ICO+'<span>Ver tabela</span>';
     });
   });
 
@@ -648,26 +669,14 @@
     revealEls.forEach(function(el){io.observe(el);});
   }
 })();
-(function(){
-  /* mouse spotlight glow */
-  if(window.matchMedia && matchMedia('(hover:none),(pointer:coarse)').matches) return;
-  var glow=document.createElement('div');
-  glow.className='mouse-glow';
-  document.body.appendChild(glow);
-  var mx=0,my=0,ticking=false;
-  document.addEventListener('mousemove',function(e){
-    mx=e.clientX;my=e.clientY;
-    glow.classList.add('show');
-    if(!ticking){
-      ticking=true;
-      requestAnimationFrame(function(){
-        glow.style.transform='translate('+mx+'px,'+my+'px) translate(-50%,-50%)';
-        ticking=false;
-      });
-    }
+</script>
+<script>
+document.querySelectorAll('[data-back]').forEach(function(a){
+  a.addEventListener('click',function(ev){
+    var ref=document.referrer;
+    if(ref && ref.indexOf(location.origin)===0 && history.length>1){ev.preventDefault();history.back();}
   });
-  document.addEventListener('mouseleave',function(){glow.classList.remove('show');});
-})();
+});
 </script>
 </body>
 </html>

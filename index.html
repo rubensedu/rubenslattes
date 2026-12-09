@@ -4,817 +4,735 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Rubens Eduardo · IA, Automação, Software & BI</title>
-<meta name="description" content="Rubens Eduardo — especialista em Inteligência Artificial, Automação, Desenvolvimento de Software e Business Intelligence. 27 anos de trajetória, 30+ empresas atendidas.">
+<meta name="description" content="Rubens Eduardo — especialista em Inteligência Artificial, Business Intelligence, Automação e Desenvolvimento de Software. 27 anos de trajetória, 30+ empresas atendidas.">
 <meta property="og:title" content="Rubens Eduardo · IA, Automação, Software & BI">
-<meta property="og:description" content="Especialista em Inteligência Artificial, Automação, Desenvolvimento de Software e Business Intelligence. 27 anos de trajetória, 30+ empresas atendidas.">
+<meta property="og:description" content="Especialista em Inteligência Artificial, Business Intelligence, Automação e Desenvolvimento de Software. 27 anos de trajetória, 30+ empresas atendidas.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="pt_BR">
-<meta name="theme-color" content="#0a0e14">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%230a0e14'/%3E%3Ctext x='50' y='70' font-family='Arial, sans-serif' font-weight='700' font-size='60' fill='%23c8ff3d' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='24' fill='%232563eb'/%3E%3Ctext x='50' y='69' font-family='Arial, sans-serif' font-weight='700' font-size='58' fill='%23ffffff' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --ink:#0a0e14;--panel:#111721;--panel-2:#0d131c;--line:#1e2836;
-    --fog:#8592a6;--mist:#c4cddb;--paper:#eef2f8;
-    --lime:#c8ff3d;--lime-dim:#9fd020;--violet:#7c5cff;--cyan:#3dd7ff;
+    --bg:#ffffff;--tint:#f6f7f9;--tint-2:#f3f4f6;--line:#e5e7eb;
+    --ink:#111827;--body:#374151;--muted:#6b7280;--faint:#9ca3af;
+    --blue:#1e3a5f;--blue-2:#152b47;--blue-soft:#e5e7eb;--sky:#1e3a5f;--violet:#1e3a5f;--green:#1e3a5f;
+    --head:'Plus Jakarta Sans',system-ui,sans-serif;--sans:'Inter',system-ui,sans-serif;
+    --shadow:0 24px 60px -32px rgba(17,24,39,.35);
   }
   *{margin:0;padding:0;box-sizing:border-box}
   html{scroll-behavior:smooth}
-  section,header{scroll-margin-top:78px}
+  section,header,footer{scroll-margin-top:96px}
+  body{background:var(--bg);color:var(--body);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  a{color:inherit;text-decoration:none}
+  button{font:inherit;cursor:pointer}
+  :focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+  strong{color:var(--ink);font-weight:600}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 28px}
+  h1,h2,h3,h4{font-family:var(--head);color:var(--ink);letter-spacing:-.018em;word-spacing:.06em;text-wrap:balance}
+  p,li{text-wrap:pretty}
+  .nw{white-space:nowrap}
+  .float small,.float span{text-wrap:balance}
 
-  /* nav */
-  .nav{position:sticky;top:0;z-index:50;background:rgba(10,14,20,.82);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
-  .nav-inner{max-width:1080px;margin:0 auto;padding:12px 28px;display:flex;align-items:center;justify-content:space-between;gap:20px;position:relative}
-  .nav-brand{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:1.1rem;color:var(--paper);text-decoration:none;letter-spacing:-.02em;white-space:nowrap}
-  .nav-brand span{color:var(--lime)}
-  .nav-links{display:flex;align-items:center;gap:4px;flex-wrap:wrap}
-  .nav-links a{font-family:'IBM Plex Mono',monospace;font-size:.78rem;color:var(--fog);text-decoration:none;padding:8px 12px;border-radius:8px;letter-spacing:.02em;transition:.15s;white-space:nowrap}
-  .nav-links a:hover{color:var(--paper);background:var(--panel)}
-  .nav-links a.active{color:var(--lime)}
-  .nav-cta{border:1px solid var(--lime-dim);color:var(--lime)!important;margin-left:6px}
-  .nav-cta:hover{background:var(--lime)!important;color:var(--ink)!important}
-  .nav-toggle{display:none;background:none;border:1px solid var(--line);color:var(--mist);font-size:1.2rem;padding:6px 12px;border-radius:8px;cursor:pointer}
-  body{background:var(--ink);color:var(--mist);font-family:'Inter',sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
-  .wrap{max-width:1080px;margin:0 auto;padding:0 28px}
-  .grid-bg{position:fixed;inset:0;z-index:0;pointer-events:none;
-    background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);
-    background-size:56px 56px;opacity:.25;mask-image:radial-gradient(circle at 50% 0%,#000 0%,transparent 70%)}
-  .content{position:relative;z-index:1}
+  .badge{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;font-weight:500;color:var(--body);background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px 12px 4px 4px}
+  .badge b{font-size:.7rem;font-weight:600;color:#fff;background:var(--blue);border-radius:999px;padding:2px 9px}
+  .btn{display:inline-flex;align-items:center;gap:8px;font-family:var(--head);font-weight:600;font-size:.92rem;border-radius:999px;padding:12px 22px;border:1px solid transparent;transition:.2s}
+  .btn-dark{background:var(--ink);color:#fff}
+  .btn-dark:hover{background:#1f2937}
+  .btn-blue{background:var(--blue);color:#fff;box-shadow:0 10px 24px -12px rgba(30,58,95,.7)}
+  .btn-blue:hover{background:var(--blue-2)}
+  .btn-ghost{background:#fff;color:var(--ink);border-color:var(--line)}
+  .btn-ghost:hover{border-color:#d1d5db}
+  .btn .ar{transition:transform .2s}
+  .btn:hover .ar{transform:translateX(3px)}
 
-  header.wrap{padding:50px 28px 46px}
-  .hero-grid{display:grid;grid-template-columns:1.55fr 1fr;gap:44px;align-items:center}
-  .hero-photo{display:flex;justify-content:center}
-  .photo-frame{position:relative;width:100%;max-width:320px;border:1px solid var(--line);border-radius:18px;overflow:hidden;background:var(--panel);
-    box-shadow:0 24px 60px -20px rgba(0,0,0,.7)}
-  .photo-frame::after{content:"";position:absolute;inset:0;pointer-events:none;
-    background:linear-gradient(160deg,transparent 55%,rgba(200,255,61,.10)),radial-gradient(circle at 30% 15%,rgba(61,215,255,.14),transparent 55%)}
-  .photo-frame img{display:block;width:100%;height:auto;filter:contrast(1.03) saturate(1.02)}
-  .photo-tag{position:absolute;left:14px;bottom:12px;z-index:2;font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.2em;color:var(--lime);
-    background:rgba(10,14,20,.6);border:1px solid var(--line);padding:5px 10px;border-radius:6px;backdrop-filter:blur(4px)}
-  .eyebrow{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.22em;text-transform:uppercase;color:var(--lime);display:flex;align-items:center;gap:10px;margin-bottom:26px}
-  .eyebrow::before{content:"";width:8px;height:8px;background:var(--lime);border-radius:50%;box-shadow:0 0 14px var(--lime);animation:pulse 2s infinite}
-  @keyframes pulse{0%,100%{opacity:1}50%{opacity:.35}}
-  h1{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(3.1rem,9vw,6.3rem);line-height:.94;letter-spacing:-.03em;color:var(--paper)}
-  h1 .accent{display:block;background:linear-gradient(100deg,var(--lime),var(--cyan) 55%,var(--violet));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
-  .tagline{font-family:'Space Grotesk',sans-serif;font-size:clamp(1.05rem,2.6vw,1.4rem);color:var(--paper);margin-top:22px;font-weight:500;max-width:720px;line-height:1.4}
-  .role{font-family:'IBM Plex Mono',monospace;font-size:clamp(.82rem,2vw,1rem);color:var(--fog);margin-top:18px;letter-spacing:.02em}
-  .role b{color:var(--mist);font-weight:600}
-  .meta{margin-top:32px;display:flex;flex-wrap:wrap;gap:10px}
-  .chip{font-family:'IBM Plex Mono',monospace;font-size:.74rem;letter-spacing:.03em;padding:8px 14px;border:1px solid var(--line);border-radius:999px;color:var(--mist);background:var(--panel-2)}
-  .chip span{color:var(--lime)}
+  /* nav flutuante */
+  .nav{position:fixed;top:14px;left:0;right:0;z-index:50;padding:0 20px}
+  .nav-inner{max-width:1160px;margin:0 auto;background:rgba(255,255,255,.86);backdrop-filter:saturate(1.6) blur(14px);border:1px solid rgba(228,233,242,.9);border-radius:18px;padding:10px 12px 10px 20px;display:flex;align-items:center;justify-content:space-between;gap:16px;position:relative;box-shadow:0 10px 30px -20px rgba(17,24,39,.3)}
+  .brand{display:flex;align-items:center;gap:10px;font-family:var(--head);font-weight:700;font-size:1.05rem;color:var(--ink);white-space:nowrap}
+  .brand i{width:28px;height:28px;border-radius:8px;background:linear-gradient(135deg,var(--blue),var(--violet));color:#fff;font-style:normal;font-size:.85rem;display:flex;align-items:center;justify-content:center}
+  .nav-links{display:flex;align-items:center;gap:2px}
+  .nav-links a{font-size:.88rem;color:var(--muted);padding:8px 12px;border-radius:10px;white-space:nowrap;transition:.15s}
+  .nav-links a:hover,.nav-links a.active{color:var(--ink);background:var(--tint)}
+  .nav-links .btn{margin-left:8px;padding:9px 18px;color:#fff}
+  .nav-links .btn:hover{background:var(--blue-2);color:#fff}
+  .nav-toggle{display:none;background:#fff;border:1px solid var(--line);border-radius:10px;padding:7px 12px;font-size:.85rem;color:var(--ink)}
 
-  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:16px;overflow:hidden;margin:8px 0 64px}
-  .stat{background:var(--panel);padding:28px 22px}
-  .stat:hover{background:var(--panel-2)}
-  .stat .num{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(2.3rem,5vw,3.2rem);color:var(--paper);line-height:1;letter-spacing:-.02em;
-    animation:numGlow 4.5s ease-in-out infinite}
-  .stat:nth-child(2) .num{animation-delay:.6s}
-  .stat:nth-child(3) .num{animation-delay:1.2s}
-  .stat:nth-child(4) .num{animation-delay:1.8s}
-  @keyframes numGlow{0%,100%{text-shadow:0 0 0 rgba(200,255,61,0)}50%{text-shadow:0 0 20px rgba(200,255,61,.3)}}
-  .stat .num i{color:var(--lime);font-style:normal;font-size:.55em;vertical-align:super}
-  .stat .lbl{font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--fog);margin-top:12px}
+  /* hero */
+  .hero{position:relative;padding:150px 0 90px;background:
+      linear-gradient(180deg,#f9fafb 0%,#fcfcfd 55%,#fff 100%);overflow:hidden}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center}
+  .hero h1{font-weight:800;font-size:clamp(2.6rem,5.4vw,4.1rem);line-height:1.06;letter-spacing:-.028em;margin:22px 0 20px}
+  .hero h1 span:not(.nw){background:linear-gradient(100deg,var(--blue),var(--violet));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+  .hero .lead{font-size:1.08rem;color:var(--body);max-width:520px}
+  .hero .who{font-size:.92rem;color:var(--muted);margin-top:10px;max-width:520px}
+  .hero .who b{color:var(--ink);font-weight:600}
+  .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+  .checks{list-style:none;margin-top:30px;display:flex;flex-direction:column;gap:9px}
+  .checks li{display:flex;align-items:center;gap:10px;font-size:.9rem;color:var(--body)}
+  .checks li::before{content:"✓";width:20px;height:20px;border-radius:6px;background:#fff;border:1px solid var(--line);color:var(--blue);font-size:.72rem;font-weight:700;display:flex;align-items:center;justify-content:center}
 
-  section.wrap{padding:14px 28px 58px}
-  .s-head{display:flex;align-items:baseline;gap:16px;margin-bottom:34px}
-  .s-idx{font-family:'IBM Plex Mono',monospace;font-size:.8rem;color:var(--lime);letter-spacing:.1em}
-  .s-title{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:1.65rem;color:var(--paper);letter-spacing:-.01em}
-  .s-rule{flex:1;height:1px;background:linear-gradient(90deg,var(--line) 0%,var(--line) 42%,var(--lime) 50%,var(--line) 58%,var(--line) 100%);
-    background-size:280% 100%;animation:ruleSpark 4.5s linear infinite}
-  @keyframes ruleSpark{0%{background-position:100% 0}100%{background-position:-180% 0}}
+  .stage{position:relative;justify-self:end;width:100%;max-width:500px}
+  .portrait{position:relative;border-radius:28px;overflow:hidden;background:#d9d9d9;box-shadow:var(--shadow);aspect-ratio:640/745}
+  .portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center top;display:block}
+  .float{position:absolute;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border:1px solid #fff;border-radius:16px;box-shadow:0 18px 40px -22px rgba(17,24,39,.45);padding:14px 16px}
+  .f-kpi{left:-34px;top:38px;width:190px}
+  .f-kpi small{display:block;font-size:.72rem;color:var(--muted)}
+  .f-kpi b{display:block;font-family:var(--head);font-size:1.7rem;color:var(--ink);letter-spacing:-.03em;line-height:1.2}
+  .f-kpi .up{font-size:.72rem;color:var(--green);font-weight:600}
+  .spark{display:flex;align-items:flex-end;gap:4px;height:34px;margin-top:8px}
+  .spark i{flex:1;border-radius:3px;background:var(--blue-soft)}
+  .spark i:nth-last-child(-n+3){background:var(--blue)}
+  .f-ring{right:-26px;bottom:40px;width:226px;display:flex;align-items:center;gap:12px}
+  .ring{--p:83;width:56px;height:56px;border-radius:50%;flex:none;background:conic-gradient(var(--blue) calc(var(--p)*1%),var(--blue-soft) 0);display:flex;align-items:center;justify-content:center}
+  .ring::after{content:attr(data-v);width:42px;height:42px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center;font-family:var(--head);font-weight:700;font-size:.8rem;color:var(--ink)}
+  .f-ring small{font-size:.72rem;color:var(--muted);line-height:1.35}
+  .f-ring b{display:block;font-family:var(--head);color:var(--ink);font-size:.9rem}
+  .f-chat{left:-20px;bottom:-22px;max-width:250px;font-size:.8rem;color:var(--body);display:flex;gap:10px;align-items:flex-start}
+  .f-chat i{flex:none;width:26px;height:26px;border-radius:8px;background:linear-gradient(135deg,var(--blue),var(--violet));color:#fff;font-style:normal;font-size:.7rem;display:flex;align-items:center;justify-content:center;font-weight:700}
 
-  .about{font-size:1.12rem;color:var(--mist);max-width:780px;line-height:1.75}
-  .about strong{color:var(--paper);font-weight:600}
+  /* faixa de clientes */
+  .logos{padding:44px 0 10px;text-align:center}
+  .logos p{font-size:.88rem;color:var(--muted)}
+  .logos p b{color:var(--blue)}
+  .marquee{margin-top:22px;overflow:hidden;mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent);-webkit-mask-image:linear-gradient(90deg,transparent,#000 10%,#000 90%,transparent)}
+  .track{display:flex;gap:14px;width:max-content;animation:slide 48s linear infinite}
+  .marquee:hover .track{animation-play-state:paused}
+  .track span{font-family:var(--head);font-weight:700;font-size:1.02rem;color:#4b5563;letter-spacing:-.01em;padding:14px 26px;border:1px solid var(--line);border-radius:14px;background:#fff;white-space:nowrap}
+  @keyframes slide{to{transform:translateX(-50%)}}
 
-  .exp-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-  .card{border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:26px;transition:border-color .2s,transform .2s}
-  .card:hover{border-color:var(--lime-dim);transform:translateY(-3px)}
-  .card h3{font-family:'Space Grotesk',sans-serif;font-size:1.15rem;color:var(--paper);display:flex;align-items:center;gap:12px;margin-bottom:14px;font-weight:600}
-  .card h3 .dot{width:9px;height:9px;border-radius:2px;background:var(--lime)}
-  .card:nth-child(2) h3 .dot{background:var(--cyan)}
-  .card:nth-child(3) h3 .dot{background:var(--violet)}
-  .card:nth-child(4) h3 .dot{background:var(--lime)}
-  .card p{font-size:.95rem;color:var(--fog);line-height:1.65}
+  /* seções */
+  .sec{padding:110px 0 0}
+  .sec-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;flex-wrap:wrap;margin-bottom:40px}
+  .sec-head h2{font-weight:700;font-size:clamp(2rem,4.2vw,3rem);line-height:1.08;max-width:820px;margin-top:14px}
+  .sec-head p{color:var(--muted);max-width:520px;margin-top:12px}
 
-  .tl{position:relative;padding-left:26px}
-  .tl::before{content:"";position:absolute;left:4px;top:8px;bottom:8px;width:1px;background:var(--line)}
-  .job{position:relative;padding:0 0 34px 0}
-  .job::before{content:"";position:absolute;left:-26px;top:7px;width:9px;height:9px;border-radius:50%;background:var(--ink);border:2px solid var(--lime)}
-  .job.now::before{background:var(--lime);box-shadow:0 0 12px var(--lime)}
-  .job-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:4px}
-  .job-role{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:1.12rem;color:var(--paper)}
-  .job-org{color:var(--lime);font-weight:600}
-  .job-date{font-family:'IBM Plex Mono',monospace;font-size:.72rem;color:var(--fog);letter-spacing:.03em;white-space:nowrap}
-  .job-loc{font-family:'IBM Plex Mono',monospace;font-size:.72rem;color:var(--fog);margin-bottom:8px}
-  .job p{font-size:.94rem;color:var(--fog);margin-top:4px;max-width:840px}
-  .job .clients{margin-top:12px;max-width:840px;border-left:2px solid var(--lime);padding:8px 0 8px 14px;background:linear-gradient(90deg,rgba(200,255,61,.05),transparent)}
-  .job .clients .ck{font-family:'IBM Plex Mono',monospace;font-size:.66rem;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);display:block;margin-bottom:4px}
-  .job .clients .cv{font-size:.9rem;color:var(--mist);line-height:1.55}
-  .job .clients.tools{border-left-color:var(--cyan);background:linear-gradient(90deg,rgba(61,215,255,.08),transparent)}
-  .job .clients.tools .ck{color:var(--cyan)}
+  /* sobre */
+  .about{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+  .panel{background:var(--tint);border:1px solid var(--line);border-radius:24px;padding:34px}
+  .about .big{font-family:var(--head);font-weight:600;font-size:1.35rem;line-height:1.45;color:var(--ink);letter-spacing:-.005em;word-spacing:.05em}
+  .about .big em{font-style:normal;color:var(--blue)}
+  .about .txt{font-size:.98rem;color:var(--body)}
+  .facts{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+  .facts span{font-size:.8rem;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:999px;padding:6px 12px}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:20px}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:20px;padding:24px}
+  .stat b{display:block;font-family:var(--head);font-weight:800;font-size:2.5rem;line-height:1;color:var(--ink);letter-spacing:-.04em}
+  .stat b sup{font-size:.5em;color:var(--blue)}
+  .stat>span{display:block;font-size:.85rem;color:var(--muted);margin-top:8px}
 
-  /* services */
-  .svc-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
-  .svc{border:1px solid var(--line);border-radius:14px;background:var(--panel);padding:26px;position:relative;overflow:hidden}
-  .svc:hover{border-color:var(--cyan)}
-  .svc-n{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:2.6rem;color:var(--line);line-height:1;position:absolute;top:18px;right:24px}
-  .svc h3{font-family:'Space Grotesk',sans-serif;font-size:1.12rem;color:var(--paper);font-weight:600;margin-bottom:14px;max-width:80%}
-  .svc ul{list-style:none;margin-bottom:14px}
-  .svc li{font-size:.9rem;color:var(--mist);padding-left:18px;position:relative;margin-bottom:6px;line-height:1.5}
-  .svc li::before{content:"▹";position:absolute;left:0;color:var(--lime);font-size:.8rem}
-  .svc .pin{font-family:'IBM Plex Mono',monospace;font-size:.78rem;color:var(--cyan);border-top:1px dashed var(--line);padding-top:12px;margin-top:auto;line-height:1.5}
+  /* frentes com mockups */
+  .feat{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+  .fcard{background:var(--tint);border:1px solid var(--line);border-radius:24px;padding:14px 14px 24px;transition:transform .25s,box-shadow .25s}
+  .fcard:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .mock{height:150px;background:#fff;border:1px solid var(--line);border-radius:16px;margin-bottom:20px;padding:14px;position:relative;overflow:hidden}
+  .fcard h3{font-size:1.1rem;font-weight:700;padding:0 10px}
+  .fcard p{font-size:.88rem;color:var(--muted);padding:6px 10px 0}
+  .m-chat .q,.m-chat .a{font-size:.68rem;border-radius:10px;padding:6px 9px;max-width:85%;margin-bottom:7px;line-height:1.35}
+  .m-chat .q{background:var(--tint-2);color:var(--body);margin-left:auto}
+  .m-chat .a{background:var(--blue);color:#fff}
+  .m-chat .typing{display:flex;gap:3px;padding:8px 10px;background:var(--tint-2);border-radius:10px;width:44px}
+  .m-chat .typing i{width:5px;height:5px;border-radius:50%;background:var(--faint);animation:blink 1.2s infinite}
+  .m-chat .typing i:nth-child(2){animation-delay:.2s}.m-chat .typing i:nth-child(3){animation-delay:.4s}
+  @keyframes blink{0%,100%{opacity:.25}50%{opacity:1}}
+  .m-flow{display:flex;align-items:center;justify-content:space-between}
+  .m-flow .node{width:46px;height:46px;border-radius:12px;background:var(--tint-2);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;font-size:.62rem;font-weight:600;color:var(--ink);text-align:center;line-height:1.1}
+  .m-flow .node.on{background:var(--blue);color:#fff;border-color:var(--blue)}
+  .m-flow .wire{flex:1;height:2px;background:repeating-linear-gradient(90deg,var(--blue) 0 6px,transparent 6px 10px);background-size:20px 2px;animation:wire 1s linear infinite;opacity:.6}
+  @keyframes wire{to{background-position:20px 0}}
+  .m-code{font-family:ui-monospace,Consolas,monospace;font-size:.66rem;line-height:1.7;color:var(--muted)}
+  .m-code .k{color:var(--violet)}.m-code .s{color:var(--green)}.m-code .f{color:var(--blue)}
+  .m-bars .lbl{font-size:.62rem;color:var(--muted)}
+  .m-bars b{display:block;font-family:var(--head);font-size:1.05rem;color:var(--ink)}
+  .m-bars .bars{position:absolute;left:14px;right:14px;bottom:12px;height:66px;display:flex;align-items:flex-end;gap:6px}
+  .m-bars .bars i{flex:1;border-radius:4px 4px 2px 2px;background:var(--blue-soft)}
+  .m-bars .bars i.hi{background:var(--blue)}
 
-  .matrix{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
-  .mcol h4{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);margin-bottom:16px}
-  .tag{display:inline-block;font-size:.84rem;color:var(--mist);padding:6px 12px;margin:0 6px 8px 0;border:1px solid var(--line);border-radius:8px;background:var(--panel-2);font-family:'IBM Plex Mono',monospace;transition:.15s}
-  .tag:hover{border-color:var(--cyan);color:var(--paper)}
+  /* como trabalho: abas */
+  .svc{display:grid;grid-template-columns:.9fr 1.1fr;gap:20px;align-items:start}
+  .svc-list{display:flex;flex-direction:column;gap:8px}
+  .svc-tab{display:flex;align-items:center;gap:14px;text-align:left;background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px 16px;color:var(--ink);transition:.2s}
+  .svc-tab .n{flex:none;width:34px;height:34px;border-radius:10px;background:var(--tint-2);display:flex;align-items:center;justify-content:center;font-family:var(--head);font-weight:700;font-size:.8rem;color:var(--blue)}
+  .svc-tab span.t{font-family:var(--head);font-weight:600;font-size:.95rem}
+  .svc-tab:hover{border-color:#d1d5db}
+  .svc-tab[aria-selected="true"]{background:var(--blue);border-color:var(--blue);color:#fff;box-shadow:0 14px 30px -18px rgba(30,58,95,.8)}
+  .svc-tab[aria-selected="true"] .n{background:rgba(255,255,255,.18);color:#fff}
+  .svc-view{position:sticky;top:110px;border-radius:24px;padding:40px;color:#fff;min-height:420px;
+    background:linear-gradient(150deg,#152b47,#1e3a5f 55%,#1e3a5f);box-shadow:var(--shadow);overflow:hidden}
+  .svc-view .k{font-size:.78rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:.75}
+  .svc-view h3{color:#fff;font-size:1.9rem;font-weight:700;margin:10px 0 20px;line-height:1.15}
+  .svc-view ul{list-style:none;display:grid;gap:10px}
+  .svc-view li{display:flex;gap:10px;font-size:.98rem;line-height:1.45}
+  .svc-view li::before{content:"✓";flex:none;width:20px;height:20px;border-radius:6px;background:rgba(255,255,255,.18);font-size:.7rem;font-weight:700;display:flex;align-items:center;justify-content:center;margin-top:1px}
+  .svc-view .take{margin-top:28px;padding:16px 18px;border-radius:14px;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.2);font-family:var(--head);font-weight:600}
+  .svc-pane{display:none;animation:fade .35s ease}
+  .svc-pane.on{display:block}
+  @keyframes fade{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 
-  .two-col{display:grid;grid-template-columns:1fr 1fr;gap:44px}
-  .mini h4{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);margin-bottom:18px}
-  .mini-item{padding:0 0 16px 0;border-bottom:1px solid var(--line);margin-bottom:16px}
-  .mini-item:last-child{border-bottom:none;margin-bottom:0}
-  .mini-item .t{font-family:'Space Grotesk',sans-serif;font-weight:600;color:var(--paper);font-size:1rem}
-  .mini-item .s{font-size:.85rem;color:var(--fog);margin-top:2px}
-  .mini-item .d{font-family:'IBM Plex Mono',monospace;font-size:.72rem;color:var(--cyan);margin-top:3px}
-  .mini-item.talk{border-left:2px solid var(--lime);padding-left:14px;background:linear-gradient(90deg,rgba(200,255,61,.05),transparent);border-bottom:1px solid var(--line)}
-  .mini-item.talk .t{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
-  .talk-badge{font-family:'IBM Plex Mono',monospace;font-size:.6rem;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);background:var(--lime);padding:3px 8px;border-radius:5px;font-weight:600}
-  .mini-item.talk .d{color:var(--lime)}
-  .lang{display:flex;justify-content:space-between;align-items:baseline;padding:12px 0;border-bottom:1px solid var(--line)}
-  .lang:last-child{border-bottom:none}
-  .lang .n{font-family:'Space Grotesk',sans-serif;font-weight:600;color:var(--paper)}
-  .lang .lv{font-family:'IBM Plex Mono',monospace;font-size:.78rem;color:var(--fog)}
+  /* trajetória */
+  .eras{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-bottom:26px}
+  .era{background:var(--tint);border:1px solid var(--line);border-radius:22px;padding:24px}
+  .era .yr{font-size:.78rem;font-weight:600;color:var(--blue)}
+  .era h3{font-size:1.15rem;margin:6px 0 8px}
+  .era p{font-size:.9rem;color:var(--muted)}
+  .era .mo{margin-top:14px;display:flex;flex-direction:column;gap:6px}
+  .era .mo span{font-size:.78rem;color:var(--body);background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 10px}
+  .era .mo span b{color:var(--blue);font-weight:600;margin-right:4px}
+  .jobs{display:flex;flex-direction:column;gap:10px}
+  details.job{background:#fff;border:1px solid var(--line);border-radius:18px;transition:border-color .2s,box-shadow .2s}
+  details.job[open]{border-color:#d1d5db;box-shadow:var(--shadow)}
+  details.job summary{list-style:none;display:grid;grid-template-columns:auto 1fr auto auto;gap:16px;align-items:center;padding:18px 22px;cursor:pointer}
+  details.job summary::-webkit-details-marker{display:none}
+  .job .logo{width:42px;height:42px;border-radius:12px;background:var(--tint-2);display:flex;align-items:center;justify-content:center;font-family:var(--head);font-weight:800;font-size:.85rem;color:var(--blue)}
+  .job .now .logo,.job.now .logo{background:var(--blue);color:#fff}
+  .job .role{font-family:var(--head);font-weight:700;color:var(--ink);font-size:1.02rem;line-height:1.3}
+  .job .org{font-size:.86rem;color:var(--muted)}
+  .job .date{font-size:.82rem;color:var(--muted);white-space:nowrap}
+  .job .plus{width:30px;height:30px;border-radius:50%;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:var(--ink);transition:transform .25s}
+  details.job[open] .plus{transform:rotate(45deg);background:var(--ink);color:#fff;border-color:var(--ink)}
+  .job .body{padding:0 22px 22px 80px}
+  .job .body>p{font-size:.95rem;color:var(--body)}
+  .job .meta{margin-top:14px;display:grid;gap:10px}
+  .job .meta div{font-size:.86rem;color:var(--muted);background:var(--tint);border-radius:12px;padding:12px 14px}
+  .job .meta b{display:block;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--blue);margin-bottom:3px}
+  .live{font-size:.7rem;font-weight:600;color:var(--green);background:#f3f4f6;border-radius:999px;padding:2px 8px;margin-left:8px;vertical-align:middle}
 
-  .why{border:1px solid var(--lime-dim);border-radius:16px;background:linear-gradient(160deg,var(--panel),var(--panel-2));padding:38px 34px}
-  .why .flag{font-family:'IBM Plex Mono',monospace;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--lime);margin-bottom:16px}
-  .why p{font-size:1.15rem;color:var(--mist);line-height:1.7;max-width:760px}
-  .why p strong{color:var(--paper)}
+  /* cases em destaque */
+  .cases{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .case{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:24px;padding:14px;transition:transform .25s,box-shadow .25s}
+  .case:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+  .case .cover{height:150px;border-radius:16px;padding:18px;display:flex;flex-direction:column;justify-content:space-between;color:#fff;position:relative;overflow:hidden}
+  .case:nth-child(1) .cover{background:linear-gradient(140deg,#152b47,#1e3a5f)}
+  .case:nth-child(2) .cover{background:linear-gradient(140deg,#111827,#1e3a5f)}
+  .case:nth-child(3) .cover{background:linear-gradient(140deg,#1e3a5f,#1e3a5f)}
+  .case .cover small{font-size:.72rem;opacity:.85;letter-spacing:.04em}
+  .case .cover b{font-family:var(--head);font-size:1.6rem;letter-spacing:-.03em}
+  .case .cover .nums{display:flex;gap:16px;font-size:.72rem;opacity:.9}
+  .case .cover .nums strong{color:#fff;font-family:var(--head);font-size:1rem;display:block}
+  .case p{font-size:.92rem;color:var(--body);padding:16px 8px 6px}
+  .case .go{margin-top:auto;align-self:flex-start;padding:8px 16px;font-size:.84rem;font-weight:600;color:#fff;background:var(--blue);border-radius:999px;transition:background .2s}
+  .case:hover .go{background:#152b47}
 
-  footer.wrap{border-top:1px solid var(--line);margin-top:30px;padding:54px 28px 70px}
-  .foot-cta{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:clamp(2rem,6vw,3.4rem);color:var(--paper);letter-spacing:-.02em;line-height:1.05;margin-bottom:30px}
-  .foot-cta em{font-style:normal;color:var(--lime)}
-  .links{display:flex;flex-wrap:wrap;gap:14px}
-  .lk{font-family:'IBM Plex Mono',monospace;font-size:.85rem;color:var(--mist);text-decoration:none;padding:12px 20px;border:1px solid var(--line);border-radius:10px;background:var(--panel);transition:.2s}
-  .lk:hover{border-color:var(--lime);color:var(--paper);background:var(--panel-2)}
-  .lk span{color:var(--fog)}
+  /* stack */
+  .stack-tabs{display:inline-flex;gap:4px;background:var(--tint);border:1px solid var(--line);border-radius:14px;padding:4px;margin-bottom:22px;flex-wrap:wrap}
+  .stack-tabs button{border:0;background:none;border-radius:10px;padding:9px 16px;font-family:var(--head);font-weight:600;font-size:.88rem;color:var(--muted)}
+  .stack-tabs button[aria-selected="true"]{background:#fff;color:var(--ink);box-shadow:0 4px 14px -8px rgba(17,24,39,.35)}
+  .stack-pane{display:none;flex-wrap:wrap;gap:8px}
+  .stack-pane.on{display:flex;animation:fade .35s ease}
+  .tag{font-size:.86rem;color:var(--ink);background:#fff;border:1px solid var(--line);border-radius:10px;padding:8px 14px;transition:.15s}
+  .tag:hover{border-color:var(--blue);color:var(--blue)}
 
-  /* ---------- futuristic accents & motion ---------- */
-  h1 .accent{background-size:220% auto;animation:gradientShift 7s ease-in-out infinite}
-  @keyframes gradientShift{0%,100%{background-position:0% 50%}50%{background-position:100% 50%}}
-  .nav-brand span{animation:cursorBlink 1.2s step-end infinite}
-  @keyframes cursorBlink{0%,49%{opacity:1}50%,100%{opacity:.15}}
-  .nav-links a{position:relative}
-  .nav-links a::after{content:"";position:absolute;left:12px;right:12px;bottom:2px;height:1px;background:var(--lime);transform:scaleX(0);transform-origin:left;transition:transform .25s ease}
-  .nav-links a:hover::after,.nav-links a.active::after{transform:scaleX(1)}
-  .nav-cta{animation:ctaGlow 3.2s ease-in-out infinite}
-  @keyframes ctaGlow{0%,100%{box-shadow:0 0 0 rgba(200,255,61,0)}50%{box-shadow:0 0 16px rgba(200,255,61,.35)}}
-  .scan-line{position:fixed;left:0;right:0;top:-160px;height:160px;z-index:0;pointer-events:none;
-    background:linear-gradient(rgba(200,255,61,0),rgba(200,255,61,.06) 45%,rgba(61,215,255,.08) 55%,rgba(200,255,61,0));
-    animation:scanMove 11s linear infinite}
-  @keyframes scanMove{0%{transform:translateY(0)}100%{transform:translateY(calc(100vh + 320px))}}
-  .mouse-glow{position:fixed;top:0;left:0;width:520px;height:520px;border-radius:50%;pointer-events:none;z-index:2;
-    background:radial-gradient(circle,rgba(200,255,61,.07),rgba(61,215,255,.03) 45%,transparent 70%);
-    transform:translate(-50%,-50%);opacity:0;transition:opacity .4s}
-  .mouse-glow.show{opacity:1}
-  @media(hover:none),(pointer:coarse){.mouse-glow{display:none}}
-  .hero-text>*{animation:heroIn .7s cubic-bezier(.2,.7,.2,1) both}
-  .hero-text .eyebrow{animation-delay:.05s}
-  .hero-text h1{animation-delay:.12s}
-  .hero-text .tagline{animation-delay:.22s}
-  .hero-text .role{animation-delay:.3s}
-  .hero-text .meta{animation-delay:.38s}
-  .hero-photo{animation:heroIn .8s cubic-bezier(.2,.7,.2,1) .2s both}
-  @keyframes heroIn{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
-  .reveal-ready .reveal{opacity:0;transform:translateY(16px);transition:opacity .45s cubic-bezier(.2,.7,.2,1),transform .45s cubic-bezier(.2,.7,.2,1)}
-  .reveal-ready .reveal.in{opacity:1;transform:none}
-  .reveal:nth-child(1){transition-delay:0s}
-  .reveal:nth-child(2){transition-delay:.04s}
-  .reveal:nth-child(3){transition-delay:.08s}
-  .reveal:nth-child(4){transition-delay:.12s}
-  .reveal:nth-child(5){transition-delay:.16s}
-  .reveal:nth-child(6){transition-delay:.2s}
-  .reveal:nth-child(7){transition-delay:.24s}
-  .reveal:nth-child(8){transition-delay:.28s}
-  .reveal:nth-child(9){transition-delay:.32s}
-  .reveal:nth-child(10){transition-delay:.36s}
-  .card:hover{box-shadow:0 20px 44px -26px rgba(0,0,0,.85)}
-  .svc:hover{box-shadow:0 20px 44px -26px rgba(0,0,0,.85)}
+  /* credenciais */
+  .creds{display:grid;grid-template-columns:1.3fr 1fr;gap:16px}
+  .creds h4{font-size:1rem;margin-bottom:6px}
+  .item{padding:14px 0;border-bottom:1px solid var(--line)}
+  .item:last-child{border-bottom:0;padding-bottom:0}
+  .item .t{font-family:var(--head);font-weight:700;color:var(--ink);font-size:.98rem;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+  .item .s{font-size:.88rem;color:var(--muted);margin-top:2px}
+  .item .d{font-size:.78rem;color:var(--blue);margin-top:4px;font-weight:500}
+  .pill{font-size:.66rem;font-weight:700;letter-spacing:.04em;text-transform:uppercase;color:var(--blue);background:var(--blue-soft);border-radius:6px;padding:2px 7px}
+  .lang{display:flex;justify-content:space-between;gap:12px;padding:12px 0;border-bottom:1px solid var(--line);font-size:.92rem}
+  .lang b{font-family:var(--head);color:var(--ink)}
+  .lang span{color:var(--muted);text-align:right}
 
-  /* ---------- trajetória timeline ---------- */
-  .trj-wrap{position:relative;padding:26px 0 6px}
-  .trj-track{position:absolute;left:50%;top:6px;bottom:6px;width:2px;background:var(--line);transform:translateX(-50%);border-radius:2px;overflow:hidden}
-  .trj-progress{position:absolute;left:0;top:0;width:100%;height:0%;background:linear-gradient(var(--lime),var(--cyan));box-shadow:0 0 10px rgba(200,255,61,.5)}
-  .trj-item{position:relative;display:grid;grid-template-columns:1fr 44px 1fr;align-items:start;margin-bottom:32px}
-  .trj-item:last-child{margin-bottom:0}
-  .trj-item .trj-dot{grid-column:2;justify-self:center;width:40px;height:40px;border-radius:50%;background:var(--panel);border:2px solid var(--line);
-    display:flex;align-items:center;justify-content:center;color:var(--lime);position:relative;z-index:2;transition:border-color .4s,box-shadow .4s,color .4s}
-  .trj-item .trj-dot svg{display:block;filter:drop-shadow(0 0 3px currentColor)}
-  .trj-item.in .trj-dot{border-color:var(--lime-dim);box-shadow:0 0 0 5px rgba(200,255,61,.08)}
-  .trj-item:last-child .trj-dot{background:var(--lime);border-color:var(--lime);color:var(--ink);box-shadow:0 0 18px var(--lime);animation:pulse 2.4s infinite}
-  .trj-card{position:relative;max-width:440px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 22px;
-    transition:border-color .25s,transform .25s,box-shadow .25s}
-  .trj-card:hover{border-color:var(--lime-dim);transform:translateY(-3px);box-shadow:0 16px 34px -22px rgba(0,0,0,.85)}
-  .trj-item.trj-l .trj-card{grid-column:1;justify-self:end;text-align:right}
-  .trj-item.trj-r .trj-card{grid-column:3;justify-self:start;text-align:left}
-  .trj-item.trj-l .trj-card::after{content:"";position:absolute;top:19px;right:-24px;width:24px;height:1px;background:var(--line)}
-  .trj-item.trj-r .trj-card::after{content:"";position:absolute;top:19px;left:-24px;width:24px;height:1px;background:var(--line)}
-  .trj-year{font-family:'IBM Plex Mono',monospace;font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--lime);display:block;margin-bottom:8px}
-  .trj-title{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:1.05rem;color:var(--paper);letter-spacing:-.01em;margin-bottom:6px}
-  .trj-desc{font-size:.88rem;color:var(--fog);line-height:1.55}
-  .trj-more{margin-top:12px;background:none;border:none;padding:0;font-family:'IBM Plex Mono',monospace;font-size:.72rem;color:var(--cyan);
-    cursor:pointer;display:inline-flex;align-items:center;gap:6px;letter-spacing:.02em}
-  .trj-item.trj-l .trj-more{flex-direction:row-reverse}
-  .trj-more .arw{transition:transform .3s}
-  .trj-item.open .trj-more .arw{transform:rotate(180deg)}
-  .trj-detail{display:grid;grid-template-rows:0fr;transition:grid-template-rows .35s ease}
-  .trj-detail>div{overflow:hidden}
-  .trj-item.open .trj-detail{grid-template-rows:1fr}
-  .trj-detail p{font-size:.85rem;color:var(--mist);line-height:1.6;padding-top:12px;margin-top:12px;border-top:1px dashed var(--line)}
-  @media(max-width:760px){
-    .trj-track{left:22px}
-    .trj-wrap .trj-item{grid-template-columns:44px 1fr;margin-bottom:26px}
-    .trj-wrap .trj-item .trj-dot{grid-column:1}
-    .trj-wrap .trj-item.trj-l .trj-card,.trj-wrap .trj-item.trj-r .trj-card{grid-column:2;justify-self:stretch;text-align:left;max-width:none}
-    .trj-item .trj-card::after{display:none}
-    .trj-item.trj-l .trj-more{flex-direction:row}
+  /* CTA */
+  .cta{margin:110px 0 0;border-radius:32px;padding:70px 56px;color:#fff;position:relative;overflow:hidden;
+    background:linear-gradient(140deg,#152b47,#1e3a5f 60%,#1e3a5f)}
+  .cta .k{font-size:.8rem;font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:.8}
+  .cta h2{color:#fff;font-weight:800;font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.04;margin:14px 0 18px;max-width:760px}
+  .cta p{opacity:.9;max-width:640px;font-size:1.02rem}
+  .cta p strong{color:#fff}
+  .cta .cta-row .btn-ghost{background:rgba(255,255,255,.12);color:#fff;border-color:rgba(255,255,255,.3)}
+  .cta .cta-row .btn-ghost:hover{background:rgba(255,255,255,.2)}
+  .cta .btn-white{background:#fff;color:var(--blue-2)}
+  footer{padding:48px 0 40px;margin-top:60px;border-top:1px solid var(--line)}
+  .foot{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;font-size:.88rem;color:var(--muted)}
+  .foot nav{display:flex;flex-wrap:wrap;gap:6px 18px}
+  .foot nav a:hover{color:var(--ink)}
+
+  /* entrada */
+  .js .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1)}
+  .js .reveal.in{opacity:1;transform:none}
+  .hero-copy>*{animation:rise .8s cubic-bezier(.2,.7,.2,1) both}
+  .hero-copy>*:nth-child(2){animation-delay:.06s}.hero-copy>*:nth-child(3){animation-delay:.12s}.hero-copy>*:nth-child(4){animation-delay:.18s}.hero-copy>*:nth-child(5){animation-delay:.24s}.hero-copy>*:nth-child(6){animation-delay:.3s}
+  .stage{animation:rise 1s cubic-bezier(.2,.7,.2,1) .15s both}
+  .float{animation:bob 6s ease-in-out infinite}
+  .f-ring{animation-delay:-2s}.f-chat{animation-delay:-4s}
+  @keyframes rise{from{opacity:0;transform:translateY(20px)}to{opacity:1;transform:none}}
+  @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+
+  @media(max-width:1020px){
+    .feat{grid-template-columns:repeat(2,1fr)}
+    .nav-links a{padding:8px 8px}
   }
-
-  @media(max-width:720px){
+  @media(max-width:900px){
+    .hero{padding-top:120px}
+    .hero-grid,.about,.svc,.creds{grid-template-columns:1fr}
+    .stage{justify-self:center;max-width:420px;margin-top:10px}
+    .f-kpi{left:-8px}.f-ring{right:-8px}.f-chat{left:8px}
     .stats{grid-template-columns:repeat(2,1fr)}
-    .exp-grid,.svc-grid,.matrix,.two-col{grid-template-columns:1fr}
-    .hero-grid{grid-template-columns:1fr;gap:34px}
-    .hero-photo{order:-1;justify-content:flex-start}
-    .photo-frame{max-width:220px}
-    header.wrap{padding:60px 28px 34px}
-    .nav-toggle{display:block}
-    .nav-links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;gap:2px;background:rgba(10,14,20,.97);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:12px 20px}
-    .nav-links.open{display:flex}
-    .nav-links a{padding:12px 10px;font-size:.9rem}
-    .nav-cta{margin-left:0;text-align:center}
-    .svc-n{font-size:2rem}
+    .eras,.cases{grid-template-columns:1fr}
+    .svc-view{position:static;min-height:0}
+    .sec{padding-top:80px}
+    .cta{padding:48px 28px}
   }
-  @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+  @media(max-width:1100px){
+    .nav-toggle{display:block}
+    .nav-links{display:none;position:absolute;top:calc(100% + 8px);left:0;right:0;flex-direction:column;align-items:stretch;background:#fff;border:1px solid var(--line);border-radius:18px;padding:10px;box-shadow:var(--shadow)}
+    .nav-links.open{display:flex}
+    .nav-links a{padding:11px 12px}
+    .nav-links .btn{margin:6px 0 0;justify-content:center}
+  }
+  @media(max-width:560px){
+    .wrap{padding:0 18px}
+    .nav{padding:0 12px}
+    .feat{grid-template-columns:1fr}
+    .f-kpi{width:150px;top:16px;padding:10px 12px}.f-kpi b{font-size:1.3rem}.f-ring{display:none}.f-chat{max-width:220px}
+    details.job summary{grid-template-columns:auto 1fr auto;gap:12px;padding:16px}
+    details.job summary .date{grid-column:2;grid-row:2;margin-top:-8px}
+    .job .body{padding:0 16px 18px}
+    .panel{padding:24px}
+    .svc-view{padding:28px}
+  }
+  @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+/* destaque Cases / Dashboard no menu (igual em todas as páginas) */
+.nav-links .nav-sep{width:1px;height:20px;background:#e5e7eb;margin:0 8px}
+.nav-links a.nav-feat{display:inline-flex;align-items:center;gap:7px;margin-left:4px;color:#1e3a5f;font-weight:600;background:#f3f4f6;border:1px solid #e5e7eb;border-radius:999px;padding:7px 14px}
+.nav-links a.nav-feat svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.nav-links a.nav-feat:hover{color:#152b47;background:#e5e7eb;border-color:#d1d5db}
+.nav-links a.nav-feat.active{color:#152b47;background:#e5e7eb;border-color:#1e3a5f;box-shadow:0 0 0 3px rgba(30,58,95,.12)}
+@media (max-width:1100px){.nav-links .nav-sep{display:none}.nav-links a.nav-feat{margin:4px 0 0;justify-content:flex-start}}
 </style>
+<script>if('scrollRestoration' in history)history.scrollRestoration='manual';</script>
 </head>
 <body>
-<div class="grid-bg"></div>
-<div class="scan-line"></div>
-<div class="content">
 
 <nav class="nav" id="nav">
   <div class="nav-inner">
-    <a href="#topo" class="nav-brand">RE<span>_//</span></a>
-    <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+    <a href="#topo" class="brand">Rubens Eduardo</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Abrir menu" aria-expanded="false">Menu</button>
     <div class="nav-links" id="navLinks">
       <a href="#sobre">Perfil</a>
       <a href="#expertise">Atuação</a>
-      <a href="#experiencia">Experiência</a>
       <a href="#servicos">Como trabalho</a>
+      <a href="#historia">Trajetória</a>
       <a href="#stack">Stack</a>
-      <a href="#mais">Certificações</a>
-      <a href="#trajetoria">Trajetória</a>
-      <a href="cases.html">Cases</a>
-      <a href="dashboard.html">Dashboard</a>
-      <a href="#porque" class="nav-cta">Contato</a>
+      <span class="nav-sep" aria-hidden="true"></span>
+      <a href="cases.html" class="nav-feat"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1.5"/><rect x="14" y="3" width="7" height="7" rx="1.5"/><rect x="3" y="14" width="7" height="7" rx="1.5"/><rect x="14" y="14" width="7" height="7" rx="1.5"/></svg>Cases</a>
+      <a href="dashboard.html" class="nav-feat"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg>Dashboard</a>
+      <a href="#contato" class="btn btn-blue">Fale comigo</a>
     </div>
   </div>
 </nav>
 
-<header class="wrap" id="topo">
-  <div class="hero-grid">
-    <div class="hero-text">
-      <div class="eyebrow">Disponível para projetos · Belém, Pará, Brasil</div>
-      <h1>Rubens<span class="accent">Eduardo</span></h1>
-      <p class="tagline">Conecto Dados, Automação e IA para destravar o crescimento de empresas através de soluções em tecnologia.</p>
-      <p class="role">Especialista Sênior em <b>Inteligência Artificial</b>, <b>Automação</b>, <b>Desenvolvimento de Software</b> e <b>Business Intelligence</b></p>
-      <div class="meta">
-        <div class="chip"><span>▹</span> 27 anos</div>
-        <div class="chip"><span>▹</span> Full-stack + Data + IA</div>
-        <div class="chip"><span>▹</span> Tech Lead / Arquiteto de Dados</div>
+<!-- ================= HERO ================= -->
+<header class="hero" id="topo">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <h1>Dados, Automação <span class="nw">e IA</span> que <span>destravam crescimento.</span></h1>
+      <p class="lead">Conecto Dados, Automação e IA para destravar o crescimento de empresas através de soluções em tecnologia.</p>
+      <p class="who"><b>Rubens Eduardo</b> · Especialista Sênior em Inteligência Artificial, Business Intelligence, Automação e Desenvolvimento de Software</p>
+      <div class="cta-row">
+        <a href="#contato" class="btn btn-dark">Vamos conversar <span class="ar">→</span></a>
+        <a href="cases.html" class="btn btn-ghost">Ver cases</a>
       </div>
+      <ul class="checks">
+        <li><span data-s="clients">30</span>+ empresas atendidas, de startups a grandes marcas</li>
+        <li>10+ anos em BI & Data Science, 6+ em Inteligência Artificial</li>
+        <li>Entrega ponta a ponta: do diagnóstico à solução em produção</li>
+      </ul>
     </div>
-    <div class="hero-photo">
-      <div class="photo-frame">
-        <img src="data:image/jpeg;base64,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" alt="Rubens Eduardo">
-        <div class="photo-tag">RE_//</div>
+
+    <div class="stage">
+      <div class="portrait"><img src="/img/rubens.jpg" width="640" height="745" alt="Rubens Eduardo"></div>
+      <div class="float f-kpi">
+        <small>Empresas atendidas</small>
+        <b><span data-s="clients">30</span>+</b>
+        <span class="up">▲ <span data-s="total">44</span> cases documentados</span>
+        <div class="spark"><i style="height:30%"></i><i style="height:45%"></i><i style="height:38%"></i><i style="height:55%"></i><i style="height:62%"></i><i style="height:78%"></i><i style="height:100%"></i></div>
       </div>
+      <div class="float f-ring">
+        <div class="ring" id="ringNiche" style="--p:100" data-v="24"></div>
+        <div><b>Nichos de mercado</b><small>da licitação pública à moda</small></div>
+      </div>
+      <div class="float f-chat"><i>IA</i><span>“Do primeiro diagnóstico à solução rodando e gerando resultado.”</span></div>
     </div>
   </div>
 </header>
 
-<div class="wrap">
-  <div class="stats">
-    <div class="stat reveal"><div class="num"><span class="cnum" data-target="10">10</span><i>+</i></div><div class="lbl">anos · BI & Data Science</div></div>
-    <div class="stat reveal"><div class="num"><span class="cnum" data-target="7">07</span><i>+</i></div><div class="lbl">anos · Desenvolvimento</div></div>
-    <div class="stat reveal"><div class="num"><span class="cnum" data-target="6">06</span><i>+</i></div><div class="lbl">anos · Inteligência Artificial</div></div>
-    <div class="stat reveal"><div class="num"><span class="cnum" data-target="30">30</span><i>+</i></div><div class="lbl">empresas atendidas</div></div>
-  </div>
-</div>
-
-<section class="wrap" id="sobre">
-  <div class="s-head reveal"><span class="s-idx">01</span><span class="s-title">Perfil</span><span class="s-rule"></span></div>
-  <p class="about">
-    Atuo com foco em <strong>soluções</strong>, unindo análise de dados, inteligência artificial, integrações de sistemas e automações para <strong>eliminar processos manuais e acelerar o crescimento de empresas</strong>. Comecei na base, extraindo, modelando e transformando dados em decisão via Business Intelligence e Data Science, e passei a engenheirar sistemas de ponta a ponta: agentes de IA, integrações corporativas, dashboards analíticos e plataformas SaaS em produção. Do primeiro diagnóstico ao resultado entregue em dashboard. Já atuei como <strong>Tech Lead e Arquiteto de Dados</strong> em ambientes de <strong>alta volumetria</strong> e projetos de <strong>transformação digital</strong>, incluindo experiência no segmento de <strong>Energia e Utilities</strong>.
-  </p>
-</section>
-
-<section class="wrap" id="expertise">
-  <div class="s-head reveal"><span class="s-idx">02</span><span class="s-title">Áreas de atuação</span><span class="s-rule"></span></div>
-  <div class="exp-grid">
-    <div class="card reveal">
-      <h3><span class="dot"></span>Inteligência Artificial</h3>
-      <p>Modelos sob medida, fine-tuning (NLP, visão, voz), copilotos personalizados, classificadores e sistemas preditivos (churn, crédito, fraude, demanda). IA privada com dados proprietários.</p>
-    </div>
-    <div class="card reveal">
-      <h3><span class="dot"></span>Automação Inteligente</h3>
-      <p>IA + RPA + APIs. Chatbots e voicebots, agentes autônomos para suporte, vendas e operações, e fluxos com Make, n8n, Zapier e Power Automate. Menos custo, mais escala.</p>
-    </div>
-    <div class="card reveal">
-      <h3><span class="dot"></span>Desenvolvimento & Integrações</h3>
-      <p>Integração com ERP, CRM (Salesforce, HubSpot, Pipedrive), plataformas de atendimento e sistemas legados via APIs e microserviços. A IA conversando com toda a empresa.</p>
-    </div>
-    <div class="card reveal">
-      <h3><span class="dot"></span>Business Intelligence</h3>
-      <p>Modelagem de dados, dashboards, tagueamento e visualização com Looker, Google Analytics, Power BI e Data Studio. Números transformados em direção estratégica.</p>
+<!-- ================= CLIENTES ================= -->
+<section class="logos">
+  <div class="wrap"><p>Marcas e empresas que já confiaram no meu trabalho · <b><span data-s="clients">30</span>+ empresas</b></p></div>
+  <div class="marquee" aria-label="Empresas atendidas">
+    <div class="track">
+      <span>Heineken</span><span>Allianz Brasil</span><span>Localiza</span><span>Sky</span><span>Latam</span><span>Stone Pagamentos</span><span>Pepsi</span><span>Unidas</span><span>Prevent Senior</span><span>Sebrae</span><span>Ouro Verde</span><span>EPA Supermercados</span><span>Mills</span><span>Hub Fintech</span><span>Refuturiza</span><span>BR Barbearia</span>
+      <span aria-hidden="true">Heineken</span><span aria-hidden="true">Allianz Brasil</span><span aria-hidden="true">Localiza</span><span aria-hidden="true">Sky</span><span aria-hidden="true">Latam</span><span aria-hidden="true">Stone Pagamentos</span><span aria-hidden="true">Pepsi</span><span aria-hidden="true">Unidas</span><span aria-hidden="true">Prevent Senior</span><span aria-hidden="true">Sebrae</span><span aria-hidden="true">Ouro Verde</span><span aria-hidden="true">EPA Supermercados</span><span aria-hidden="true">Mills</span><span aria-hidden="true">Hub Fintech</span><span aria-hidden="true">Refuturiza</span><span aria-hidden="true">BR Barbearia</span>
     </div>
   </div>
 </section>
 
-<section class="wrap" id="experiencia">
-  <div class="s-head reveal"><span class="s-idx">03</span><span class="s-title">Experiência</span><span class="s-rule"></span></div>
-  <div class="tl">
-    <div class="job now reveal">
-      <div class="job-top"><div class="job-role"><span class="job-org">Trabalho Autônomo</span></div><div class="job-date">jun 2024 — atual</div></div>
-      <div class="job-loc">Brasil</div>
-      <p>Desenvolvimento de soluções de IA, automação, integrações e Business Intelligence de ponta a ponta para empresas de diversos segmentos.</p>
-      <div class="clients"><span class="ck">Empresas atendidas</span><span class="cv">Clínica Clinex · Anser Gestão · Praefectus Licitações · Bira Veículos · Rubens Lopes Advocacia · Promed · Condolink · Refuturiza · GreenFish · e outras</span></div>
-      <div class="clients tools"><span class="ck">Ferramentas utilizadas</span><span class="cv">Python · LangChain · LangGraph · Make · n8n · Zapier · Power Automate · Salesforce · HubSpot · Pipedrive · APIs / Microserviços · Power BI · Looker · Google Data Studio · Supabase · Firebase · Nibo · Omie · Unilab · Gestão Click · Amigo · RD CRM · PNCP · Lovable · OpenAI · Anthropic · Gemini</span></div>
+<!-- ================= PERFIL ================= -->
+<section class="sec" id="sobre">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="badge"><b>Perfil</b> quem está por trás</span><h2>Comecei nos dados.<br> Hoje construo o sistema inteiro.</h2></div>
     </div>
-    <div class="job reveal">
-      <div class="job-top"><div class="job-role">Analista de BI e IA Sênior — <span class="job-org">Grupo Vrio</span></div><div class="job-date">jan 2022 — mai 2024 · 2 anos 5 meses</div></div>
-      <div class="job-loc">Tempo integral · Remoto</div>
-      <p>Gestão e consumo de dados em larga escala, com implementação de hashs para captura e integração de informações. Estruturei o fluxo de tratamento e a entrega desses dados em ferramentas de análise e visualização, garantindo qualidade e rastreabilidade através de tagueamento consistente. Foco em transformar dados brutos em painéis e insights acionáveis para o negócio.</p>
-      <div class="clients"><span class="ck">Empresas atendidas</span><span class="cv">Sky · Latam · Direct GO</span></div>
-      <div class="clients tools"><span class="ck">Ferramentas utilizadas</span><span class="cv">Google Analytics · Google Tag Manager · Big Query · Power BI · Looker Studio · SQL · Excel · Apache Spark · Apache Airflow · Medallion (Bronze/Silver/Gold) · Databricks · Delta Lake</span></div>
+    <div class="about">
+      <div class="panel reveal">
+        <p class="big">Atuo com foco em <em>soluções</em>, unindo análise de dados, inteligência artificial, integrações de sistemas e automações para <em>eliminar processos manuais e acelerar o crescimento de empresas</em>.</p>
+        <div class="facts"><span>27 anos</span><span>Full-stack + Data + IA</span><span>Tech Lead / Arquiteto de Dados</span></div>
+      </div>
+      <div class="panel reveal">
+        <p class="txt">Comecei na base, extraindo, modelando e transformando dados em decisão via Business Intelligence e Data Science, e passei a projetar e desenvolver sistemas de ponta a ponta: agentes de IA, integrações corporativas, dashboards analíticos e plataformas SaaS em produção. Do primeiro diagnóstico à solução rodando em produção.</p>
+        <p class="txt" style="margin-top:14px">Já atuei como <strong>Tech Lead e Arquiteto de Dados</strong> em ambientes de <strong>alta volumetria</strong> e projetos de <strong>transformação digital</strong>, incluindo experiência no segmento de <strong>Energia e Utilities</strong>.</p>
+      </div>
     </div>
-    <div class="job reveal">
-      <div class="job-top"><div class="job-role">Analista de BI e IA Sênior — <span class="job-org">Listra</span></div><div class="job-date">jan 2021 — mai 2024 · 3 anos 5 meses</div></div>
-      <div class="job-loc">Belém, Pará · Remoto</div>
-      <p>Atuação como Analista de Digital Analytics Sênior, liderando a criação de estratégias de dados, implementação de testes e desenvolvimento de soluções analíticas de ponta a ponta para uma carteira de grandes clientes.</p>
-      <div class="clients"><span class="ck">Empresas atendidas</span><span class="cv">Unidas (Seminovos, Frotas, RAC) · EPA Supermercados · Mineirão Atacarejo · Brasil Atacarejo · Localiza · Ouro Verde · Mills · Kaká Prata · CER Sebrae · Oral Sim · Conquest Telecom · Nexxer Contabilidade</span></div>
-      <div class="clients tools"><span class="ck">Ferramentas utilizadas</span><span class="cv">Firebase · Big Query · GA4 · GA-U · GTM · Google Optimize · Appsflyer · Google Data Studio (Looker Studio) · Google My Business · Supermetrics · Power BI · Clarity · Hotjar · Google Ads · Facebook Ads · DashGO · SimilarWeb · SEMrush · HubSpot · RD Station · Apache Spark · Apache Airflow · Medallion (Bronze/Silver/Gold), dentre outras ferramentas com fins de análise de dados e processos de captura de leads</span></div>
-    </div>
-    <div class="job reveal">
-      <div class="job-top"><div class="job-role">Analista de BI e IA Pleno — <span class="job-org">Gamma Comunicação</span></div><div class="job-date">jan 2021 — dez 2021 · 1 ano</div></div>
-      <div class="job-loc">Tempo integral · Remoto</div>
-      <p>Análise de dados em projetos do setor público e da iniciativa privada, estruturando indicadores, relatórios e dashboards para apoiar a tomada de decisão de órgãos governamentais e empresas.</p>
-      <div class="clients"><span class="ck">Empresas e órgãos atendidos</span><span class="cv">Shopping Metrópole · Tudo Eletro · Clínica Queiroz · Clínica São Francisco · Yet GO · The Dog · Prefeitura de Marabá · Prefeitura de Canaã dos Carajás · Prefeitura de Parauapebas</span></div>
-      <div class="clients tools"><span class="ck">Ferramentas utilizadas</span><span class="cv">Google Data Studio · Power BI · Google Analytics · Excel · SEMrush · SimilarWeb · Microsoft Clarity · Databricks · Delta Lake</span></div>
-    </div>
-    <div class="job reveal">
-      <div class="job-top"><div class="job-role">Analista de BI e IA PL — <span class="job-org">CATSKILLET</span></div><div class="job-date">jan 2019 — dez 2020 · 2 anos</div></div>
-      <div class="job-loc">Tempo integral · Remoto</div>
-      <p>Responsável por projetos de Business Intelligence e Analytics para uma carteira de grandes marcas, estruturando coleta, tratamento e visualização de dados para apoiar decisões de negócio.</p>
-      <div class="clients"><span class="ck">Empresas atendidas</span><span class="cv">Allianz Brasil (Net, Cotações, Seguros) · Prevent Senior · Tismoo · Hub Fintech · Heineken · Amstel · Eisenbahn · Devassa · Pepsi · Stone Pagamentos · Everest</span></div>
-      <div class="clients tools"><span class="ck">Ferramentas utilizadas</span><span class="cv">Google Data Studio · Firebase · Google Analytics · Power BI · Excel · GTM · Big Query · JavaScript · SQL · Apache Spark · Apache Airflow · Medallion (Bronze/Silver/Gold) · Databricks · Delta Lake · dbt</span></div>
-    </div>
-    <div class="job reveal">
-      <div class="job-top"><div class="job-role">Analista de BI e IA Jr — <span class="job-org">Sebrae</span></div><div class="job-date">jan 2017 — dez 2018 · 2 anos</div></div>
-      <div class="job-loc">Belém, Pará, Brasil</div>
-      <p>Criação e gerenciamento do Amazônia Market, marketplace desenvolvido pelo Sebrae para a comercialização de produtos regionais. Atuei na estrutura da plataforma e seus módulos de compra, checkout, análise de dados e gestão de vendedores, conectando produtores locais ao consumidor final.</p>
-      <div class="clients tools"><span class="ck">Ferramentas utilizadas</span><span class="cv">Google Website Optimizer · Google Data Studio · Google Analytics · Google Ads · Facebook Ads · Excel · SQL</span></div>
+    <div class="stats">
+      <div class="stat reveal"><b><span class="cnum" data-target="10">10</span><sup>+</sup></b><span>anos em BI & Data Science</span></div>
+      <div class="stat reveal"><b><span class="cnum" data-target="7">07</span><sup>+</sup></b><span>anos em Desenvolvimento</span></div>
+      <div class="stat reveal"><b><span class="cnum" data-target="6">06</span><sup>+</sup></b><span>anos em Inteligência Artificial</span></div>
+      <div class="stat reveal"><b><span class="cnum" data-target="30" data-s-target="clients">30</span><sup>+</sup></b><span>empresas atendidas</span></div>
     </div>
   </div>
 </section>
 
-<section class="wrap" id="servicos">
-  <div class="s-head reveal"><span class="s-idx">04</span><span class="s-title">Como eu trabalho</span><span class="s-rule"></span></div>
-  <div class="svc-grid">
-    <div class="svc reveal"><div class="svc-n">01</div>
-      <h3>Estratégia e Consultoria em IA</h3>
-      <ul>
-        <li>Diagnóstico de maturidade em IA da empresa</li>
-        <li>Mapeamento de processos para automação</li>
-        <li>Definição de casos de uso de alto impacto</li>
-        <li>Plano de transformação com IA</li>
-        <li>Governança de dados e ética</li>
-      </ul>
-      <div class="pin">📌 Ajudo empresas a entender por onde começar e como ter lucro com IA.</div>
+<!-- ================= ATUAÇÃO ================= -->
+<section class="sec" id="expertise">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="badge"><b>Atuação</b> quatro frentes</span><h2>Transformo dados em decisões inteligentes.</h2></div>
+      <a href="cases.html" class="btn btn-dark">Ver cases <span class="ar">→</span></a>
     </div>
-    <div class="svc reveal"><div class="svc-n">02</div>
-      <h3>Engenharia e Treinamento de Modelos</h3>
-      <ul>
-        <li>Criação e fine-tuning de modelos (NLP, visão, voz)</li>
-        <li>Modelos privados com dados proprietários</li>
-        <li>Classificadores, detecção de fraude, previsão de demanda</li>
-        <li>Assistentes e copilotos personalizados</li>
-      </ul>
-      <div class="pin">📌 IA sob medida para necessidades específicas.</div>
-    </div>
-    <div class="svc reveal"><div class="svc-n">03</div>
-      <h3>Automação Inteligente (IA + RPA + APIs)</h3>
-      <ul>
-        <li>Automação de processos repetitivos</li>
-        <li>Chatbots e voicebots inteligentes</li>
-        <li>Fluxos com Make, n8n, Zapier, Power Automate</li>
-        <li>Agentes autônomos para suporte, vendas e operações</li>
-      </ul>
-      <div class="pin">📌 Redução de custos operacionais e ganho de escala.</div>
-    </div>
-    <div class="svc reveal"><div class="svc-n">04</div>
-      <h3>Soluções de IA para Negócios</h3>
-      <ul>
-        <li>Atendimento automatizado com IA</li>
-        <li>Análise de contratos e documentos</li>
-        <li>Copilotos de vendas e CRM inteligente</li>
-        <li>Sistemas preditivos (churn, crédito, manutenção)</li>
-        <li>IA em marketing e recomendação de produtos</li>
-      </ul>
-      <div class="pin">📌 Pacotes de alto valor já validados no mercado.</div>
-    </div>
-    <div class="svc reveal"><div class="svc-n">05</div>
-      <h3>Integrações com Plataformas Corporativas</h3>
-      <ul>
-        <li>ERP e CRM (Salesforce, HubSpot, Pipedrive)</li>
-        <li>Atendimento (Zendesk, Freshdesk, WhatsApp)</li>
-        <li>Sistemas legados</li>
-        <li>APIs e microserviços</li>
-      </ul>
-      <div class="pin">📌 A IA tem que conversar com o resto da empresa.</div>
-    </div>
-    <div class="svc reveal"><div class="svc-n">06</div>
-      <h3>Segurança, Compliance e Privacidade</h3>
-      <ul>
-        <li>Proteção de dados sensíveis</li>
-        <li>Ambientes privados de IA</li>
-        <li>Adequação à LGPD</li>
-        <li>Monitoramento de riscos de IA</li>
-      </ul>
-      <div class="pin">📌 Confiança é essencial para adoção.</div>
-    </div>
-    <div class="svc reveal"><div class="svc-n">07</div>
-      <h3>Educação e Capacitação em IA</h3>
-      <ul>
-        <li>Treinamentos para equipes técnicas e não técnicas</li>
-        <li>Playbooks e melhores práticas</li>
-        <li>Workshops de inovação e hackathons</li>
-        <li>Implantação de cultura data-driven</li>
-      </ul>
-      <div class="pin">📌 Equipe preparada = resultados sustentáveis.</div>
-    </div>
-    <div class="svc reveal"><div class="svc-n">08</div>
-      <h3>Engenharia de Dados & BI</h3>
-      <ul>
-        <li>Modelagem, ETL e integração de fontes de dados</li>
-        <li>Data warehouses e pipelines automatizados</li>
-        <li>Tagueamento, tracking e qualidade de dados</li>
-        <li>Dashboards em Looker, Power BI, Qlik e Data Studio</li>
-      </ul>
-      <div class="pin">📌 Dados confiáveis são a base de qualquer decisão.</div>
-    </div>
-    <div class="svc reveal"><div class="svc-n">09</div>
-      <h3>Análise Preditiva & Data Science</h3>
-      <ul>
-        <li>Modelos de previsão de demanda, churn e crédito</li>
-        <li>Segmentação de clientes e análise de comportamento</li>
-        <li>KPIs, métricas e indicadores estratégicos</li>
-        <li>Storytelling de dados para a tomada de decisão</li>
-      </ul>
-      <div class="pin">📌 Transformo números em direção e vantagem competitiva.</div>
-    </div>
-    <div class="svc reveal"><div class="svc-n">↳</div>
-      <h3>Do diagnóstico ao dashboard</h3>
-      <ul>
-        <li>Estratégia + automação + inteligência</li>
-        <li>Processos manuais eliminados</li>
-        <li>Resultados mensuráveis e visíveis</li>
-        <li>Entrega ponta a ponta</li>
-      </ul>
-      <div class="pin">📌 Resultado entregue e acompanhado em tempo real.</div>
+    <div class="feat">
+      <article class="fcard reveal">
+        <div class="mock m-chat"><div class="q">Quais clientes têm risco de churn?</div><div class="a">3 clientes com queda acima de 20% no uso. Plano de ação pronto.</div><div class="typing"><i></i><i></i><i></i></div></div>
+        <h3>Inteligência Artificial</h3>
+        <p>Modelos sob medida, fine-tuning (NLP, visão, voz), copilotos personalizados, classificadores e sistemas preditivos (churn, crédito, fraude, demanda). IA privada com dados proprietários.</p>
+      </article>
+      <article class="fcard reveal">
+        <div class="mock m-flow"><div class="node on">Lead</div><div class="wire"></div><div class="node">IA</div><div class="wire"></div><div class="node">CRM</div><div class="wire"></div><div class="node on">✓</div></div>
+        <h3>Automação Inteligente</h3>
+        <p>IA + RPA + APIs. Chatbots e voicebots, agentes autônomos para suporte, vendas e operações, e fluxos com Make, n8n, Zapier e Power Automate. Menos custo, mais escala.</p>
+      </article>
+      <article class="fcard reveal">
+        <div class="mock m-code"><span class="k">await</span> <span class="f">erp</span>.sync(<span class="s">'pedidos'</span>)<br><span class="k">await</span> <span class="f">crm</span>.upsert(lead)<br><span class="k">await</span> <span class="f">whatsapp</span>.send(msg)<br><span class="k">return</span> <span class="s">'integrado'</span> ✓</div>
+        <h3>Desenvolvimento & Integrações</h3>
+        <p>Integração com ERP, CRM (Salesforce, HubSpot, Pipedrive), plataformas de atendimento e sistemas legados via APIs e microserviços. A IA conversando com toda a empresa.</p>
+      </article>
+      <article class="fcard reveal">
+        <div class="mock m-bars"><span class="lbl">Painel executivo</span><b>Decisão com dado</b><div class="bars"><i style="height:35%"></i><i style="height:52%"></i><i style="height:44%"></i><i style="height:66%"></i><i style="height:58%"></i><i class="hi" style="height:82%"></i><i class="hi" style="height:100%"></i></div></div>
+        <h3>Business Intelligence</h3>
+        <p>Modelagem de dados, dashboards, tagueamento e visualização com Looker, Google Analytics, Power BI e Data Studio. Números transformados em direção estratégica.</p>
+      </article>
     </div>
   </div>
 </section>
 
-<section class="wrap" id="stack">
-  <div class="s-head reveal"><span class="s-idx">05</span><span class="s-title">Stack & Ferramentas</span><span class="s-rule"></span></div>
-  <div class="matrix">
-    <div class="mcol">
-      <h4>Linguagens & IA</h4>
-      <span class="tag">Python</span><span class="tag">R</span><span class="tag">SQL</span>
-      <span class="tag">Machine Learning</span><span class="tag">IA Generativa</span><span class="tag">LLMs</span>
-      <span class="tag">RAG</span><span class="tag">NLP</span><span class="tag">LangChain</span>
-      <span class="tag">LangGraph</span>
+<!-- ================= COMO TRABALHO ================= -->
+<section class="sec" id="servicos">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="badge"><b>Serviços</b> como eu trabalho</span><h2>Do diagnóstico à solução em produção.</h2><p>Estratégia, automação e inteligência com entrega ponta a ponta. Escolha um serviço para ver o que entra.</p></div>
     </div>
-    <div class="mcol">
-      <h4>BI & Analytics</h4>
-      <span class="tag">Google Data Studio</span><span class="tag">Looker</span><span class="tag">Google Analytics</span>
-      <span class="tag">Adobe Analytics</span><span class="tag">Qlik</span><span class="tag">Power BI</span>
-      <span class="tag">Plotly</span><span class="tag">Matplotlib</span><span class="tag">Data Science</span>
-      <span class="tag">Modelos Preditivos</span><span class="tag">Fine-tuning</span><span class="tag">Visão Computacional</span>
-      <span class="tag">Tagueamento</span><span class="tag">Web Analytics</span><span class="tag">Web Scraping</span><span class="tag">Supermetrics</span><span class="tag">Dashboards</span>
-      <span class="tag">GA4</span><span class="tag">GA-U</span><span class="tag">Google Tag Manager</span><span class="tag">Big Query</span>
-      <span class="tag">Google Optimize</span><span class="tag">Appsflyer</span><span class="tag">Google My Business</span>
-      <span class="tag">Clarity</span><span class="tag">Hotjar</span><span class="tag">SimilarWeb</span><span class="tag">SEMrush</span>
-      <span class="tag">Google Ads</span><span class="tag">Facebook Ads</span><span class="tag">+</span>
-    </div>
-    <div class="mcol">
-      <h4>Automação & Integração</h4>
-      <span class="tag">Make</span><span class="tag">n8n</span><span class="tag">Zapier</span>
-      <span class="tag">Power Automate</span><span class="tag">WhatsApp API</span><span class="tag">Salesforce</span>
-      <span class="tag">HubSpot</span><span class="tag">Pipedrive</span><span class="tag">RD Station</span><span class="tag">DashGO</span><span class="tag">APIs / Microserviços</span>
-      <span class="tag">Engenharia de Software</span><span class="tag">GitLab CI/CD</span><span class="tag">IaC</span>
-      <span class="tag">DataOps</span><span class="tag">MLOps</span><span class="tag">Observabilidade de Pipelines</span>
-      <span class="tag">Google Cloud</span><span class="tag">AWS</span><span class="tag">Azure</span>
-      <span class="tag">Supabase</span><span class="tag">Firebase</span><span class="tag">Vercel</span><span class="tag">Cloudflare</span>
-      <span class="tag">Docker</span><span class="tag">GitHub</span><span class="tag">+</span>
-    </div>
-  </div>
-</section>
-
-<section class="wrap" id="mais">
-  <div class="s-head reveal"><span class="s-idx">06</span><span class="s-title">Certificações · Voluntariado · Idiomas</span><span class="s-rule"></span></div>
-  <div class="two-col">
-    <div class="mini reveal">
-      <h4>Licenças e Certificados (7)</h4>
-      <div class="mini-item"><div class="t">Oratória para Profissionais de Analytics</div><div class="s">Métricas Boss</div><div class="d">Emitida em fev 2023</div></div>
-      <div class="mini-item"><div class="t">Supermetrics Like a Boss</div><div class="s">Métricas Boss</div><div class="d">Emitida em jan 2023</div></div>
-      <div class="mini-item talk"><div class="t"><span class="talk-badge">Palestra</span>Engenharia de Prompt</div><div class="s">Evento da Refuturiza, apresentando fundamentos e boas práticas de engenharia de prompt aplicada a modelos de IA.</div><div class="d">Palestra · fev 2026</div></div>
-      <div class="mini-item talk"><div class="t"><span class="talk-badge">Palestra</span>Impacto da IA no dia a dia da empresa</div><div class="s">Palestra sobre como a inteligência artificial transforma a rotina operacional das empresas, com aplicações práticas em produtividade e tomada de decisão.</div><div class="d">Palestra · out 2025</div></div>
-      <div class="mini-item talk"><div class="t"><span class="talk-badge">Palestra</span>SQL Norte · Universidade Unama</div><div class="s">Universidade Unama, sobre técnicas e boas práticas em análise de dados da Web, comparando Google Data Studio e Power BI para Web Analytics e Web Scraping.</div><div class="d">Voluntariado · fev 2020</div></div>
-    </div>
-    <div class="mini reveal">
-      <h4>Idiomas</h4>
-      <div class="lang"><span class="n">Português</span><span class="lv">Nativo</span></div>
-      <div class="lang"><span class="n">Inglês</span><span class="lv">Básico a intermediário · técnico fluente</span></div>
-      <div class="lang"><span class="n">Espanhol</span><span class="lv">Básico a intermediário</span></div>
-      <div style="margin-top:26px">
-        <h4>Formação</h4>
-        <div class="mini-item" style="border:none;padding-top:14px"><div class="t">Estácio</div><div class="s">Ensino superior</div></div>
+    <div class="svc reveal">
+      <div class="svc-list" role="tablist" aria-label="Serviços">
+        <button class="svc-tab" role="tab" aria-selected="true" data-i="0"><span class="n">01</span><span class="t">Estratégia e Consultoria em IA</span></button>
+        <button class="svc-tab" role="tab" aria-selected="false" data-i="1"><span class="n">02</span><span class="t">Engenharia e Treinamento de Modelos</span></button>
+        <button class="svc-tab" role="tab" aria-selected="false" data-i="2"><span class="n">03</span><span class="t">Automação Inteligente (IA + RPA + APIs)</span></button>
+        <button class="svc-tab" role="tab" aria-selected="false" data-i="3"><span class="n">04</span><span class="t">Soluções de IA para Negócios</span></button>
+        <button class="svc-tab" role="tab" aria-selected="false" data-i="4"><span class="n">05</span><span class="t">Integrações com Plataformas Corporativas</span></button>
+        <button class="svc-tab" role="tab" aria-selected="false" data-i="5"><span class="n">06</span><span class="t">Segurança, Compliance e Privacidade</span></button>
+        <button class="svc-tab" role="tab" aria-selected="false" data-i="6"><span class="n">07</span><span class="t">Educação e Capacitação em IA</span></button>
+        <button class="svc-tab" role="tab" aria-selected="false" data-i="7"><span class="n">08</span><span class="t">Engenharia de Dados & BI</span></button>
+        <button class="svc-tab" role="tab" aria-selected="false" data-i="8"><span class="n">09</span><span class="t">Análise Preditiva & Data Science</span></button>
+        <button class="svc-tab" role="tab" aria-selected="false" data-i="9"><span class="n">10</span><span class="t">Do diagnóstico à entrega</span></button>
+      </div>
+      <div class="svc-view" role="tabpanel">
+        <div class="svc-pane on"><span class="k">Serviço 01</span><h3>Estratégia e Consultoria em IA</h3><ul><li>Diagnóstico de maturidade em IA da empresa</li><li>Mapeamento de processos para automação</li><li>Definição de casos de uso de alto impacto</li><li>Plano de transformação com IA</li><li>Governança de dados e ética</li></ul><div class="take">Ajudo empresas a entender por onde começar e como ter lucro com IA.</div></div>
+        <div class="svc-pane"><span class="k">Serviço 02</span><h3>Engenharia e Treinamento de Modelos</h3><ul><li>Criação e fine-tuning de modelos (NLP, visão, voz)</li><li>Modelos privados com dados proprietários</li><li>Classificadores, detecção de fraude, previsão de demanda</li><li>Assistentes e copilotos personalizados</li></ul><div class="take">IA sob medida para necessidades específicas.</div></div>
+        <div class="svc-pane"><span class="k">Serviço 03</span><h3>Automação Inteligente (IA + RPA + APIs)</h3><ul><li>Automação de processos repetitivos</li><li>Chatbots e voicebots inteligentes</li><li>Fluxos com Make, n8n, Zapier, Power Automate</li><li>Agentes autônomos para suporte, vendas e operações</li></ul><div class="take">Redução de custos operacionais e ganho de escala.</div></div>
+        <div class="svc-pane"><span class="k">Serviço 04</span><h3>Soluções de IA para Negócios</h3><ul><li>Atendimento automatizado com IA</li><li>Análise de contratos e documentos</li><li>Copilotos de vendas e CRM inteligente</li><li>Sistemas preditivos (churn, crédito, manutenção)</li><li>IA em marketing e recomendação de produtos</li></ul><div class="take">Pacotes de alto valor já validados no mercado.</div></div>
+        <div class="svc-pane"><span class="k">Serviço 05</span><h3>Integrações com Plataformas Corporativas</h3><ul><li>ERP e CRM (Salesforce, HubSpot, Pipedrive)</li><li>Atendimento (Zendesk, Freshdesk, WhatsApp)</li><li>Sistemas legados</li><li>APIs e microserviços</li></ul><div class="take">A IA tem que conversar com o resto da empresa.</div></div>
+        <div class="svc-pane"><span class="k">Serviço 06</span><h3>Segurança, Compliance e Privacidade</h3><ul><li>Proteção de dados sensíveis</li><li>Ambientes privados de IA</li><li>Adequação à LGPD</li><li>Monitoramento de riscos de IA</li></ul><div class="take">Confiança é essencial para adoção.</div></div>
+        <div class="svc-pane"><span class="k">Serviço 07</span><h3>Educação e Capacitação em IA</h3><ul><li>Treinamentos para equipes técnicas e não técnicas</li><li>Playbooks e melhores práticas</li><li>Workshops de inovação e hackathons</li><li>Implantação de cultura data-driven</li></ul><div class="take">Equipe preparada = resultados sustentáveis.</div></div>
+        <div class="svc-pane"><span class="k">Serviço 08</span><h3>Engenharia de Dados & BI</h3><ul><li>Modelagem, ETL e integração de fontes de dados</li><li>Data warehouses e pipelines automatizados</li><li>Tagueamento, tracking e qualidade de dados</li><li>Dashboards em Looker, Power BI, Qlik e Data Studio</li></ul><div class="take">Dados confiáveis são a base de qualquer decisão.</div></div>
+        <div class="svc-pane"><span class="k">Serviço 09</span><h3>Análise Preditiva & Data Science</h3><ul><li>Modelos de previsão de demanda, churn e crédito</li><li>Segmentação de clientes e análise de comportamento</li><li>KPIs, métricas e indicadores estratégicos</li><li>Storytelling de dados para a tomada de decisão</li></ul><div class="take">Transformo números em direção e vantagem competitiva.</div></div>
+        <div class="svc-pane"><span class="k">Serviço 10</span><h3>Do diagnóstico à entrega</h3><ul><li>Estratégia + automação + inteligência</li><li>Processos manuais eliminados</li><li>Resultados mensuráveis e visíveis</li><li>Entrega ponta a ponta</li></ul><div class="take">Resultado entregue e acompanhado em tempo real.</div></div>
       </div>
     </div>
   </div>
 </section>
 
-<section class="wrap" id="trajetoria">
-  <div class="s-head reveal"><span class="s-idx">07</span><span class="s-title">Trajetória</span><span class="s-rule"></span></div>
-  <div class="trj-wrap" id="trjWrap">
-    <div class="trj-track"><div class="trj-progress" id="trjProgress"></div></div>
-
-    <div class="trj-item trj-l reveal">
-      <div class="trj-dot"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><line x1="3" y1="13" x2="21" y2="13"/></svg></div>
-      <div class="trj-card">
-        <span class="trj-year">2017 — 2018</span>
-        <h3 class="trj-title">Sebrae · primeiros passos em dados</h3>
-        <p class="trj-desc">Criação e gestão do Amazônia Market, marketplace regional do Sebrae.</p>
-        <button class="trj-more" aria-expanded="false"><span class="lbl">Ver mais</span> <span class="arw">↓</span></button>
-        <div class="trj-detail"><div><p>Atuei na estrutura da plataforma e seus módulos de compra, checkout, análise de dados e gestão de vendedores — meu primeiro contato real entre dado bruto e decisão de negócio.</p></div></div>
-      </div>
+<!-- ================= CASES EM DESTAQUE ================= -->
+<section class="sec" id="cases">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="badge"><b>Cases</b> <span data-s="total">44</span> projetos documentados</span><h2>Projetos que viraram resultado.</h2></div>
+      <a href="cases.html" class="btn btn-dark">Todos os cases <span class="ar">→</span></a>
     </div>
-
-    <div class="trj-item trj-r reveal">
-      <div class="trj-dot"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><line x1="3" y1="13" x2="21" y2="13"/></svg></div>
-      <div class="trj-card">
-        <span class="trj-year">2019 — 2020</span>
-        <h3 class="trj-title">CATSKILLET · escala com grandes marcas</h3>
-        <p class="trj-desc">BI e Analytics para uma carteira robusta: Allianz Brasil, Prevent Senior, Heineken, Stone.</p>
-        <button class="trj-more" aria-expanded="false"><span class="lbl">Ver mais</span> <span class="arw">↓</span></button>
-        <div class="trj-detail"><div><p>Foi aqui que aprendi a transformar dado bruto em decisão de negócio em escala, estruturando coleta, tratamento e visualização para marcas de peso nacional.</p></div></div>
-      </div>
+    <div class="cases">
+      <a class="case reveal" href="cases.html#brbarbearia">
+        <div class="cover"><small>Plataforma de Inteligência · IA</small><b>BR Barbearia</b><div class="nums"><span><strong>40</strong>lojas</span><span><strong>8</strong>fontes externas</span><span><strong>2a</strong>de histórico</span></div></div>
+        <p>Painel de inteligência da rede: vendas, clima, feriados, Censo e trânsito, com chat de IA.</p>
+        <span class="go">Ver case →</span>
+      </a>
+      <a class="case reveal" href="cases.html#praefectus">
+        <div class="cover"><small>SaaS B2B · Licitações Públicas · IA</small><b>Praefectus</b><div class="nums"><span><strong>12</strong>módulos</span><span><strong>15+</strong>integrações</span><span><strong>3</strong>planos SaaS</span></div></div>
+        <p>Gestão de licitações públicas com IA, do edital à execução do contrato.</p>
+        <span class="go">Ver case →</span>
+      </a>
+      <a class="case reveal" href="cases.html#anser">
+        <div class="cover"><small>SaaS · Gestão Estratégica & BPO · IA</small><b>Anser Insights</b><div class="nums"><span><strong>8</strong>módulos</span><span><strong>4</strong>perfis</span><span><strong>3</strong>integrações</span></div></div>
+        <p>Gestão estratégica, operacional e financeira da consultoria num só ambiente.</p>
+        <span class="go">Ver case →</span>
+      </a>
     </div>
-
-    <div class="trj-item trj-l reveal">
-      <div class="trj-dot"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H9l-4 4v-4H4a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1z"/></svg></div>
-      <div class="trj-card">
-        <span class="trj-year">2020</span>
-        <h3 class="trj-title">Primeira vez no palco</h3>
-        <p class="trj-desc">Palestra voluntária na Universidade Unama: SQL Norte, Web Analytics x Web Scraping.</p>
-        <button class="trj-more" aria-expanded="false"><span class="lbl">Ver mais</span> <span class="arw">↓</span></button>
-        <div class="trj-detail"><div><p>O início de uma paixão por compartilhar conhecimento — comparando Google Data Studio e Power BI na prática, para uma plateia de estudantes.</p></div></div>
-      </div>
-    </div>
-
-    <div class="trj-item trj-r reveal">
-      <div class="trj-dot"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><line x1="3" y1="13" x2="21" y2="13"/></svg></div>
-      <div class="trj-card">
-        <span class="trj-year">2021</span>
-        <h3 class="trj-title">Sênior — e o setor público</h3>
-        <p class="trj-desc">Listra (Localiza, Unidas, Ouro Verde) e Gamma Comunicação, com projetos para órgãos governamentais.</p>
-        <button class="trj-more" aria-expanded="false"><span class="lbl">Ver mais</span> <span class="arw">↓</span></button>
-        <div class="trj-detail"><div><p>Liderei a criação de estratégias de dados e testes de ponta a ponta para grandes contas, enquanto estruturava indicadores para prefeituras e órgãos públicos decidirem com mais clareza.</p></div></div>
-      </div>
-    </div>
-
-    <div class="trj-item trj-l reveal">
-      <div class="trj-dot"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="8" width="18" height="12" rx="2"/><path d="M9 8V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/><line x1="3" y1="13" x2="21" y2="13"/></svg></div>
-      <div class="trj-card">
-        <span class="trj-year">2022 — 2024</span>
-        <h3 class="trj-title">Dados em larga escala</h3>
-        <p class="trj-desc">Sky, Latam e Direct GO · Grupo Vrio: gestão de dados em volume, com hashs para captura e tagueamento consistente.</p>
-        <button class="trj-more" aria-expanded="false"><span class="lbl">Ver mais</span> <span class="arw">↓</span></button>
-        <div class="trj-detail"><div><p>Estruturei o fluxo de tratamento e a entrega desses dados em ferramentas de análise e visualização, garantindo qualidade e rastreabilidade em uma operação de escala nacional.</p></div></div>
-      </div>
-    </div>
-
-    <div class="trj-item trj-r reveal">
-      <div class="trj-dot"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><polygon points="12,4 22,9 12,14 2,9"/><path d="M6 11v5c0 1.5 3 3 6 3s6-1.5 6-3v-5"/></svg></div>
-      <div class="trj-card">
-        <span class="trj-year">2023</span>
-        <h3 class="trj-title">Aprofundando o ofício</h3>
-        <p class="trj-desc">Certificações Supermetrics Like a Boss e Oratória para Profissionais de Analytics.</p>
-        <button class="trj-more" aria-expanded="false"><span class="lbl">Ver mais</span> <span class="arw">↓</span></button>
-        <div class="trj-detail"><div><p>Técnica e comunicação de mãos dadas: aprofundar a régua analítica enquanto aprendia a apresentar dados de um jeito que gera decisão, não só gráfico.</p></div></div>
-      </div>
-    </div>
-
-    <div class="trj-item trj-l reveal">
-      <div class="trj-dot"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c3 3 4 7 4 11 0 3-1.5 5-4 7-2.5-2-4-4-4-7 0-4 1-8 4-11z"/><circle cx="12" cy="9" r="1.6"/><path d="M8 15l-3 5M16 15l3 5"/></svg></div>
-      <div class="trj-card">
-        <span class="trj-year">jun 2024</span>
-        <h3 class="trj-title">O salto para a autonomia</h3>
-        <p class="trj-desc">Início do trabalho autônomo: IA, automação e BI de ponta a ponta, sem intermediários.</p>
-        <button class="trj-more" aria-expanded="false"><span class="lbl">Ver mais</span> <span class="arw">↓</span></button>
-        <div class="trj-detail"><div><p>A decisão de construir soluções completas para empresas de diversos segmentos — da estratégia ao dashboard entregue — carregando toda a bagagem dos anos anteriores.</p></div></div>
-      </div>
-    </div>
-
-    <div class="trj-item trj-r reveal">
-      <div class="trj-dot"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c3 3 4 7 4 11 0 3-1.5 5-4 7-2.5-2-4-4-4-7 0-4 1-8 4-11z"/><circle cx="12" cy="9" r="1.6"/><path d="M8 15l-3 5M16 15l3 5"/></svg></div>
-      <div class="trj-card">
-        <span class="trj-year">2025 — 2026</span>
-        <h3 class="trj-title">De consultor a arquiteto de produto</h3>
-        <p class="trj-desc">Anser Insights, Praefectus e Fácil Gestor: plataformas SaaS próprias nascendo do zero, com IA embarcada.</p>
-        <button class="trj-more" aria-expanded="false"><span class="lbl">Ver mais</span> <span class="arw">↓</span></button>
-        <div class="trj-detail"><div><p>Também subi ao palco de novo: "Impacto da IA no dia a dia da empresa" e "Engenharia de Prompt", levando pra outras equipes o que aprendi construindo produto de verdade.</p></div></div>
-      </div>
-    </div>
-
-    <div class="trj-item trj-l reveal">
-      <div class="trj-dot"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.5-7-11a7 7 0 0 1 14 0c0 4.5-7 11-7 11z"/><circle cx="12" cy="10" r="2.4"/></svg></div>
-      <div class="trj-card">
-        <span class="trj-year">Hoje</span>
-        <h3 class="trj-title">27 anos de trajetória, 30+ empresas atendidas</h3>
-        <p class="trj-desc">E o próximo capítulo dessa história começa com uma conversa. Que tal ser você?</p>
-      </div>
-    </div>
-
   </div>
 </section>
 
-<section class="wrap" id="porque">
-  <div class="why reveal">
-    <div class="flag">⚠ Por que falar comigo?</div>
-    <p>Porque o mercado <strong>não perdoa quem opera no manual e no achismo.</strong> Eu te ajudo a evoluir com estratégia, automação e inteligência, e te entrego os resultados disso em um <strong>dashboard.</strong></p>
+<!-- ================= TRAJETÓRIA ================= -->
+<section class="sec" id="historia">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="badge"><b>Trajetória</b> 2017 — hoje</span><h2>Do dado bruto à decisão, em três fases.</h2><p>Clique em cada experiência para ver o que fiz, para quem e com quais ferramentas.</p></div>
+    </div>
+
+    <div class="eras">
+      <div class="era reveal"><span class="yr">2017 — 2020 · Fase 1</span><h3>Primeiros passos em dados</h3><p>Do marketplace regional do Sebrae a uma carteira de grandes marcas: o primeiro contato real entre dado bruto e decisão de negócio.</p>
+        <div class="mo"><span><b>2019–20</b>Escala com grandes marcas: Allianz, Prevent Senior, Heineken, Stone</span><span><b>2020</b>Primeira vez no palco: SQL Norte na Unama</span></div></div>
+      <div class="era reveal"><span class="yr">2021 — 2024 · Fase 2</span><h3>Sênior, setor público e escala</h3><p>Grandes contas como Localiza, Unidas e Ouro Verde, órgãos públicos decidindo com mais clareza e operações nacionais como Sky e Latam.</p>
+        <div class="mo"><span><b>2022–24</b>Dados em larga escala, com hashs e tagueamento consistente</span><span><b>2023</b>Certificações: Supermetrics e Oratória para Analytics</span></div></div>
+      <div class="era reveal"><span class="yr">2024 — hoje · Fase 3</span><h3>De consultor a arquiteto de produto</h3><p>O salto para a autonomia: IA, automação e BI de ponta a ponta, sem intermediários, e plataformas SaaS próprias nascendo do zero.</p>
+        <div class="mo"><span><b>2025–26</b>Anser Insights, Praefectus e Fácil Gestor, com IA embarcada</span><span><b>Hoje</b>27 anos de trajetória, 30+ empresas atendidas</span></div></div>
+    </div>
+
+    <div class="jobs" id="experiencia">
+      <details class="job now reveal">
+        <summary><span class="logo">RE</span><span><span class="role">Trabalho Autônomo <span class="live">atual</span></span><br><span class="org">Brasil</span></span><span class="date">jun 2024 — atual</span><span class="plus">+</span></summary>
+        <div class="body"><p>Desenvolvimento de soluções de IA, automação, integrações e Business Intelligence de ponta a ponta para empresas de diversos segmentos.</p>
+          <div class="meta"><div><b>Empresas atendidas</b>Clínica Clinex · Anser Gestão · Praefectus Licitações · Bira Veículos · Rubens Lopes Advocacia · Promed · Condolink · Refuturiza · GreenFish · BR Barbearia · e outras</div><div><b>Ferramentas utilizadas</b>Python · LangChain · LangGraph · Make · n8n · Zapier · Power Automate · Salesforce · HubSpot · Pipedrive · APIs / Microserviços · Power BI · Looker · Google Data Studio · Supabase · Firebase · Nibo · Omie · Unilab · Gestão Click · Amigo · RD CRM · PNCP · Lovable · OpenAI · Anthropic · Gemini</div></div></div>
+      </details>
+      <details class="job reveal">
+        <summary><span class="logo">GV</span><span><span class="role">Analista de BI e IA Sênior</span><br><span class="org">Grupo Vrio · Tempo integral · Remoto</span></span><span class="date">jan 2022 — mai 2024 · 2a 5m</span><span class="plus">+</span></summary>
+        <div class="body"><p>Gestão e consumo de dados em larga escala, com implementação de hashs para captura e integração de informações. Estruturei o fluxo de tratamento e a entrega desses dados em ferramentas de análise e visualização, garantindo qualidade e rastreabilidade através de tagueamento consistente. Foco em transformar dados brutos em painéis e insights acionáveis para o negócio.</p>
+          <div class="meta"><div><b>Empresas atendidas</b>Sky · Latam · Direct GO</div><div><b>Ferramentas utilizadas</b>Google Analytics · Google Tag Manager · Big Query · Power BI · Looker Studio · SQL · Excel · Apache Spark · Apache Airflow · Medallion (Bronze/Silver/Gold) · Databricks · Delta Lake</div></div></div>
+      </details>
+      <details class="job reveal">
+        <summary><span class="logo">LI</span><span><span class="role">Analista de BI e IA Sênior</span><br><span class="org">Listra · Belém, Pará · Remoto</span></span><span class="date">jan 2021 — mai 2024 · 3a 5m</span><span class="plus">+</span></summary>
+        <div class="body"><p>Atuação como Analista de Digital Analytics Sênior, liderando a criação de estratégias de dados, implementação de testes e desenvolvimento de soluções analíticas de ponta a ponta para uma carteira de grandes clientes.</p>
+          <div class="meta"><div><b>Empresas atendidas</b>Unidas (Seminovos, Frotas, RAC) · EPA Supermercados · Mineirão Atacarejo · Brasil Atacarejo · Localiza · Ouro Verde · Mills · Kaká Prata · CER Sebrae · Oral Sim · Conquest Telecom · Nexxer Contabilidade</div><div><b>Ferramentas utilizadas</b>Firebase · Big Query · GA4 · GA-U · GTM · Google Optimize · Appsflyer · Google Data Studio (Looker Studio) · Google My Business · Supermetrics · Power BI · Clarity · Hotjar · Google Ads · Facebook Ads · DashGO · SimilarWeb · SEMrush · HubSpot · RD Station · Apache Spark · Apache Airflow · Medallion (Bronze/Silver/Gold), dentre outras ferramentas com fins de análise de dados e processos de captura de leads</div></div></div>
+      </details>
+      <details class="job reveal">
+        <summary><span class="logo">GC</span><span><span class="role">Analista de BI e IA Pleno</span><br><span class="org">Gamma Comunicação · Tempo integral · Remoto</span></span><span class="date">jan 2021 — dez 2021 · 1 ano</span><span class="plus">+</span></summary>
+        <div class="body"><p>Análise de dados em projetos do setor público e da iniciativa privada, estruturando indicadores, relatórios e dashboards para apoiar a tomada de decisão de órgãos governamentais e empresas.</p>
+          <div class="meta"><div><b>Empresas e órgãos atendidos</b>Shopping Metrópole · Tudo Eletro · Clínica Queiroz · Clínica São Francisco · Yet GO · The Dog · Prefeitura de Marabá · Prefeitura de Canaã dos Carajás · Prefeitura de Parauapebas</div><div><b>Ferramentas utilizadas</b>Google Data Studio · Power BI · Google Analytics · Excel · SEMrush · SimilarWeb · Microsoft Clarity · Databricks · Delta Lake</div></div></div>
+      </details>
+      <details class="job reveal">
+        <summary><span class="logo">CS</span><span><span class="role">Analista de BI e IA PL</span><br><span class="org">CATSKILLET · Tempo integral · Remoto</span></span><span class="date">jan 2019 — dez 2020 · 2 anos</span><span class="plus">+</span></summary>
+        <div class="body"><p>Responsável por projetos de Business Intelligence e Analytics para uma carteira de grandes marcas, estruturando coleta, tratamento e visualização de dados para apoiar decisões de negócio.</p>
+          <div class="meta"><div><b>Empresas atendidas</b>Allianz Brasil (Net, Cotações, Seguros) · Prevent Senior · Tismoo · Hub Fintech · Heineken · Amstel · Eisenbahn · Devassa · Pepsi · Stone Pagamentos · Everest</div><div><b>Ferramentas utilizadas</b>Google Data Studio · Firebase · Google Analytics · Power BI · Excel · GTM · Big Query · JavaScript · SQL · Apache Spark · Apache Airflow · Medallion (Bronze/Silver/Gold) · Databricks · Delta Lake · dbt</div></div></div>
+      </details>
+      <details class="job reveal">
+        <summary><span class="logo">SB</span><span><span class="role">Analista de BI e IA Jr</span><br><span class="org">Sebrae · Belém, Pará, Brasil</span></span><span class="date">jan 2017 — dez 2018 · 2 anos</span><span class="plus">+</span></summary>
+        <div class="body"><p>Criação e gerenciamento do Amazônia Market, marketplace desenvolvido pelo Sebrae para a comercialização de produtos regionais. Atuei na estrutura da plataforma e seus módulos de compra, checkout, análise de dados e gestão de vendedores, conectando produtores locais ao consumidor final.</p>
+          <div class="meta"><div><b>Ferramentas utilizadas</b>Google Website Optimizer · Google Data Studio · Google Analytics · Google Ads · Facebook Ads · Excel · SQL</div></div></div>
+      </details>
+    </div>
   </div>
 </section>
 
-<footer class="wrap">
-  <div class="foot-cta reveal">Vamos destravar o<br>seu <em>crescimento.</em></div>
-  <div class="links reveal">
-    <a class="lk" href="mailto:rubenseduardo934@gmail.com"><span>e-mail →</span> rubenseduardo934@gmail.com</a>
-    <a class="lk" href="#"><span>linkedin →</span> /rubens-eduardo</a>
-    <a class="lk" href="https://wa.me/5591981230068"><span>contato →</span> (91) 98123-0068</a>
-    <a class="lk" href="#"><span>local →</span> Belém · PA · Brasil</a>
+<!-- ================= STACK ================= -->
+<section class="sec" id="stack">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="badge"><b>Stack</b> ferramentas do dia a dia</span><h2>Tecnologia certa para cada problema.</h2></div>
+    </div>
+    <div class="reveal">
+      <div class="stack-tabs" role="tablist" aria-label="Stack">
+        <button role="tab" aria-selected="true" data-p="0">Linguagens & IA</button>
+        <button role="tab" aria-selected="false" data-p="1">BI & Analytics</button>
+        <button role="tab" aria-selected="false" data-p="2">Automação & Integração</button>
+      </div>
+      <div class="stack-pane on">
+        <span class="tag">Python</span><span class="tag">R</span><span class="tag">SQL</span><span class="tag">Machine Learning</span><span class="tag">IA Generativa</span><span class="tag">LLMs</span><span class="tag">RAG</span><span class="tag">NLP</span><span class="tag">LangChain</span><span class="tag">LangGraph</span>
+        <span class="tag">OpenAI (GPT)</span><span class="tag">Claude (Anthropic)</span><span class="tag">Gemini</span><span class="tag">Llama (Meta)</span><span class="tag">Mistral</span><span class="tag">DeepSeek</span><span class="tag">Grok</span><span class="tag">Qwen</span><span class="tag">Perplexity</span><span class="tag">Microsoft Copilot</span>
+        <span class="tag">Azure OpenAI</span><span class="tag">Vertex AI</span><span class="tag">AWS Bedrock</span><span class="tag">Hugging Face</span><span class="tag">Ollama</span><span class="tag">vLLM</span>
+        <span class="tag">LlamaIndex</span><span class="tag">CrewAI</span><span class="tag">AutoGen</span><span class="tag">OpenAI Agents SDK</span><span class="tag">MCP</span><span class="tag">LangSmith</span><span class="tag">Dify</span><span class="tag">Flowise</span>
+        <span class="tag">Pinecone</span><span class="tag">pgvector</span><span class="tag">Qdrant</span><span class="tag">Weaviate</span><span class="tag">ChromaDB</span>
+        <span class="tag">PyTorch</span><span class="tag">TensorFlow</span><span class="tag">Keras</span><span class="tag">scikit-learn</span><span class="tag">XGBoost</span><span class="tag">spaCy</span><span class="tag">OpenCV</span><span class="tag">YOLO</span>
+        <span class="tag">Whisper</span><span class="tag">ElevenLabs</span><span class="tag">DALL·E</span><span class="tag">Midjourney</span><span class="tag">Stable Diffusion</span><span class="tag">Runway</span>
+        <span class="tag">Claude Code</span><span class="tag">Cursor</span><span class="tag">GitHub Copilot</span><span class="tag">Lovable</span><span class="tag">v0</span><span class="tag">Bolt</span>
+      </div>
+      <div class="stack-pane">
+        <span class="tag">Google Data Studio</span><span class="tag">Looker</span><span class="tag">Google Analytics</span><span class="tag">Adobe Analytics</span><span class="tag">Qlik</span><span class="tag">Power BI</span><span class="tag">Plotly</span><span class="tag">Matplotlib</span><span class="tag">Data Science</span><span class="tag">Modelos Preditivos</span><span class="tag">Fine-tuning</span><span class="tag">Visão Computacional</span><span class="tag">Tagueamento</span><span class="tag">Web Analytics</span><span class="tag">Web Scraping</span><span class="tag">Supermetrics</span><span class="tag">Dashboards</span><span class="tag">GA4</span><span class="tag">GA-U</span><span class="tag">Google Tag Manager</span><span class="tag">Big Query</span><span class="tag">Google Optimize</span><span class="tag">Appsflyer</span><span class="tag">Google My Business</span><span class="tag">Clarity</span><span class="tag">Hotjar</span><span class="tag">SimilarWeb</span><span class="tag">SEMrush</span><span class="tag">Google Ads</span><span class="tag">Facebook Ads</span>
+      </div>
+      <div class="stack-pane">
+        <span class="tag">Make</span><span class="tag">n8n</span><span class="tag">Zapier</span><span class="tag">Power Automate</span><span class="tag">WhatsApp API</span><span class="tag">Salesforce</span><span class="tag">HubSpot</span><span class="tag">Pipedrive</span><span class="tag">RD Station</span><span class="tag">DashGO</span><span class="tag">APIs / Microserviços</span><span class="tag">Engenharia de Software</span><span class="tag">GitLab CI/CD</span><span class="tag">IaC</span><span class="tag">DataOps</span><span class="tag">MLOps</span><span class="tag">Observabilidade de Pipelines</span><span class="tag">Google Cloud</span><span class="tag">AWS</span><span class="tag">Azure</span><span class="tag">Supabase</span><span class="tag">Firebase</span><span class="tag">Vercel</span><span class="tag">Cloudflare</span><span class="tag">Docker</span><span class="tag">GitHub</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CERTIFICAÇÕES ================= -->
+<section class="sec" id="mais">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <div><span class="badge"><b>Credenciais</b> certificações · palestras · idiomas</span><h2>Aprender e compartilhar.</h2></div>
+    </div>
+    <div class="creds">
+      <div class="panel reveal">
+        <h4>Licenças, certificados e palestras</h4>
+        <div class="item"><div class="t"><span class="pill">Palestra</span>Engenharia de Prompt</div><div class="s">Evento da Refuturiza, apresentando fundamentos e boas práticas de engenharia de prompt aplicada a modelos de IA.</div><div class="d">Palestra · fev 2026</div></div>
+        <div class="item"><div class="t"><span class="pill">Palestra</span>Impacto da IA no dia a dia da empresa</div><div class="s">Palestra sobre como a inteligência artificial transforma a rotina operacional das empresas, com aplicações práticas em produtividade e tomada de decisão.</div><div class="d">Palestra · out 2025</div></div>
+        <div class="item"><div class="t">Oratória para Profissionais de Analytics</div><div class="s">Métricas Boss</div><div class="d">Emitida em fev 2023</div></div>
+        <div class="item"><div class="t">Supermetrics Like a Boss</div><div class="s">Métricas Boss</div><div class="d">Emitida em jan 2023</div></div>
+        <div class="item"><div class="t"><span class="pill">Palestra</span>SQL Norte · Universidade Unama</div><div class="s">Universidade Unama, sobre técnicas e boas práticas em análise de dados da Web, comparando Google Data Studio e Power BI para Web Analytics e Web Scraping.</div><div class="d">Voluntariado · fev 2020</div></div>
+      </div>
+      <div class="panel reveal">
+        <h4>Idiomas</h4>
+        <div class="lang"><b>Português</b><span>Nativo</span></div>
+        <div class="lang"><b>Inglês</b><span>Básico a intermediário · técnico fluente</span></div>
+        <div class="lang"><b>Espanhol</b><span>Básico a intermediário</span></div>
+        <h4 style="margin-top:28px">Formação</h4>
+        <div class="item"><div class="t">Estácio</div><div class="s">Ensino superior</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CTA ================= -->
+<section class="wrap" id="contato">
+  <div class="cta reveal" id="porque">
+    <span class="k">Por que trabalhar comigo</span>
+    <h2>Vamos destravar o seu crescimento.</h2>
+    <p>Empresas que ainda operam no manual e decidem por intuição perdem eficiência e margem. Meu trabalho é <strong>estruturar dados, automação e IA</strong> para que cada decisão tenha base, e entregar os resultados de forma <strong>mensurável e acompanhável</strong>.</p>
+    <div class="cta-row">
+      <a class="btn btn-white" href="https://wa.me/5591981230068">WhatsApp · (91) 98123-0068 <span class="ar">→</span></a>
+      <a class="btn btn-ghost" href="mailto:rubenseduardo934@gmail.com">rubenseduardo934@gmail.com</a>
+      <a class="btn btn-ghost" href="#">LinkedIn · /rubens-eduardo</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap foot">
+    <span><strong>Rubens Eduardo</strong> · IA, Automação, Software & BI · Belém · PA · Brasil</span>
+    <nav><a href="#sobre">Perfil</a><a href="#servicos">Serviços</a><a href="#historia">Trajetória</a><a href="cases.html">Cases</a><a href="dashboard.html">Dashboard</a></nav>
   </div>
 </footer>
 
-</div>
+<script src="/js/cases-data.js"></script>
+<script>
+/* contadores da home calculados a partir de js/cases-data.js */
+(function(){
+  var C=window.CASES||[]; if(!C.length)return;
+  var n={}; C.forEach(function(c){if(c.niche)n[c.niche]=1;});
+  var S={total:C.length,nNiche:Object.keys(n).length,clients:(function(C){var u={};C.forEach(function(c){if(c.niche!=='Órgão Público')u[c.client||c.title]=1;});(window.EXTRA_CLIENTS||[]).forEach(function(n){u[n]=1;});return Object.keys(u).length;})(C)};
+  document.querySelectorAll('[data-s]').forEach(function(el){el.textContent=S[el.getAttribute('data-s')];});
+  document.querySelectorAll('[data-s-target]').forEach(function(el){var v=S[el.getAttribute('data-s-target')];el.setAttribute('data-target',v);el.textContent=v;});
+  var r=document.getElementById('ringNiche'); if(r)r.setAttribute('data-v',S.nNiche);
+})();
+</script>
 <script>
 (function(){
-  var brand=document.querySelector('.nav-brand');
-  if(brand){brand.addEventListener('click',function(ev){ev.preventDefault();window.scrollTo({top:0,behavior:'smooth'});history.replaceState(null,'','#topo');});}
-  var toggle=document.getElementById('navToggle');
-  var links=document.getElementById('navLinks');
-  toggle.addEventListener('click',function(){links.classList.toggle('open');});
-  // scroll via JS (evita que âncoras sejam tratadas como link externo em iframes/preview)
-  function smoothTo(id){
-    var el=document.getElementById(id);
-    if(!el)return;
-    var top=el.getBoundingClientRect().top+window.pageYOffset-70;
-    window.scrollTo({top:top,behavior:'smooth'});
+  var reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var hasIO = 'IntersectionObserver' in window;
+  if(!reduced && hasIO) document.documentElement.classList.add('js');
+
+  /* ao recarregar (ou voltar), sempre começa do topo, mesmo com #seção na URL */
+  var nav=performance.getEntriesByType&&performance.getEntriesByType('navigation')[0];
+  if(!location.hash||(nav&&nav.type!=='navigate')){
+    if(location.hash)history.replaceState(null,'',location.pathname+location.search);
+    window.scrollTo(0,0);
+    window.addEventListener('load',function(){window.scrollTo(0,0);});
+  }else{
+    /* chegou de outra página com #seção: o salto nativo acontece antes de fontes e imagens
+       terminarem de carregar e fica deslocado. Realinha a seção abaixo do menu quando o layout assenta. */
+    var target=document.getElementById(location.hash.slice(1)), userMoved=false;
+    var stop=function(){userMoved=true;};
+    ['wheel','touchstart','keydown','mousedown'].forEach(function(ev){window.addEventListener(ev,stop,{once:true,passive:true});});
+    var align=function(){
+      if(!target||userMoved)return;
+      var top=target.getBoundingClientRect().top+window.pageYOffset-90;
+      document.documentElement.style.scrollBehavior='auto';
+      window.scrollTo(0,top);
+      document.documentElement.style.scrollBehavior='';
+    };
+    align();
+    window.addEventListener('load',function(){align();setTimeout(align,250);setTimeout(align,800);});
+    if(document.fonts&&document.fonts.ready)document.fonts.ready.then(align);
   }
-  // fecha o menu mobile ao clicar num link + faz o scroll manual
-  links.querySelectorAll('a').forEach(function(a){
+
+  /* menu mobile + scroll suave */
+  var toggle=document.getElementById('navToggle'), links=document.getElementById('navLinks');
+  toggle.addEventListener('click',function(){
+    var open=links.classList.toggle('open');
+    toggle.setAttribute('aria-expanded',String(open));
+  });
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
     a.addEventListener('click',function(ev){
-      var href=a.getAttribute('href')||'';
-      if(href.charAt(0)==='#'){
-        ev.preventDefault();
-        smoothTo(href.slice(1));
-        history.replaceState(null,'',href);
-      }
-      links.classList.remove('open');
+      var id=a.getAttribute('href').slice(1), el=id?document.getElementById(id):null;
+      if(!el)return;
+      ev.preventDefault();
+      window.scrollTo({top:el.getBoundingClientRect().top+window.pageYOffset-90,behavior:reduced?'auto':'smooth'});
+      links.classList.remove('open');toggle.setAttribute('aria-expanded','false');
     });
   });
-  // destaca a seção ativa durante o scroll
-  var navA=Array.prototype.slice.call(links.querySelectorAll('a'));
-  var map={};
-  navA.forEach(function(a){
-    var id=a.getAttribute('href').slice(1);
-    var el=document.getElementById(id);
-    if(el){map[id]=a;}
+
+  /* seção ativa no menu */
+  var navMap={};
+  Array.prototype.forEach.call(links.querySelectorAll('a[href^="#"]'),function(a){
+    var el=document.getElementById(a.getAttribute('href').slice(1)); if(el)navMap[el.id]=a;
   });
-  var ids=Object.keys(map);
-  if('IntersectionObserver' in window){
-    var obs=new IntersectionObserver(function(entries){
+  if(hasIO){
+    var navObs=new IntersectionObserver(function(entries){
       entries.forEach(function(e){
-        if(e.isIntersecting){
-          navA.forEach(function(a){a.classList.remove('active');});
-          if(map[e.target.id]){map[e.target.id].classList.add('active');}
+        if(e.isIntersecting&&navMap[e.target.id]){
+          Object.keys(navMap).forEach(function(k){navMap[k].classList.remove('active');});
+          navMap[e.target.id].classList.add('active');
         }
       });
-    },{rootMargin:'-45% 0px -50% 0px',threshold:0});
-    ids.forEach(function(id){obs.observe(document.getElementById(id));});
+    },{rootMargin:'-45% 0px -50% 0px'});
+    Object.keys(navMap).forEach(function(id){navObs.observe(document.getElementById(id));});
   }
-})();
-(function(){
-  var reduced = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
-  var revealEls = Array.prototype.slice.call(document.querySelectorAll('.reveal'));
-  function setCount(el){
-    var target=parseInt(el.getAttribute('data-target'),10);
-    if(isNaN(target))return;
-    el.textContent=String(target).padStart(2,'0');
+
+  /* abas genéricas: botões [data-*] controlam painéis na mesma ordem */
+  function tabs(buttons, panes, onClass){
+    buttons.forEach(function(b,i){
+      b.addEventListener('click',function(){
+        buttons.forEach(function(x,j){x.setAttribute('aria-selected',String(j===i));panes[j].classList.toggle(onClass,j===i);});
+      });
+    });
   }
-  function animateCount(el){
-    var target=parseInt(el.getAttribute('data-target'),10);
-    if(isNaN(target))return;
-    var dur=1100,start=null;
+  tabs(Array.prototype.slice.call(document.querySelectorAll('.svc-tab')),Array.prototype.slice.call(document.querySelectorAll('.svc-pane')),'on');
+  tabs(Array.prototype.slice.call(document.querySelectorAll('.stack-tabs button')),Array.prototype.slice.call(document.querySelectorAll('.stack-pane')),'on');
+
+  /* números */
+  function countUp(el){
+    var target=parseInt(el.getAttribute('data-target'),10), start=null;
+    el.textContent='00';
     function step(ts){
       if(!start)start=ts;
-      var p=Math.min((ts-start)/dur,1);
-      var eased=1-Math.pow(1-p,3);
-      el.textContent=String(Math.round(eased*target)).padStart(2,'0');
+      var p=Math.min((ts-start)/1300,1);
+      el.textContent=String(Math.round((1-Math.pow(1-p,3))*target)).padStart(2,'0');
       if(p<1)requestAnimationFrame(step);
     }
     requestAnimationFrame(step);
   }
-  if(reduced || !('IntersectionObserver' in window)){
-    revealEls.forEach(function(el){el.classList.add('in');});
-    document.querySelectorAll('.cnum').forEach(setCount);
-    return;
-  }
-  document.documentElement.classList.add('reveal-ready');
-  var io=new IntersectionObserver(function(entries){
-    entries.forEach(function(en){
-      if(en.isIntersecting){
+
+  /* revelação ao rolar */
+  if(!reduced && hasIO){
+    var io=new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(!en.isIntersecting)return;
         en.target.classList.add('in');
-        var cnum=en.target.querySelector('.cnum');
-        if(cnum)animateCount(cnum);
+        en.target.querySelectorAll('.cnum').forEach(countUp);
         io.unobserve(en.target);
-      }
-    });
-  },{threshold:.01,rootMargin:'0px 0px 150px 0px'});
-  revealEls.forEach(function(el){io.observe(el);});
-})();
-(function(){
-  /* mouse spotlight glow */
-  if(window.matchMedia && matchMedia('(hover:none),(pointer:coarse)').matches) return;
-  var glow=document.createElement('div');
-  glow.className='mouse-glow';
-  document.body.appendChild(glow);
-  var mx=0,my=0,ticking=false;
-  document.addEventListener('mousemove',function(e){
-    mx=e.clientX;my=e.clientY;
-    glow.classList.add('show');
-    if(!ticking){
-      ticking=true;
-      requestAnimationFrame(function(){
-        glow.style.transform='translate('+mx+'px,'+my+'px) translate(-50%,-50%)';
-        ticking=false;
       });
-    }
-  });
-  document.addEventListener('mouseleave',function(){glow.classList.remove('show');});
-})();
-(function(){
-  /* trajetória: expand/collapse */
-  document.querySelectorAll('.trj-more').forEach(function(btn){
-    btn.addEventListener('click',function(){
-      var item=btn.closest('.trj-item');
-      var expanded=btn.getAttribute('aria-expanded')==='true';
-      btn.setAttribute('aria-expanded',String(!expanded));
-      item.classList.toggle('open',!expanded);
-      btn.querySelector('.lbl').textContent = expanded ? 'Ver mais' : 'Ver menos';
-    });
-  });
-  /* trajetória: linha de progresso ligada ao scroll */
-  var trjWrap=document.getElementById('trjWrap'), trjProgress=document.getElementById('trjProgress');
-  if(trjWrap&&trjProgress){
-    var ticking=false;
-    function updateTrj(){
-      var rect=trjWrap.getBoundingClientRect();
-      var vh=window.innerHeight;
-      var total=rect.height-vh*0.4;
-      var progressed=(vh*0.75)-rect.top;
-      var pct = total>0 ? Math.max(0,Math.min(1,progressed/total)) : (progressed>0?1:0);
-      trjProgress.style.height=(pct*100)+'%';
-      ticking=false;
-    }
-    window.addEventListener('scroll',function(){
-      if(!ticking){requestAnimationFrame(updateTrj);ticking=true;}
-    },{passive:true});
-    window.addEventListener('resize',updateTrj);
-    updateTrj();
+    },{threshold:.12,rootMargin:'0px 0px -6% 0px'});
+    document.querySelectorAll('.reveal').forEach(function(el){io.observe(el);});
   }
 })();
 </script>
